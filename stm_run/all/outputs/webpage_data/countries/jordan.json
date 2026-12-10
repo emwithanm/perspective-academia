@@ -1,0 +1,4645 @@
+{
+ "country": "jordan",
+ "slug": "jordan",
+ "k": 30,
+ "summary": {
+  "mentioned_country": "jordan",
+  "system": "periphery",
+  "corpus_total": 8161,
+  "n_insider": 1986,
+  "n_outsider": 1738,
+  "jsd": 0.078669,
+  "jsd_null": 0.001165,
+  "jsd_null_sd": 0.000352,
+  "jsd_excess": 0.077504,
+  "p_perm": 0.004975,
+  "tv": 0.258467,
+  "tv_null": 0.03014,
+  "tv_excess": 0.228327,
+  "excess_lo": 0.069071,
+  "excess_hi": 0.086718,
+  "rank": 28
+ },
+ "topics": [
+  {
+   "topic": 17,
+   "insider_prop": 0.02239,
+   "outsider_prop": 0.10036,
+   "log2_ratio": -2.164,
+   "jsd_contribution": 0.019312,
+   "leans": "outsider",
+   "words": [
+    "refugees",
+    "refugee",
+    "arab",
+    "islamic",
+    "displacement",
+    "camps",
+    "camp",
+    "muslim",
+    "media",
+    "host",
+    "displaced",
+    "humanitarian",
+    "islamist",
+    "protracted",
+    "facebook",
+    "islam",
+    "uprising",
+    "hosting",
+    "movement",
+    "regime"
+   ],
+   "insider_words": [
+    "media",
+    "women",
+    "facebook",
+    "social",
+    "identity",
+    "gender",
+    "society",
+    "cultural",
+    "camp",
+    "religious",
+    "nationality",
+    "tweets",
+    "epistemic",
+    "contradictions",
+    "values",
+    "mainstream",
+    "perspective",
+    "belonging",
+    "citizenship",
+    "theory"
+   ],
+   "outsider_words": [
+    "regime",
+    "islamist",
+    "muslim",
+    "nationalism",
+    "politics",
+    "populism",
+    "transnational",
+    "arab",
+    "movement",
+    "authoritarian",
+    "islam",
+    "islamic",
+    "uprising",
+    "fieldwork",
+    "labour",
+    "migration",
+    "argues",
+    "elections",
+    "migrant",
+    "political"
+   ]
+  },
+  {
+   "topic": 10,
+   "insider_prop": 0.0072,
+   "outsider_prop": 0.03547,
+   "log2_ratio": -2.3013,
+   "jsd_contribution": 0.007368,
+   "leans": "outsider",
+   "words": [
+    "dead",
+    "levant",
+    "arabian",
+    "southern",
+    "valley",
+    "sheet",
+    "mediterranean",
+    "linnaeus",
+    "late",
+    "cal",
+    "rocks",
+    "sea",
+    "intersection",
+    "transform",
+    "shale",
+    "desert",
+    "rift",
+    "early",
+    "annotated",
+    "ordovician"
+   ],
+   "insider_words": [],
+   "outsider_words": [
+    "species",
+    "cal",
+    "assemblage",
+    "miocene",
+    "new",
+    "southern",
+    "ordovician",
+    "bones",
+    "northwest",
+    "dating",
+    "herbarium",
+    "evidence",
+    "genus",
+    "assemblages",
+    "nov",
+    "rift",
+    "age",
+    "discovered",
+    "late",
+    "eocene"
+   ]
+  },
+  {
+   "topic": 23,
+   "insider_prop": 0.04133,
+   "outsider_prop": 0.01172,
+   "log2_ratio": 1.8185,
+   "jsd_contribution": 0.006319,
+   "leans": "insider",
+   "words": [
+    "patients",
+    "cancer",
+    "diabetes",
+    "yes",
+    "asthma",
+    "diabetic",
+    "king",
+    "aki",
+    "type",
+    "mellitus",
+    "dialysis",
+    "common",
+    "records",
+    "shock",
+    "ckd",
+    "hospital",
+    "complications",
+    "center",
+    "organ",
+    "amman"
+   ],
+   "insider_words": [
+    "patients",
+    "stroke",
+    "aki",
+    "yes",
+    "mellitus",
+    "risk",
+    "hospital",
+    "asthma",
+    "thyroid",
+    "king",
+    "vte",
+    "retinopathy",
+    "university",
+    "diagnosed",
+    "common",
+    "complications",
+    "allergic",
+    "breast",
+    "organ",
+    "major"
+   ],
+   "outsider_words": []
+  },
+  {
+   "topic": 21,
+   "insider_prop": 0.11766,
+   "outsider_prop": 0.06684,
+   "log2_ratio": 0.8158,
+   "jsd_contribution": 0.005115,
+   "leans": "insider",
+   "words": [
+    "significant",
+    "sample",
+    "questionnaire",
+    "job",
+    "employee",
+    "employees",
+    "knowledge",
+    "intention",
+    "satisfaction",
+    "acceptance",
+    "descriptive",
+    "impact",
+    "statistically",
+    "intelligence",
+    "amman",
+    "showed",
+    "spss",
+    "mediating",
+    "distributed",
+    "questionnaires"
+   ],
+   "insider_words": [
+    "questionnaire",
+    "hrqol",
+    "knowledge",
+    "sample",
+    "participants",
+    "descriptive",
+    "sectional",
+    "significant",
+    "perceived",
+    "level",
+    "items",
+    "qol",
+    "showed",
+    "dimension",
+    "aimed",
+    "questionnaires",
+    "cross",
+    "self",
+    "correlational",
+    "quality"
+   ],
+   "outsider_words": [
+    "job",
+    "work",
+    "religiosity",
+    "employee",
+    "engagement",
+    "mindfulness",
+    "workplace",
+    "acceptance",
+    "supervisor",
+    "resilience",
+    "survey",
+    "behavior",
+    "construct",
+    "fit",
+    "relationship",
+    "efa",
+    "dissatisfaction",
+    "effects",
+    "employees",
+    "trust"
+   ]
+  },
+  {
+   "topic": 2,
+   "insider_prop": 0.04949,
+   "outsider_prop": 0.01891,
+   "log2_ratio": 1.3879,
+   "jsd_contribution": 0.005109,
+   "leans": "insider",
+   "words": [
+    "nurses",
+    "pharmacists",
+    "nursing",
+    "hospitals",
+    "physicians",
+    "medication",
+    "pharmacy",
+    "patients",
+    "dentists",
+    "amman",
+    "pharmacies",
+    "dental",
+    "healthcare",
+    "knowledge",
+    "prescribing",
+    "sap",
+    "adherence",
+    "medications",
+    "compliance",
+    "hcps"
+   ],
+   "insider_words": [
+    "pharmacists",
+    "nurses",
+    "hcps",
+    "dental",
+    "icu",
+    "dentists",
+    "pharmacies",
+    "pain",
+    "medication",
+    "dying",
+    "prescribing",
+    "medications",
+    "sap",
+    "physicians",
+    "cpr",
+    "prescriptions",
+    "total",
+    "pharmacist",
+    "conclusion",
+    "methods"
+   ],
+   "outsider_words": []
+  },
+  {
+   "topic": 13,
+   "insider_prop": 0.05548,
+   "outsider_prop": 0.02367,
+   "log2_ratio": 1.2291,
+   "jsd_contribution": 0.004745,
+   "leans": "insider",
+   "words": [
+    "statistically",
+    "females",
+    "significant",
+    "males",
+    "vitamin",
+    "mean",
+    "control",
+    "deficiency",
+    "gender",
+    "sample",
+    "showed",
+    "total",
+    "level",
+    "ramadan",
+    "type",
+    "female",
+    "male",
+    "aimed",
+    "percentage",
+    "hand"
+   ],
+   "insider_words": [
+    "vitamin",
+    "significantly",
+    "significant",
+    "cholesterol",
+    "level",
+    "total",
+    "statistically",
+    "participants",
+    "bmi",
+    "type",
+    "osteoporosis",
+    "associated",
+    "years",
+    "serum",
+    "control",
+    "mean",
+    "blood",
+    "subjects",
+    "levels",
+    "dyslipidemia"
+   ],
+   "outsider_words": [
+    "weight",
+    "thickness",
+    "iron",
+    "molar",
+    "group",
+    "class",
+    "length",
+    "calculated",
+    "indices",
+    "pairwise",
+    "body",
+    "difference",
+    "vas",
+    "skeletal",
+    "weeks",
+    "reference",
+    "genders",
+    "age",
+    "sbp",
+    "pcos"
+   ]
+  },
+  {
+   "topic": 24,
+   "insider_prop": 0.07084,
+   "outsider_prop": 0.03428,
+   "log2_ratio": 1.0474,
+   "jsd_contribution": 0.004685,
+   "leans": "insider",
+   "words": [
+    "students",
+    "university",
+    "amman",
+    "universities",
+    "favor",
+    "learning",
+    "efl",
+    "degree",
+    "consisted",
+    "experimental",
+    "level",
+    "recommends",
+    "descriptive",
+    "knowledge",
+    "distance",
+    "researchers",
+    "significant",
+    "attributed",
+    "showed",
+    "achieve"
+   ],
+   "insider_words": [
+    "students",
+    "learning",
+    "university",
+    "knowledge",
+    "distance",
+    "readiness",
+    "degree",
+    "level",
+    "humanities",
+    "youtube",
+    "descriptive",
+    "favor",
+    "technical",
+    "excellence",
+    "competencies",
+    "sciences",
+    "universities",
+    "prepared",
+    "faculties",
+    "faculty"
+   ],
+   "outsider_words": [
+    "education",
+    "stanford",
+    "stem",
+    "school",
+    "heis",
+    "module",
+    "educational",
+    "teacher",
+    "schooling",
+    "training",
+    "reality",
+    "mentorship",
+    "digital",
+    "literacy",
+    "pre",
+    "virtual",
+    "engagement",
+    "programmes",
+    "psychologists",
+    "mentors"
+   ]
+  },
+  {
+   "topic": 19,
+   "insider_prop": 0.02245,
+   "outsider_prop": 0.05099,
+   "log2_ratio": -1.1836,
+   "jsd_contribution": 0.004108,
+   "leans": "outsider",
+   "words": [
+    "archaeological",
+    "heritage",
+    "levant",
+    "bronze",
+    "site",
+    "kingdom",
+    "construction",
+    "sites",
+    "archaeology",
+    "architecture",
+    "ancient",
+    "architectural",
+    "neolithic",
+    "pottery",
+    "byzantine",
+    "mediterranean",
+    "excavations",
+    "roman",
+    "bce",
+    "iron"
+   ],
+   "insider_words": [
+    "construction",
+    "spread",
+    "elements",
+    "emphasis",
+    "aims",
+    "insulation",
+    "analytical",
+    "architectural",
+    "engineers",
+    "concrete",
+    "concluded",
+    "main",
+    "spreading",
+    "traditional",
+    "materials",
+    "certain",
+    "walls",
+    "importance",
+    "structure",
+    "processes"
+   ],
+   "outsider_words": [
+    "archaeological",
+    "levant",
+    "neolithic",
+    "bronze",
+    "millennium",
+    "architecture",
+    "byzantine",
+    "excavations",
+    "roman",
+    "development",
+    "bce",
+    "settlement",
+    "europe",
+    "pottery",
+    "dating",
+    "republic",
+    "glass",
+    "unesco",
+    "chronological",
+    "ceramic"
+   ]
+  },
+  {
+   "topic": 15,
+   "insider_prop": 0.01359,
+   "outsider_prop": 0.03613,
+   "log2_ratio": -1.4109,
+   "jsd_contribution": 0.003825,
+   "leans": "outsider",
+   "words": [
+    "metaphors",
+    "arabic",
+    "ibn",
+    "book",
+    "metaphor",
+    "death",
+    "chapter",
+    "chapters",
+    "modernity",
+    "holy",
+    "fragments",
+    "translators",
+    "humor",
+    "doctrine",
+    "dead",
+    "books",
+    "story",
+    "modernism",
+    "ben",
+    "source"
+   ],
+   "insider_words": [],
+   "outsider_words": [
+    "chapter",
+    "chapters",
+    "book",
+    "work",
+    "time",
+    "modernity",
+    "life",
+    "ibn",
+    "tradition",
+    "volume",
+    "century",
+    "thought",
+    "modernism",
+    "editors",
+    "just",
+    "exile",
+    "like",
+    "doctrine",
+    "fragments",
+    "later"
+   ]
+  },
+  {
+   "topic": 14,
+   "insider_prop": 0.00684,
+   "outsider_prop": 0.02315,
+   "log2_ratio": -1.7598,
+   "jsd_contribution": 0.003381,
+   "leans": "outsider",
+   "words": [
+    "jerusalem",
+    "arab",
+    "abu",
+    "isa",
+    "june",
+    "ben",
+    "mae",
+    "desert",
+    "kingdom",
+    "king",
+    "minister",
+    "tan",
+    "affairs",
+    "bank",
+    "rev",
+    "amman",
+    "peace",
+    "oslo",
+    "arabs",
+    "nguyen"
+   ],
+   "insider_words": [],
+   "outsider_words": [
+    "soviet",
+    "london",
+    "june",
+    "war",
+    "isa",
+    "minister",
+    "ben",
+    "mae",
+    "michael",
+    "york",
+    "moscow",
+    "affairs",
+    "president",
+    "studies",
+    "routledge",
+    "peace",
+    "oslo",
+    "july",
+    "april",
+    "mission"
+   ]
+  },
+  {
+   "topic": 11,
+   "insider_prop": 0.03202,
+   "outsider_prop": 0.06049,
+   "log2_ratio": -0.9179,
+   "jsd_contribution": 0.003213,
+   "leans": "outsider",
+   "words": [
+    "humanitarian",
+    "uae",
+    "legal",
+    "protection",
+    "law",
+    "aid",
+    "laws",
+    "public",
+    "security",
+    "integrity",
+    "administrative",
+    "governmental",
+    "fraud",
+    "compliance",
+    "forensic",
+    "authority",
+    "international",
+    "icc",
+    "standards",
+    "damage"
+   ],
+   "insider_words": [
+    "public",
+    "government",
+    "administrative",
+    "compliance",
+    "forensic",
+    "regulations",
+    "legislation",
+    "private",
+    "cyber",
+    "arbitration",
+    "rules",
+    "constitutional",
+    "citizens",
+    "liability",
+    "subject",
+    "constitution",
+    "judges",
+    "jurisdiction",
+    "right",
+    "reasoning"
+   ],
+   "outsider_words": [
+    "states",
+    "policy",
+    "union",
+    "state",
+    "attacks",
+    "terrorist",
+    "foreign",
+    "european",
+    "regime",
+    "actors",
+    "humanitarian",
+    "case",
+    "terrorism",
+    "corruption",
+    "dan",
+    "assistance",
+    "uae",
+    "cooperation",
+    "judgment",
+    "diplomatic"
+   ]
+  },
+  {
+   "topic": 8,
+   "insider_prop": 0.00431,
+   "outsider_prop": 0.01548,
+   "log2_ratio": -1.8428,
+   "jsd_contribution": 0.002409,
+   "leans": "outsider",
+   "words": [
+    "middle",
+    "east",
+    "mena",
+    "region",
+    "north",
+    "west",
+    "angeles",
+    "los",
+    "color",
+    "southwest",
+    "pan",
+    "understudied",
+    "southern",
+    "mar",
+    "base",
+    "disproportionate",
+    "backgrounds",
+    "valley",
+    "geographic",
+    "mega"
+   ],
+   "insider_words": [],
+   "outsider_words": []
+  },
+  {
+   "topic": 6,
+   "insider_prop": 0.01698,
+   "outsider_prop": 0.0074,
+   "log2_ratio": 1.1985,
+   "jsd_contribution": 0.001396,
+   "leans": "insider",
+   "words": [
+    "polymorphisms",
+    "inflammatory",
+    "deficiency",
+    "diabetic",
+    "genetic",
+    "cytokine",
+    "snps",
+    "amino",
+    "variant",
+    "genotype",
+    "acid",
+    "recessive",
+    "variants",
+    "disorder",
+    "polymorphic",
+    "ovarian",
+    "association",
+    "genetics",
+    "mda",
+    "autosomal"
+   ],
+   "insider_words": [],
+   "outsider_words": []
+  },
+  {
+   "topic": 26,
+   "insider_prop": 0.00657,
+   "outsider_prop": 0.01447,
+   "log2_ratio": -1.1389,
+   "jsd_contribution": 0.001096,
+   "leans": "outsider",
+   "words": [
+    "bear",
+    "counts",
+    "bird",
+    "wetland",
+    "great",
+    "bay",
+    "lake",
+    "reserves",
+    "survey",
+    "conservation",
+    "birds",
+    "dead",
+    "wild",
+    "site",
+    "taxonomic",
+    "domestication",
+    "gps",
+    "desert",
+    "fall",
+    "reserve"
+   ],
+   "insider_words": [],
+   "outsider_words": []
+  },
+  {
+   "topic": 4,
+   "insider_prop": 0.01469,
+   "outsider_prop": 0.00684,
+   "log2_ratio": 1.1022,
+   "jsd_contribution": 0.001056,
+   "leans": "insider",
+   "words": [
+    "adherence",
+    "medication",
+    "drugs",
+    "radiation",
+    "adherent",
+    "dosing",
+    "received",
+    "metformin",
+    "compensation",
+    "drug",
+    "corporation",
+    "prophylactic",
+    "ras",
+    "switching",
+    "administration",
+    "events",
+    "sessions",
+    "prophylaxis",
+    "dosage",
+    "headache"
+   ],
+   "insider_words": [],
+   "outsider_words": []
+  },
+  {
+   "topic": 30,
+   "insider_prop": 0.03107,
+   "outsider_prop": 0.04596,
+   "log2_ratio": -0.5647,
+   "jsd_contribution": 0.001044,
+   "leans": "outsider",
+   "words": [
+    "researchers",
+    "studies",
+    "exists",
+    "future",
+    "current",
+    "yes",
+    "literature",
+    "sci",
+    "donors",
+    "addition",
+    "comprehensive",
+    "impact",
+    "date",
+    "applications",
+    "including",
+    "review",
+    "followed",
+    "recommendations",
+    "issue",
+    "criteria"
+   ],
+   "insider_words": [
+    "exists",
+    "yes",
+    "recent",
+    "studies",
+    "donation",
+    "current",
+    "researchers",
+    "number",
+    "sci",
+    "comprehensive",
+    "topic",
+    "recommendations",
+    "regarding",
+    "future",
+    "attention",
+    "related",
+    "worldwide",
+    "important",
+    "aspects",
+    "previous"
+   ],
+   "outsider_words": [
+    "publications",
+    "articles",
+    "evidence",
+    "papers",
+    "authors",
+    "systematic",
+    "review",
+    "bibliometric",
+    "world",
+    "global",
+    "international",
+    "collaborations",
+    "table",
+    "kong",
+    "decade",
+    "example",
+    "hong",
+    "forward",
+    "cited",
+    "database"
+   ]
+  },
+  {
+   "topic": 22,
+   "insider_prop": 0.04335,
+   "outsider_prop": 0.02925,
+   "log2_ratio": 0.5675,
+   "jsd_contribution": 0.000994,
+   "leans": "insider",
+   "words": [
+    "covid",
+    "pandemic",
+    "vaccine",
+    "hesitancy",
+    "ipv",
+    "vaccination",
+    "coronavirus",
+    "corona",
+    "workers",
+    "disease",
+    "vaccines",
+    "public",
+    "spread",
+    "influenza",
+    "awareness",
+    "virus",
+    "breastfeeding",
+    "measures",
+    "participants",
+    "lockdown"
+   ],
+   "insider_words": [
+    "covid",
+    "women",
+    "postpartum",
+    "breastfeeding",
+    "pregnancy",
+    "pregnant",
+    "lockdown",
+    "participants",
+    "mothers",
+    "pandemic",
+    "srh",
+    "influenza",
+    "public",
+    "husbands",
+    "disease",
+    "hpv",
+    "awareness",
+    "infection",
+    "worldwide",
+    "baby"
+   ],
+   "outsider_words": [
+    "workers",
+    "health",
+    "lmics",
+    "hesitancy",
+    "vaccine",
+    "rates",
+    "million",
+    "surveys",
+    "hiv",
+    "inequalities",
+    "socioeconomic",
+    "contacts",
+    "anc",
+    "vaccination",
+    "measles",
+    "population",
+    "hcw",
+    "decline",
+    "dalys",
+    "caesarean"
+   ]
+  },
+  {
+   "topic": 29,
+   "insider_prop": 0.01757,
+   "outsider_prop": 0.02794,
+   "log2_ratio": -0.6695,
+   "jsd_contribution": 0.00086,
+   "leans": "outsider",
+   "words": [
+    "water",
+    "dead",
+    "thermal",
+    "amman",
+    "salt",
+    "collector",
+    "lake",
+    "flows",
+    "arid",
+    "groundwater",
+    "bay",
+    "aquifer",
+    "cooling",
+    "hydrological",
+    "desert",
+    "valley",
+    "ventilation",
+    "sea",
+    "spring",
+    "river"
+   ],
+   "insider_words": [],
+   "outsider_words": [
+    "lake",
+    "flows",
+    "salt",
+    "hydrological",
+    "surface",
+    "bay",
+    "sea",
+    "subsidence",
+    "fall",
+    "saline",
+    "elevation",
+    "groundwater",
+    "anomalies",
+    "river",
+    "subsurface",
+    "streamflow",
+    "pulses",
+    "sediments",
+    "reservoirs",
+    "valley"
+   ]
+  },
+  {
+   "topic": 9,
+   "insider_prop": 0.03237,
+   "outsider_prop": 0.02245,
+   "log2_ratio": 0.528,
+   "jsd_contribution": 0.000651,
+   "leans": "insider",
+   "words": [
+    "extract",
+    "extracts",
+    "wastewater",
+    "oil",
+    "ray",
+    "activity",
+    "plants",
+    "aqueous",
+    "barley",
+    "olive",
+    "antioxidant",
+    "plant",
+    "acid",
+    "essential",
+    "vitro",
+    "acc",
+    "methanol",
+    "phytochemical",
+    "corrosion",
+    "herbs"
+   ],
+   "insider_words": [
+    "acid",
+    "herbs",
+    "oil",
+    "herbicides",
+    "seedlings",
+    "phenolic",
+    "content",
+    "flowering",
+    "aromatic",
+    "extracts",
+    "acids",
+    "essential",
+    "palm",
+    "concentration",
+    "antioxidant",
+    "vocs",
+    "total",
+    "sodium",
+    "tested",
+    "radical"
+   ],
+   "outsider_words": [
+    "eos",
+    "acc",
+    "citrus",
+    "ray",
+    "plants",
+    "accessions",
+    "rich",
+    "seed",
+    "solanum",
+    "plant",
+    "resin",
+    "fruit",
+    "leaf",
+    "phytochemicals",
+    "tomato",
+    "honey",
+    "ppm",
+    "greenhouse",
+    "landraces",
+    "dissolution"
+   ]
+  },
+  {
+   "topic": 28,
+   "insider_prop": 0.02139,
+   "outsider_prop": 0.01499,
+   "log2_ratio": 0.5133,
+   "jsd_contribution": 0.000409,
+   "leans": "insider",
+   "words": [
+    "antibiotics",
+    "antibiotic",
+    "rsv",
+    "tomato",
+    "brucellosis",
+    "antimicrobial",
+    "pylori",
+    "respiratory",
+    "zoonotic",
+    "virus",
+    "salmonella",
+    "mosaic",
+    "sheep",
+    "mpox",
+    "resistance",
+    "tested",
+    "eradication",
+    "aureus",
+    "baumannii",
+    "symptoms"
+   ],
+   "insider_words": [
+    "pylori",
+    "mpox",
+    "antibiotics",
+    "antimicrobial",
+    "antibiotic",
+    "infection",
+    "culture",
+    "isolated",
+    "colistin",
+    "pneumococcal",
+    "bacteria",
+    "uti",
+    "bacterial",
+    "vancomycin",
+    "vaccinated",
+    "urine",
+    "seropositivity",
+    "stool",
+    "pathogens",
+    "seroprevalence"
+   ],
+   "outsider_words": []
+  },
+  {
+   "topic": 12,
+   "insider_prop": 0.01857,
+   "outsider_prop": 0.01302,
+   "log2_ratio": 0.5116,
+   "jsd_contribution": 0.000353,
+   "leans": "insider",
+   "words": [
+    "smoking",
+    "mental",
+    "sleep",
+    "sports",
+    "dependence",
+    "poisoning",
+    "girls",
+    "violence",
+    "problems",
+    "habits",
+    "gender",
+    "substances",
+    "cigarette",
+    "walking",
+    "sleeping",
+    "herbal",
+    "addiction",
+    "cigarettes",
+    "male",
+    "pour"
+   ],
+   "insider_words": [],
+   "outsider_words": []
+  },
+  {
+   "topic": 16,
+   "insider_prop": 0.02679,
+   "outsider_prop": 0.02017,
+   "log2_ratio": 0.4095,
+   "jsd_contribution": 0.000338,
+   "leans": "insider",
+   "words": [
+    "marketing",
+    "customer",
+    "hotels",
+    "customers",
+    "hotel",
+    "loyalty",
+    "brand",
+    "pharmaceutical",
+    "chain",
+    "star",
+    "hospitality",
+    "supply",
+    "tourism",
+    "management",
+    "lean",
+    "purchasing",
+    "recycling",
+    "service",
+    "commerce",
+    "industrial"
+   ],
+   "insider_words": [
+    "lean",
+    "marketing",
+    "customer",
+    "customers",
+    "brand",
+    "milk",
+    "advertisements",
+    "coffee",
+    "chain",
+    "products",
+    "recycling",
+    "manufacturing",
+    "purchasing",
+    "commercial",
+    "efficiency",
+    "furniture",
+    "selling",
+    "savings",
+    "image",
+    "quality"
+   ],
+   "outsider_words": [
+    "billion",
+    "production",
+    "destination",
+    "demand",
+    "hospitality",
+    "chains",
+    "suppliers",
+    "product",
+    "commodity",
+    "tier",
+    "sigma",
+    "tourism",
+    "earned",
+    "logistics",
+    "import",
+    "textile",
+    "market",
+    "imported",
+    "destinations",
+    "exports"
+   ]
+  },
+  {
+   "topic": 3,
+   "insider_prop": 0.02861,
+   "outsider_prop": 0.02187,
+   "log2_ratio": 0.3877,
+   "jsd_contribution": 0.000326,
+   "leans": "insider",
+   "words": [
+    "arabic",
+    "phonological",
+    "marriage",
+    "reading",
+    "deaf",
+    "family",
+    "asd",
+    "amman",
+    "phrase",
+    "syntactic",
+    "phrases",
+    "disabilities",
+    "word",
+    "dialect",
+    "speakers",
+    "articulation",
+    "pragmatic",
+    "passage",
+    "dialects",
+    "investigates"
+   ],
+   "insider_words": [
+    "phonological",
+    "children",
+    "parents",
+    "mothers",
+    "articulation",
+    "word",
+    "modal",
+    "parenting",
+    "hearing",
+    "efs",
+    "wives",
+    "naming",
+    "retirement",
+    "signs",
+    "old",
+    "reading",
+    "verbal",
+    "autistic",
+    "phrases",
+    "spontaneous"
+   ],
+   "outsider_words": [
+    "marriage",
+    "family",
+    "child",
+    "disabilities",
+    "families",
+    "malay",
+    "separation",
+    "dialects",
+    "mci",
+    "giving",
+    "listening",
+    "childcare",
+    "siblings",
+    "impairment",
+    "spouse",
+    "trajectories",
+    "timing",
+    "pictures",
+    "english",
+    "speakers"
+   ]
+  },
+  {
+   "topic": 27,
+   "insider_prop": 0.01655,
+   "outsider_prop": 0.02193,
+   "log2_ratio": -0.4058,
+   "jsd_contribution": 0.000272,
+   "leans": "outsider",
+   "words": [
+    "amman",
+    "city",
+    "roads",
+    "spaces",
+    "urbanization",
+    "residential",
+    "intersection",
+    "built",
+    "governorate",
+    "bus",
+    "settlements",
+    "crashes",
+    "planning",
+    "safety",
+    "residents",
+    "comfort",
+    "vehicles",
+    "locals",
+    "infrastructure",
+    "settlement"
+   ],
+   "insider_words": [],
+   "outsider_words": [
+    "urban",
+    "urbanization",
+    "mobility",
+    "local",
+    "land",
+    "border",
+    "cities",
+    "zones",
+    "geographic",
+    "railway",
+    "infrastructure",
+    "spatial",
+    "compact",
+    "travel",
+    "regional",
+    "disaster",
+    "exposure",
+    "trips",
+    "development",
+    "villages"
+   ]
+  },
+  {
+   "topic": 7,
+   "insider_prop": 0.04362,
+   "outsider_prop": 0.03823,
+   "log2_ratio": 0.1901,
+   "jsd_contribution": 0.000128,
+   "leans": "insider",
+   "words": [
+    "performance",
+    "proposed",
+    "cloud",
+    "computing",
+    "ahp",
+    "speed",
+    "ann",
+    "design",
+    "software",
+    "artificial",
+    "analytical",
+    "simulation",
+    "pavement",
+    "applications",
+    "techniques",
+    "neural",
+    "utilized",
+    "decision",
+    "intelligence",
+    "utilizing"
+   ],
+   "insider_words": [
+    "proposed",
+    "svm",
+    "cloud",
+    "classification",
+    "voltage",
+    "ann",
+    "errors",
+    "pavement",
+    "arima",
+    "prediction",
+    "compression",
+    "performance",
+    "machine",
+    "forecasting",
+    "utilized",
+    "forecast",
+    "software",
+    "classifiers",
+    "installed",
+    "iot"
+   ],
+   "outsider_words": [
+    "fuzzy",
+    "datasets",
+    "deep",
+    "dimensional",
+    "measurements",
+    "time",
+    "entropy",
+    "real",
+    "mph",
+    "imagery",
+    "aerial",
+    "segmentation",
+    "criteria",
+    "drone",
+    "applied",
+    "pipeline",
+    "wavelet",
+    "machines",
+    "order",
+    "parameters"
+   ]
+  },
+  {
+   "topic": 18,
+   "insider_prop": 0.08047,
+   "outsider_prop": 0.08692,
+   "log2_ratio": -0.1113,
+   "jsd_contribution": 9e-05,
+   "leans": "outsider",
+   "words": [
+    "hrm",
+    "management",
+    "organizational",
+    "leadership",
+    "practices",
+    "knowledge",
+    "organizations",
+    "strategies",
+    "aims",
+    "design",
+    "culture",
+    "empowering",
+    "approach",
+    "adoption",
+    "managers",
+    "role",
+    "enhance",
+    "transformational",
+    "enhancing",
+    "systems"
+   ],
+   "insider_words": [
+    "strategies",
+    "services",
+    "approach",
+    "implementation",
+    "community",
+    "empowerment",
+    "design",
+    "aims",
+    "identify",
+    "knowledge",
+    "perspectives",
+    "perceptions",
+    "clients",
+    "decision",
+    "management",
+    "importance",
+    "service",
+    "readiness",
+    "success",
+    "objectives"
+   ],
+   "outsider_words": [
+    "stakeholders",
+    "hrm",
+    "interventions",
+    "settings",
+    "resilience",
+    "innovative",
+    "interviews",
+    "collaborations",
+    "informant",
+    "contexts",
+    "local",
+    "work",
+    "development",
+    "empowering",
+    "opportunities",
+    "engagement",
+    "project",
+    "capacity",
+    "case",
+    "facilitated"
+   ]
+  },
+  {
+   "topic": 20,
+   "insider_prop": 0.10998,
+   "outsider_prop": 0.10494,
+   "log2_ratio": 0.0678,
+   "jsd_contribution": 4.3e-05,
+   "leans": "insider",
+   "words": [
+    "amman",
+    "performance",
+    "banks",
+    "accounting",
+    "audit",
+    "impact",
+    "finance",
+    "ownership",
+    "listed",
+    "relationship",
+    "islamic",
+    "companies",
+    "organizational",
+    "effect",
+    "disclosure",
+    "ais",
+    "management",
+    "auditors",
+    "significant",
+    "strategic"
+   ],
+   "insider_words": [
+    "audit",
+    "banks",
+    "companies",
+    "commercial",
+    "financial",
+    "fees",
+    "significant",
+    "auditors",
+    "dividend",
+    "hypotheses",
+    "banking",
+    "earnings",
+    "employees",
+    "amman",
+    "payment",
+    "statistically",
+    "company",
+    "size",
+    "impact",
+    "inclusion"
+   ],
+   "outsider_words": [
+    "investment",
+    "finance",
+    "labour",
+    "market",
+    "markets",
+    "employment",
+    "economic",
+    "bank",
+    "labor",
+    "inflows",
+    "esg",
+    "uae",
+    "mena",
+    "avoidance",
+    "digitalization",
+    "wage",
+    "oil",
+    "remittances",
+    "financing",
+    "panel"
+   ]
+  },
+  {
+   "topic": 25,
+   "insider_prop": 0.01281,
+   "outsider_prop": 0.01163,
+   "log2_ratio": 0.1395,
+   "jsd_contribution": 2.1e-05,
+   "leans": "insider",
+   "words": [
+    "mobile",
+    "digital",
+    "link",
+    "dietary",
+    "supplements",
+    "smartphone",
+    "practices",
+    "apps",
+    "fast",
+    "mediterranean",
+    "safety",
+    "patterns",
+    "bread",
+    "media",
+    "hygienic",
+    "vegetables",
+    "recommended",
+    "phones",
+    "consuming",
+    "wasting"
+   ],
+   "insider_words": [],
+   "outsider_words": []
+  },
+  {
+   "topic": 5,
+   "insider_prop": 0.0217,
+   "outsider_prop": 0.021,
+   "log2_ratio": 0.0472,
+   "jsd_contribution": 4e-06,
+   "leans": "insider",
+   "words": [
+    "sustainable",
+    "solar",
+    "green",
+    "smart",
+    "engine",
+    "environmental",
+    "photovoltaic",
+    "building",
+    "shale",
+    "sustainability",
+    "wind",
+    "buildings",
+    "energy",
+    "heating",
+    "penetration",
+    "diesel",
+    "turbines",
+    "panels",
+    "evs",
+    "depletion"
+   ],
+   "insider_words": [
+    "solar",
+    "energy",
+    "photovoltaic",
+    "wind",
+    "environmental",
+    "diesel",
+    "building",
+    "installation",
+    "turbine",
+    "power",
+    "shale",
+    "electricity",
+    "heating",
+    "evs",
+    "panels",
+    "turbines",
+    "installed",
+    "efficiency",
+    "buildings",
+    "green"
+   ],
+   "outsider_words": [
+    "sustainable",
+    "change",
+    "nuclear",
+    "development",
+    "climate",
+    "emissions",
+    "hydrogen",
+    "maritime",
+    "resilience",
+    "eco",
+    "global",
+    "adaptation",
+    "pipeline",
+    "res",
+    "engine",
+    "transition",
+    "impacts",
+    "economic",
+    "port",
+    "investment"
+   ]
+  },
+  {
+   "topic": 1,
+   "insider_prop": 0.0133,
+   "outsider_prop": 0.0135,
+   "log2_ratio": -0.0221,
+   "jsd_contribution": 1e-06,
+   "leans": "outsider",
+   "words": [
+    "electronic",
+    "technology",
+    "usage",
+    "ease",
+    "internet",
+    "platforms",
+    "website",
+    "usefulness",
+    "media",
+    "libraries",
+    "distributed",
+    "privacy",
+    "sharing",
+    "knowledge",
+    "relied",
+    "availability",
+    "collect",
+    "public",
+    "posted",
+    "credibility"
+   ],
+   "insider_words": [],
+   "outsider_words": []
+  }
+ ],
+ "by_field": {
+  "Agricultural and Biological Sciences": {
+   "summary": {
+    "mentioned_country": "jordan",
+    "field": "Agricultural and Biological Sciences",
+    "domain": "Life Sciences & Biomedicine",
+    "system": "periphery",
+    "n_insider": 54,
+    "n_outsider": 66,
+    "jsd": 0.123277,
+    "jsd_null": 0.029716,
+    "jsd_null_sd": 0.008716,
+    "jsd_excess": 0.093562,
+    "p_perm": 0.009901,
+    "tv": 0.346016,
+    "tv_null": 0.145467,
+    "tv_excess": 0.200549
+   },
+   "topics": [
+    {
+     "topic": 10,
+     "insider_prop": 0.04272,
+     "outsider_prop": 0.19293,
+     "log2_ratio": -2.175,
+     "jsd_contribution": 0.037363,
+     "leans": "outsider"
+    },
+    {
+     "topic": 9,
+     "insider_prop": 0.37543,
+     "outsider_prop": 0.18322,
+     "log2_ratio": 1.0349,
+     "jsd_contribution": 0.024344,
+     "leans": "insider"
+    },
+    {
+     "topic": 24,
+     "insider_prop": 0.02596,
+     "outsider_prop": 0.00133,
+     "log2_ratio": 4.2921,
+     "jsd_contribution": 0.00982,
+     "leans": "insider"
+    },
+    {
+     "topic": 17,
+     "insider_prop": 0.00144,
+     "outsider_prop": 0.02162,
+     "log2_ratio": -3.9064,
+     "jsd_contribution": 0.007642,
+     "leans": "outsider"
+    },
+    {
+     "topic": 13,
+     "insider_prop": 0.03969,
+     "outsider_prop": 0.01009,
+     "log2_ratio": 1.9755,
+     "jsd_contribution": 0.006786,
+     "leans": "insider"
+    },
+    {
+     "topic": 15,
+     "insider_prop": 0.00162,
+     "outsider_prop": 0.01928,
+     "log2_ratio": -3.5763,
+     "jsd_contribution": 0.006345,
+     "leans": "outsider"
+    },
+    {
+     "topic": 8,
+     "insider_prop": 0.00452,
+     "outsider_prop": 0.02182,
+     "log2_ratio": -2.2713,
+     "jsd_contribution": 0.00446,
+     "leans": "outsider"
+    },
+    {
+     "topic": 28,
+     "insider_prop": 0.1019,
+     "outsider_prop": 0.15225,
+     "log2_ratio": -0.5793,
+     "jsd_contribution": 0.003622,
+     "leans": "outsider"
+    },
+    {
+     "topic": 22,
+     "insider_prop": 0.01512,
+     "outsider_prop": 0.00305,
+     "log2_ratio": 2.3075,
+     "jsd_contribution": 0.00315,
+     "leans": "insider"
+    },
+    {
+     "topic": 19,
+     "insider_prop": 0.01744,
+     "outsider_prop": 0.03808,
+     "log2_ratio": -1.1263,
+     "jsd_contribution": 0.002833,
+     "leans": "outsider"
+    },
+    {
+     "topic": 25,
+     "insider_prop": 0.04388,
+     "outsider_prop": 0.02159,
+     "log2_ratio": 1.0232,
+     "jsd_contribution": 0.002793,
+     "leans": "insider"
+    },
+    {
+     "topic": 14,
+     "insider_prop": 0.00437,
+     "outsider_prop": 0.01579,
+     "log2_ratio": -1.8524,
+     "jsd_contribution": 0.002476,
+     "leans": "outsider"
+    },
+    {
+     "topic": 30,
+     "insider_prop": 0.01447,
+     "outsider_prop": 0.03066,
+     "log2_ratio": -1.0836,
+     "jsd_contribution": 0.002143,
+     "leans": "outsider"
+    },
+    {
+     "topic": 27,
+     "insider_prop": 0.00774,
+     "outsider_prop": 0.01774,
+     "log2_ratio": -1.1975,
+     "jsd_contribution": 0.001456,
+     "leans": "outsider"
+    },
+    {
+     "topic": 26,
+     "insider_prop": 0.05254,
+     "outsider_prop": 0.07346,
+     "log2_ratio": -0.4834,
+     "jsd_contribution": 0.001258,
+     "leans": "outsider"
+    },
+    {
+     "topic": 21,
+     "insider_prop": 0.01902,
+     "outsider_prop": 0.00969,
+     "log2_ratio": 0.9722,
+     "jsd_contribution": 0.001112,
+     "leans": "insider"
+    },
+    {
+     "topic": 23,
+     "insider_prop": 0.00976,
+     "outsider_prop": 0.00394,
+     "log2_ratio": 1.3095,
+     "jsd_contribution": 0.000922,
+     "leans": "insider"
+    },
+    {
+     "topic": 7,
+     "insider_prop": 0.04271,
+     "outsider_prop": 0.0297,
+     "log2_ratio": 0.5243,
+     "jsd_contribution": 0.000848,
+     "leans": "insider"
+    },
+    {
+     "topic": 2,
+     "insider_prop": 0.0069,
+     "outsider_prop": 0.00237,
+     "log2_ratio": 1.5437,
+     "jsd_contribution": 0.000835,
+     "leans": "insider"
+    },
+    {
+     "topic": 4,
+     "insider_prop": 0.00843,
+     "outsider_prop": 0.0036,
+     "log2_ratio": 1.2273,
+     "jsd_contribution": 0.00072,
+     "leans": "insider"
+    },
+    {
+     "topic": 29,
+     "insider_prop": 0.04746,
+     "outsider_prop": 0.03536,
+     "log2_ratio": 0.4246,
+     "jsd_contribution": 0.00064,
+     "leans": "insider"
+    },
+    {
+     "topic": 18,
+     "insider_prop": 0.00883,
+     "outsider_prop": 0.01475,
+     "log2_ratio": -0.7406,
+     "jsd_contribution": 0.000542,
+     "leans": "outsider"
+    },
+    {
+     "topic": 1,
+     "insider_prop": 0.00562,
+     "outsider_prop": 0.00899,
+     "log2_ratio": -0.6781,
+     "jsd_contribution": 0.000283,
+     "leans": "outsider"
+    },
+    {
+     "topic": 12,
+     "insider_prop": 0.00387,
+     "outsider_prop": 0.00185,
+     "log2_ratio": 1.0649,
+     "jsd_contribution": 0.000263,
+     "leans": "insider"
+    },
+    {
+     "topic": 11,
+     "insider_prop": 0.0086,
+     "outsider_prop": 0.00579,
+     "log2_ratio": 0.572,
+     "jsd_contribution": 0.0002,
+     "leans": "insider"
+    },
+    {
+     "topic": 16,
+     "insider_prop": 0.02062,
+     "outsider_prop": 0.01612,
+     "log2_ratio": 0.3553,
+     "jsd_contribution": 0.000199,
+     "leans": "insider"
+    },
+    {
+     "topic": 6,
+     "insider_prop": 0.04269,
+     "outsider_prop": 0.03689,
+     "log2_ratio": 0.2109,
+     "jsd_contribution": 0.000153,
+     "leans": "insider"
+    },
+    {
+     "topic": 20,
+     "insider_prop": 0.00711,
+     "outsider_prop": 0.00876,
+     "log2_ratio": -0.3001,
+     "jsd_contribution": 6.2e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 3,
+     "insider_prop": 0.00189,
+     "outsider_prop": 0.00209,
+     "log2_ratio": -0.1427,
+     "jsd_contribution": 4e-06,
+     "leans": "outsider"
+    },
+    {
+     "topic": 5,
+     "insider_prop": 0.01765,
+     "outsider_prop": 0.01719,
+     "log2_ratio": 0.0384,
+     "jsd_contribution": 2e-06,
+     "leans": "insider"
+    }
+   ]
+  },
+  "Arts and Humanities": {
+   "summary": {
+    "mentioned_country": "jordan",
+    "field": "Arts and Humanities",
+    "domain": "Social Sciences",
+    "system": "periphery",
+    "n_insider": 66,
+    "n_outsider": 113,
+    "jsd": 0.068809,
+    "jsd_null": 0.013541,
+    "jsd_null_sd": 0.005102,
+    "jsd_excess": 0.055268,
+    "p_perm": 0.009901,
+    "tv": 0.273787,
+    "tv_null": 0.101118,
+    "tv_excess": 0.172669
+   },
+   "topics": [
+    {
+     "topic": 3,
+     "insider_prop": 0.14472,
+     "outsider_prop": 0.06013,
+     "log2_ratio": 1.2671,
+     "jsd_contribution": 0.012982,
+     "leans": "insider"
+    },
+    {
+     "topic": 21,
+     "insider_prop": 0.06248,
+     "outsider_prop": 0.01408,
+     "log2_ratio": 2.1498,
+     "jsd_contribution": 0.011924,
+     "leans": "insider"
+    },
+    {
+     "topic": 24,
+     "insider_prop": 0.08955,
+     "outsider_prop": 0.03187,
+     "log2_ratio": 1.4907,
+     "jsd_contribution": 0.010295,
+     "leans": "insider"
+    },
+    {
+     "topic": 19,
+     "insider_prop": 0.1149,
+     "outsider_prop": 0.20963,
+     "log2_ratio": -0.8674,
+     "jsd_contribution": 0.010119,
+     "leans": "outsider"
+    },
+    {
+     "topic": 10,
+     "insider_prop": 0.03102,
+     "outsider_prop": 0.0622,
+     "log2_ratio": -1.0037,
+     "jsd_contribution": 0.003835,
+     "leans": "outsider"
+    },
+    {
+     "topic": 15,
+     "insider_prop": 0.07892,
+     "outsider_prop": 0.11122,
+     "log2_ratio": -0.4949,
+     "jsd_contribution": 0.001988,
+     "leans": "outsider"
+    },
+    {
+     "topic": 14,
+     "insider_prop": 0.02702,
+     "outsider_prop": 0.04614,
+     "log2_ratio": -0.7721,
+     "jsd_contribution": 0.001824,
+     "leans": "outsider"
+    },
+    {
+     "topic": 18,
+     "insider_prop": 0.07387,
+     "outsider_prop": 0.04969,
+     "log2_ratio": 0.5719,
+     "jsd_contribution": 0.001717,
+     "leans": "insider"
+    },
+    {
+     "topic": 8,
+     "insider_prop": 0.0075,
+     "outsider_prop": 0.0183,
+     "log2_ratio": -1.2858,
+     "jsd_contribution": 0.001679,
+     "leans": "outsider"
+    },
+    {
+     "topic": 17,
+     "insider_prop": 0.06764,
+     "outsider_prop": 0.09487,
+     "log2_ratio": -0.4879,
+     "jsd_contribution": 0.001653,
+     "leans": "outsider"
+    },
+    {
+     "topic": 29,
+     "insider_prop": 0.01146,
+     "outsider_prop": 0.02388,
+     "log2_ratio": -1.0598,
+     "jsd_contribution": 0.00161,
+     "leans": "outsider"
+    },
+    {
+     "topic": 27,
+     "insider_prop": 0.01863,
+     "outsider_prop": 0.03312,
+     "log2_ratio": -0.8305,
+     "jsd_contribution": 0.001485,
+     "leans": "outsider"
+    },
+    {
+     "topic": 26,
+     "insider_prop": 0.01014,
+     "outsider_prop": 0.02118,
+     "log2_ratio": -1.0626,
+     "jsd_contribution": 0.001434,
+     "leans": "outsider"
+    },
+    {
+     "topic": 20,
+     "insider_prop": 0.01505,
+     "outsider_prop": 0.00786,
+     "log2_ratio": 0.9371,
+     "jsd_contribution": 0.000828,
+     "leans": "insider"
+    },
+    {
+     "topic": 13,
+     "insider_prop": 0.02572,
+     "outsider_prop": 0.016,
+     "log2_ratio": 0.6851,
+     "jsd_contribution": 0.000825,
+     "leans": "insider"
+    },
+    {
+     "topic": 9,
+     "insider_prop": 0.02684,
+     "outsider_prop": 0.01713,
+     "log2_ratio": 0.6474,
+     "jsd_contribution": 0.000779,
+     "leans": "insider"
+    },
+    {
+     "topic": 5,
+     "insider_prop": 0.01578,
+     "outsider_prop": 0.00861,
+     "log2_ratio": 0.8748,
+     "jsd_contribution": 0.000773,
+     "leans": "insider"
+    },
+    {
+     "topic": 1,
+     "insider_prop": 0.01572,
+     "outsider_prop": 0.00929,
+     "log2_ratio": 0.7581,
+     "jsd_contribution": 0.000602,
+     "leans": "insider"
+    },
+    {
+     "topic": 22,
+     "insider_prop": 0.01017,
+     "outsider_prop": 0.00562,
+     "log2_ratio": 0.8558,
+     "jsd_contribution": 0.00048,
+     "leans": "insider"
+    },
+    {
+     "topic": 7,
+     "insider_prop": 0.03583,
+     "outsider_prop": 0.02709,
+     "log2_ratio": 0.4036,
+     "jsd_contribution": 0.00044,
+     "leans": "insider"
+    },
+    {
+     "topic": 12,
+     "insider_prop": 0.0095,
+     "outsider_prop": 0.00556,
+     "log2_ratio": 0.7722,
+     "jsd_contribution": 0.000376,
+     "leans": "insider"
+    },
+    {
+     "topic": 28,
+     "insider_prop": 0.001,
+     "outsider_prop": 0.00292,
+     "log2_ratio": -1.5473,
+     "jsd_contribution": 0.000355,
+     "leans": "outsider"
+    },
+    {
+     "topic": 25,
+     "insider_prop": 0.00764,
+     "outsider_prop": 0.01121,
+     "log2_ratio": -0.5525,
+     "jsd_contribution": 0.000245,
+     "leans": "outsider"
+    },
+    {
+     "topic": 30,
+     "insider_prop": 0.046,
+     "outsider_prop": 0.05384,
+     "log2_ratio": -0.227,
+     "jsd_contribution": 0.000222,
+     "leans": "outsider"
+    },
+    {
+     "topic": 2,
+     "insider_prop": 0.00405,
+     "outsider_prop": 0.00609,
+     "log2_ratio": -0.5875,
+     "jsd_contribution": 0.000149,
+     "leans": "outsider"
+    },
+    {
+     "topic": 11,
+     "insider_prop": 0.02713,
+     "outsider_prop": 0.03106,
+     "log2_ratio": -0.1951,
+     "jsd_contribution": 9.6e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 23,
+     "insider_prop": 0.00192,
+     "outsider_prop": 0.00272,
+     "log2_ratio": -0.5012,
+     "jsd_contribution": 5e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 4,
+     "insider_prop": 0.00242,
+     "outsider_prop": 0.00184,
+     "log2_ratio": 0.3994,
+     "jsd_contribution": 2.9e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 16,
+     "insider_prop": 0.0121,
+     "outsider_prop": 0.01119,
+     "log2_ratio": 0.1121,
+     "jsd_contribution": 1.3e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 6,
+     "insider_prop": 0.00526,
+     "outsider_prop": 0.00564,
+     "log2_ratio": -0.1015,
+     "jsd_contribution": 5e-06,
+     "leans": "outsider"
+    }
+   ]
+  },
+  "Business, Management and Accounting": {
+   "summary": {
+    "mentioned_country": "jordan",
+    "field": "Business, Management and Accounting",
+    "domain": "Social Sciences",
+    "system": "periphery",
+    "n_insider": 255,
+    "n_outsider": 218,
+    "jsd": 0.007985,
+    "jsd_null": 0.003987,
+    "jsd_null_sd": 0.001096,
+    "jsd_excess": 0.003998,
+    "p_perm": 0.009901,
+    "tv": 0.06636,
+    "tv_null": 0.047158,
+    "tv_excess": 0.019202
+   },
+   "topics": [
+    {
+     "topic": 24,
+     "insider_prop": 0.03163,
+     "outsider_prop": 0.01596,
+     "log2_ratio": 0.9866,
+     "jsd_contribution": 0.001895,
+     "leans": "insider"
+    },
+    {
+     "topic": 17,
+     "insider_prop": 0.01506,
+     "outsider_prop": 0.02932,
+     "log2_ratio": -0.9611,
+     "jsd_contribution": 0.001682,
+     "leans": "outsider"
+    },
+    {
+     "topic": 16,
+     "insider_prop": 0.05339,
+     "outsider_prop": 0.04027,
+     "log2_ratio": 0.407,
+     "jsd_contribution": 0.000665,
+     "leans": "insider"
+    },
+    {
+     "topic": 21,
+     "insider_prop": 0.11903,
+     "outsider_prop": 0.10179,
+     "log2_ratio": 0.2257,
+     "jsd_contribution": 0.000486,
+     "leans": "insider"
+    },
+    {
+     "topic": 9,
+     "insider_prop": 0.00081,
+     "outsider_prop": 0.00282,
+     "log2_ratio": -1.7946,
+     "jsd_contribution": 0.000423,
+     "leans": "outsider"
+    },
+    {
+     "topic": 18,
+     "insider_prop": 0.10889,
+     "outsider_prop": 0.1254,
+     "log2_ratio": -0.2037,
+     "jsd_contribution": 0.00042,
+     "leans": "outsider"
+    },
+    {
+     "topic": 13,
+     "insider_prop": 0.01595,
+     "outsider_prop": 0.01048,
+     "log2_ratio": 0.606,
+     "jsd_contribution": 0.000411,
+     "leans": "insider"
+    },
+    {
+     "topic": 8,
+     "insider_prop": 0.00252,
+     "outsider_prop": 0.00531,
+     "log2_ratio": -1.0757,
+     "jsd_contribution": 0.000367,
+     "leans": "outsider"
+    },
+    {
+     "topic": 14,
+     "insider_prop": 0.00468,
+     "outsider_prop": 0.00806,
+     "log2_ratio": -0.7845,
+     "jsd_contribution": 0.000327,
+     "leans": "outsider"
+    },
+    {
+     "topic": 5,
+     "insider_prop": 0.01587,
+     "outsider_prop": 0.02105,
+     "log2_ratio": -0.4076,
+     "jsd_contribution": 0.000263,
+     "leans": "outsider"
+    },
+    {
+     "topic": 11,
+     "insider_prop": 0.05578,
+     "outsider_prop": 0.06268,
+     "log2_ratio": -0.1682,
+     "jsd_contribution": 0.000145,
+     "leans": "outsider"
+    },
+    {
+     "topic": 10,
+     "insider_prop": 0.00036,
+     "outsider_prop": 0.00107,
+     "log2_ratio": -1.5878,
+     "jsd_contribution": 0.000135,
+     "leans": "outsider"
+    },
+    {
+     "topic": 19,
+     "insider_prop": 0.01684,
+     "outsider_prop": 0.0203,
+     "log2_ratio": -0.2694,
+     "jsd_contribution": 0.000116,
+     "leans": "outsider"
+    },
+    {
+     "topic": 12,
+     "insider_prop": 0.0036,
+     "outsider_prop": 0.00522,
+     "log2_ratio": -0.5362,
+     "jsd_contribution": 0.000108,
+     "leans": "outsider"
+    },
+    {
+     "topic": 28,
+     "insider_prop": 0.00222,
+     "outsider_prop": 0.00131,
+     "log2_ratio": 0.7643,
+     "jsd_contribution": 8.6e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 30,
+     "insider_prop": 0.03605,
+     "outsider_prop": 0.03973,
+     "log2_ratio": -0.1403,
+     "jsd_contribution": 6.5e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 26,
+     "insider_prop": 0.00105,
+     "outsider_prop": 0.00168,
+     "log2_ratio": -0.6772,
+     "jsd_contribution": 5.3e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 27,
+     "insider_prop": 0.00795,
+     "outsider_prop": 0.00954,
+     "log2_ratio": -0.2634,
+     "jsd_contribution": 5.2e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 20,
+     "insider_prop": 0.42152,
+     "outsider_prop": 0.41054,
+     "log2_ratio": 0.0381,
+     "jsd_contribution": 5.2e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 15,
+     "insider_prop": 0.00486,
+     "outsider_prop": 0.00606,
+     "log2_ratio": -0.3177,
+     "jsd_contribution": 4.7e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 4,
+     "insider_prop": 0.00327,
+     "outsider_prop": 0.00242,
+     "log2_ratio": 0.4324,
+     "jsd_contribution": 4.6e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 6,
+     "insider_prop": 0.00039,
+     "outsider_prop": 0.00076,
+     "log2_ratio": -0.956,
+     "jsd_contribution": 4.3e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 29,
+     "insider_prop": 0.00099,
+     "outsider_prop": 0.0015,
+     "log2_ratio": -0.6,
+     "jsd_contribution": 3.8e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 1,
+     "insider_prop": 0.0113,
+     "outsider_prop": 0.01274,
+     "log2_ratio": -0.1731,
+     "jsd_contribution": 3.1e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 2,
+     "insider_prop": 0.01077,
+     "outsider_prop": 0.00996,
+     "log2_ratio": 0.1136,
+     "jsd_contribution": 1.2e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 23,
+     "insider_prop": 0.00241,
+     "outsider_prop": 0.00204,
+     "log2_ratio": 0.2393,
+     "jsd_contribution": 1.1e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 7,
+     "insider_prop": 0.03168,
+     "outsider_prop": 0.03089,
+     "log2_ratio": 0.0365,
+     "jsd_contribution": 4e-06,
+     "leans": "insider"
+    },
+    {
+     "topic": 25,
+     "insider_prop": 0.00581,
+     "outsider_prop": 0.00593,
+     "log2_ratio": -0.0306,
+     "jsd_contribution": 0.0,
+     "leans": "outsider"
+    },
+    {
+     "topic": 22,
+     "insider_prop": 0.00958,
+     "outsider_prop": 0.00948,
+     "log2_ratio": 0.0156,
+     "jsd_contribution": 0.0,
+     "leans": "insider"
+    },
+    {
+     "topic": 3,
+     "insider_prop": 0.00575,
+     "outsider_prop": 0.00571,
+     "log2_ratio": 0.0106,
+     "jsd_contribution": 0.0,
+     "leans": "insider"
+    }
+   ]
+  },
+  "Computer Science": {
+   "summary": {
+    "mentioned_country": "jordan",
+    "field": "Computer Science",
+    "domain": "Technology",
+    "system": "periphery",
+    "n_insider": 210,
+    "n_outsider": 97,
+    "jsd": 0.014012,
+    "jsd_null": 0.008044,
+    "jsd_null_sd": 0.002446,
+    "jsd_excess": 0.005969,
+    "p_perm": 0.029703,
+    "tv": 0.101727,
+    "tv_null": 0.06699,
+    "tv_excess": 0.034738
+   },
+   "topics": [
+    {
+     "topic": 24,
+     "insider_prop": 0.1105,
+     "outsider_prop": 0.06261,
+     "log2_ratio": 0.8195,
+     "jsd_contribution": 0.00484,
+     "leans": "insider"
+    },
+    {
+     "topic": 7,
+     "insider_prop": 0.05835,
+     "outsider_prop": 0.09694,
+     "log2_ratio": -0.7324,
+     "jsd_contribution": 0.003495,
+     "leans": "outsider"
+    },
+    {
+     "topic": 3,
+     "insider_prop": 0.0093,
+     "outsider_prop": 0.0175,
+     "log2_ratio": -0.9123,
+     "jsd_contribution": 0.00092,
+     "leans": "outsider"
+    },
+    {
+     "topic": 30,
+     "insider_prop": 0.03326,
+     "outsider_prop": 0.04651,
+     "log2_ratio": -0.4839,
+     "jsd_contribution": 0.000798,
+     "leans": "outsider"
+    },
+    {
+     "topic": 10,
+     "insider_prop": 0.00426,
+     "outsider_prop": 0.00952,
+     "log2_ratio": -1.1616,
+     "jsd_contribution": 0.000745,
+     "leans": "outsider"
+    },
+    {
+     "topic": 20,
+     "insider_prop": 0.22636,
+     "outsider_prop": 0.19747,
+     "log2_ratio": 0.197,
+     "jsd_contribution": 0.000711,
+     "leans": "insider"
+    },
+    {
+     "topic": 17,
+     "insider_prop": 0.01636,
+     "outsider_prop": 0.02521,
+     "log2_ratio": -0.6243,
+     "jsd_contribution": 0.000686,
+     "leans": "outsider"
+    },
+    {
+     "topic": 15,
+     "insider_prop": 0.00643,
+     "outsider_prop": 0.01051,
+     "log2_ratio": -0.71,
+     "jsd_contribution": 0.000359,
+     "leans": "outsider"
+    },
+    {
+     "topic": 8,
+     "insider_prop": 0.00205,
+     "outsider_prop": 0.00415,
+     "log2_ratio": -1.0166,
+     "jsd_contribution": 0.000261,
+     "leans": "outsider"
+    },
+    {
+     "topic": 28,
+     "insider_prop": 0.00046,
+     "outsider_prop": 0.0013,
+     "log2_ratio": -1.5062,
+     "jsd_contribution": 0.000152,
+     "leans": "outsider"
+    },
+    {
+     "topic": 13,
+     "insider_prop": 0.01786,
+     "outsider_prop": 0.01432,
+     "log2_ratio": 0.3189,
+     "jsd_contribution": 0.000141,
+     "leans": "insider"
+    },
+    {
+     "topic": 16,
+     "insider_prop": 0.04652,
+     "outsider_prop": 0.04086,
+     "log2_ratio": 0.1872,
+     "jsd_contribution": 0.000132,
+     "leans": "insider"
+    },
+    {
+     "topic": 14,
+     "insider_prop": 0.00716,
+     "outsider_prop": 0.00938,
+     "log2_ratio": -0.3895,
+     "jsd_contribution": 0.000108,
+     "leans": "outsider"
+    },
+    {
+     "topic": 19,
+     "insider_prop": 0.01609,
+     "outsider_prop": 0.01925,
+     "log2_ratio": -0.259,
+     "jsd_contribution": 0.000102,
+     "leans": "outsider"
+    },
+    {
+     "topic": 21,
+     "insider_prop": 0.1798,
+     "outsider_prop": 0.17059,
+     "log2_ratio": 0.0759,
+     "jsd_contribution": 8.7e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 4,
+     "insider_prop": 0.00245,
+     "outsider_prop": 0.00366,
+     "log2_ratio": -0.5799,
+     "jsd_contribution": 8.7e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 11,
+     "insider_prop": 0.03062,
+     "outsider_prop": 0.03444,
+     "log2_ratio": -0.1692,
+     "jsd_contribution": 8.1e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 18,
+     "insider_prop": 0.13198,
+     "outsider_prop": 0.13975,
+     "log2_ratio": -0.0826,
+     "jsd_contribution": 8e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 2,
+     "insider_prop": 0.01102,
+     "outsider_prop": 0.00925,
+     "log2_ratio": 0.2528,
+     "jsd_contribution": 5.6e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 12,
+     "insider_prop": 0.00599,
+     "outsider_prop": 0.00742,
+     "log2_ratio": -0.3099,
+     "jsd_contribution": 5.5e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 26,
+     "insider_prop": 0.00225,
+     "outsider_prop": 0.00159,
+     "log2_ratio": 0.5037,
+     "jsd_contribution": 4.2e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 1,
+     "insider_prop": 0.02042,
+     "outsider_prop": 0.01887,
+     "log2_ratio": 0.1139,
+     "jsd_contribution": 2.2e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 25,
+     "insider_prop": 0.00856,
+     "outsider_prop": 0.00767,
+     "log2_ratio": 0.1593,
+     "jsd_contribution": 1.8e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 9,
+     "insider_prop": 0.00224,
+     "outsider_prop": 0.00263,
+     "log2_ratio": -0.2297,
+     "jsd_contribution": 1.1e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 27,
+     "insider_prop": 0.00868,
+     "outsider_prop": 0.008,
+     "log2_ratio": 0.1175,
+     "jsd_contribution": 1e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 29,
+     "insider_prop": 0.00457,
+     "outsider_prop": 0.00494,
+     "log2_ratio": -0.1132,
+     "jsd_contribution": 5e-06,
+     "leans": "outsider"
+    },
+    {
+     "topic": 5,
+     "insider_prop": 0.01881,
+     "outsider_prop": 0.01809,
+     "log2_ratio": 0.0562,
+     "jsd_contribution": 5e-06,
+     "leans": "insider"
+    },
+    {
+     "topic": 6,
+     "insider_prop": 0.00077,
+     "outsider_prop": 0.00085,
+     "log2_ratio": -0.1327,
+     "jsd_contribution": 1e-06,
+     "leans": "outsider"
+    },
+    {
+     "topic": 22,
+     "insider_prop": 0.01524,
+     "outsider_prop": 0.01498,
+     "log2_ratio": 0.0249,
+     "jsd_contribution": 1e-06,
+     "leans": "insider"
+    },
+    {
+     "topic": 23,
+     "insider_prop": 0.00164,
+     "outsider_prop": 0.00173,
+     "log2_ratio": -0.0719,
+     "jsd_contribution": 1e-06,
+     "leans": "outsider"
+    }
+   ]
+  },
+  "Economics, Econometrics and Finance": {
+   "summary": {
+    "mentioned_country": "jordan",
+    "field": "Economics, Econometrics and Finance",
+    "domain": "Social Sciences",
+    "system": "periphery",
+    "n_insider": 64,
+    "n_outsider": 83,
+    "jsd": 0.026246,
+    "jsd_null": 0.016941,
+    "jsd_null_sd": 0.004659,
+    "jsd_excess": 0.009305,
+    "p_perm": 0.059406,
+    "tv": 0.112594,
+    "tv_null": 0.103259,
+    "tv_excess": 0.009335
+   },
+   "topics": [
+    {
+     "topic": 21,
+     "insider_prop": 0.07686,
+     "outsider_prop": 0.03198,
+     "log2_ratio": 1.265,
+     "jsd_contribution": 0.006877,
+     "leans": "insider"
+    },
+    {
+     "topic": 8,
+     "insider_prop": 0.00508,
+     "outsider_prop": 0.02416,
+     "log2_ratio": -2.2509,
+     "jsd_contribution": 0.004883,
+     "leans": "outsider"
+    },
+    {
+     "topic": 23,
+     "insider_prop": 0.00411,
+     "outsider_prop": 0.01449,
+     "log2_ratio": -1.8193,
+     "jsd_contribution": 0.002217,
+     "leans": "outsider"
+    },
+    {
+     "topic": 5,
+     "insider_prop": 0.02063,
+     "outsider_prop": 0.03788,
+     "log2_ratio": -0.8771,
+     "jsd_contribution": 0.001864,
+     "leans": "outsider"
+    },
+    {
+     "topic": 14,
+     "insider_prop": 0.00618,
+     "outsider_prop": 0.01512,
+     "log2_ratio": -1.29,
+     "jsd_contribution": 0.001395,
+     "leans": "outsider"
+    },
+    {
+     "topic": 15,
+     "insider_prop": 0.00612,
+     "outsider_prop": 0.01455,
+     "log2_ratio": -1.2493,
+     "jsd_contribution": 0.001277,
+     "leans": "outsider"
+    },
+    {
+     "topic": 18,
+     "insider_prop": 0.0784,
+     "outsider_prop": 0.05722,
+     "log2_ratio": 0.4545,
+     "jsd_contribution": 0.001199,
+     "leans": "insider"
+    },
+    {
+     "topic": 22,
+     "insider_prop": 0.05139,
+     "outsider_prop": 0.07153,
+     "log2_ratio": -0.477,
+     "jsd_contribution": 0.001195,
+     "leans": "outsider"
+    },
+    {
+     "topic": 29,
+     "insider_prop": 0.0093,
+     "outsider_prop": 0.00342,
+     "log2_ratio": 1.4451,
+     "jsd_contribution": 0.001021,
+     "leans": "insider"
+    },
+    {
+     "topic": 2,
+     "insider_prop": 0.0239,
+     "outsider_prop": 0.01478,
+     "log2_ratio": 0.6935,
+     "jsd_contribution": 0.000783,
+     "leans": "insider"
+    },
+    {
+     "topic": 13,
+     "insider_prop": 0.01751,
+     "outsider_prop": 0.02667,
+     "log2_ratio": -0.607,
+     "jsd_contribution": 0.00069,
+     "leans": "outsider"
+    },
+    {
+     "topic": 7,
+     "insider_prop": 0.04153,
+     "outsider_prop": 0.03035,
+     "log2_ratio": 0.4524,
+     "jsd_contribution": 0.00063,
+     "leans": "insider"
+    },
+    {
+     "topic": 4,
+     "insider_prop": 0.00705,
+     "outsider_prop": 0.00295,
+     "log2_ratio": 1.2586,
+     "jsd_contribution": 0.000626,
+     "leans": "insider"
+    },
+    {
+     "topic": 30,
+     "insider_prop": 0.0392,
+     "outsider_prop": 0.04904,
+     "log2_ratio": -0.3233,
+     "jsd_contribution": 0.000397,
+     "leans": "outsider"
+    },
+    {
+     "topic": 10,
+     "insider_prop": 0.00044,
+     "outsider_prop": 0.00192,
+     "log2_ratio": -2.1203,
+     "jsd_contribution": 0.00036,
+     "leans": "outsider"
+    },
+    {
+     "topic": 12,
+     "insider_prop": 0.00464,
+     "outsider_prop": 0.00739,
+     "log2_ratio": -0.673,
+     "jsd_contribution": 0.00023,
+     "leans": "outsider"
+    },
+    {
+     "topic": 9,
+     "insider_prop": 0.00318,
+     "outsider_prop": 0.00178,
+     "log2_ratio": 0.8369,
+     "jsd_contribution": 0.000145,
+     "leans": "insider"
+    },
+    {
+     "topic": 19,
+     "insider_prop": 0.01857,
+     "outsider_prop": 0.02222,
+     "log2_ratio": -0.2592,
+     "jsd_contribution": 0.000118,
+     "leans": "outsider"
+    },
+    {
+     "topic": 26,
+     "insider_prop": 0.00095,
+     "outsider_prop": 0.00188,
+     "log2_ratio": -0.9775,
+     "jsd_contribution": 0.000111,
+     "leans": "outsider"
+    },
+    {
+     "topic": 27,
+     "insider_prop": 0.01487,
+     "outsider_prop": 0.01253,
+     "log2_ratio": 0.248,
+     "jsd_contribution": 7.3e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 6,
+     "insider_prop": 0.00031,
+     "outsider_prop": 0.00068,
+     "log2_ratio": -1.1351,
+     "jsd_contribution": 5.1e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 17,
+     "insider_prop": 0.02983,
+     "outsider_prop": 0.02755,
+     "log2_ratio": 0.1145,
+     "jsd_contribution": 3.3e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 24,
+     "insider_prop": 0.0179,
+     "outsider_prop": 0.01648,
+     "log2_ratio": 0.1189,
+     "jsd_contribution": 2.1e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 16,
+     "insider_prop": 0.04114,
+     "outsider_prop": 0.039,
+     "log2_ratio": 0.0772,
+     "jsd_contribution": 2.1e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 25,
+     "insider_prop": 0.01436,
+     "outsider_prop": 0.01314,
+     "log2_ratio": 0.1283,
+     "jsd_contribution": 2e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 20,
+     "insider_prop": 0.37972,
+     "outsider_prop": 0.37522,
+     "log2_ratio": 0.0172,
+     "jsd_contribution": 1e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 11,
+     "insider_prop": 0.06554,
+     "outsider_prop": 0.06474,
+     "log2_ratio": 0.0178,
+     "jsd_contribution": 2e-06,
+     "leans": "insider"
+    },
+    {
+     "topic": 28,
+     "insider_prop": 0.00249,
+     "outsider_prop": 0.00259,
+     "log2_ratio": -0.0536,
+     "jsd_contribution": 1e-06,
+     "leans": "outsider"
+    },
+    {
+     "topic": 3,
+     "insider_prop": 0.0084,
+     "outsider_prop": 0.00828,
+     "log2_ratio": 0.0221,
+     "jsd_contribution": 0.0,
+     "leans": "insider"
+    },
+    {
+     "topic": 1,
+     "insider_prop": 0.01039,
+     "outsider_prop": 0.01048,
+     "log2_ratio": -0.0115,
+     "jsd_contribution": 0.0,
+     "leans": "outsider"
+    }
+   ]
+  },
+  "Engineering": {
+   "summary": {
+    "mentioned_country": "jordan",
+    "field": "Engineering",
+    "domain": "Technology",
+    "system": "periphery",
+    "n_insider": 104,
+    "n_outsider": 54,
+    "jsd": 0.034917,
+    "jsd_null": 0.017922,
+    "jsd_null_sd": 0.0074,
+    "jsd_excess": 0.016995,
+    "p_perm": 0.039604,
+    "tv": 0.162528,
+    "tv_null": 0.116588,
+    "tv_excess": 0.04594
+   },
+   "topics": [
+    {
+     "topic": 10,
+     "insider_prop": 0.01381,
+     "outsider_prop": 0.05163,
+     "log2_ratio": -1.9021,
+     "jsd_contribution": 0.008392,
+     "leans": "outsider"
+    },
+    {
+     "topic": 24,
+     "insider_prop": 0.03044,
+     "outsider_prop": 0.0062,
+     "log2_ratio": 2.2963,
+     "jsd_contribution": 0.006305,
+     "leans": "insider"
+    },
+    {
+     "topic": 29,
+     "insider_prop": 0.07242,
+     "outsider_prop": 0.12999,
+     "log2_ratio": -0.844,
+     "jsd_contribution": 0.00599,
+     "leans": "outsider"
+    },
+    {
+     "topic": 7,
+     "insider_prop": 0.1668,
+     "outsider_prop": 0.12041,
+     "log2_ratio": 0.4701,
+     "jsd_contribution": 0.002714,
+     "leans": "insider"
+    },
+    {
+     "topic": 14,
+     "insider_prop": 0.00683,
+     "outsider_prop": 0.01957,
+     "log2_ratio": -1.519,
+     "jsd_contribution": 0.002314,
+     "leans": "outsider"
+    },
+    {
+     "topic": 22,
+     "insider_prop": 0.00627,
+     "outsider_prop": 0.01695,
+     "log2_ratio": -1.4351,
+     "jsd_contribution": 0.001841,
+     "leans": "outsider"
+    },
+    {
+     "topic": 19,
+     "insider_prop": 0.05291,
+     "outsider_prop": 0.07531,
+     "log2_ratio": -0.5093,
+     "jsd_contribution": 0.001419,
+     "leans": "outsider"
+    },
+    {
+     "topic": 5,
+     "insider_prop": 0.13446,
+     "outsider_prop": 0.10723,
+     "log2_ratio": 0.3264,
+     "jsd_contribution": 0.001109,
+     "leans": "insider"
+    },
+    {
+     "topic": 27,
+     "insider_prop": 0.07693,
+     "outsider_prop": 0.05778,
+     "log2_ratio": 0.4129,
+     "jsd_contribution": 0.000985,
+     "leans": "insider"
+    },
+    {
+     "topic": 25,
+     "insider_prop": 0.0114,
+     "outsider_prop": 0.02026,
+     "log2_ratio": -0.8302,
+     "jsd_contribution": 0.000908,
+     "leans": "outsider"
+    },
+    {
+     "topic": 23,
+     "insider_prop": 0.00574,
+     "outsider_prop": 0.0017,
+     "log2_ratio": 1.7562,
+     "jsd_contribution": 0.000836,
+     "leans": "insider"
+    },
+    {
+     "topic": 18,
+     "insider_prop": 0.07985,
+     "outsider_prop": 0.06547,
+     "log2_ratio": 0.2864,
+     "jsd_contribution": 0.000514,
+     "leans": "insider"
+    },
+    {
+     "topic": 13,
+     "insider_prop": 0.02331,
+     "outsider_prop": 0.01755,
+     "log2_ratio": 0.4093,
+     "jsd_contribution": 0.000294,
+     "leans": "insider"
+    },
+    {
+     "topic": 6,
+     "insider_prop": 0.00334,
+     "outsider_prop": 0.00154,
+     "log2_ratio": 1.1112,
+     "jsd_contribution": 0.000243,
+     "leans": "insider"
+    },
+    {
+     "topic": 8,
+     "insider_prop": 0.00434,
+     "outsider_prop": 0.00688,
+     "log2_ratio": -0.6635,
+     "jsd_contribution": 0.000208,
+     "leans": "outsider"
+    },
+    {
+     "topic": 21,
+     "insider_prop": 0.03846,
+     "outsider_prop": 0.03234,
+     "log2_ratio": 0.2502,
+     "jsd_contribution": 0.000191,
+     "leans": "insider"
+    },
+    {
+     "topic": 16,
+     "insider_prop": 0.04678,
+     "outsider_prop": 0.04031,
+     "log2_ratio": 0.2147,
+     "jsd_contribution": 0.000173,
+     "leans": "insider"
+    },
+    {
+     "topic": 12,
+     "insider_prop": 0.00513,
+     "outsider_prop": 0.00347,
+     "log2_ratio": 0.5666,
+     "jsd_contribution": 0.000117,
+     "leans": "insider"
+    },
+    {
+     "topic": 20,
+     "insider_prop": 0.03689,
+     "outsider_prop": 0.04153,
+     "log2_ratio": -0.1708,
+     "jsd_contribution": 9.9e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 3,
+     "insider_prop": 0.00321,
+     "outsider_prop": 0.00206,
+     "log2_ratio": 0.6438,
+     "jsd_contribution": 9.2e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 30,
+     "insider_prop": 0.03218,
+     "outsider_prop": 0.03564,
+     "log2_ratio": -0.1476,
+     "jsd_contribution": 6.4e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 26,
+     "insider_prop": 0.00851,
+     "outsider_prop": 0.00736,
+     "log2_ratio": 0.211,
+     "jsd_contribution": 3.1e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 1,
+     "insider_prop": 0.01009,
+     "outsider_prop": 0.01137,
+     "log2_ratio": -0.1728,
+     "jsd_contribution": 2.8e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 2,
+     "insider_prop": 0.00739,
+     "outsider_prop": 0.00644,
+     "log2_ratio": 0.1979,
+     "jsd_contribution": 2.3e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 4,
+     "insider_prop": 0.00403,
+     "outsider_prop": 0.00347,
+     "log2_ratio": 0.216,
+     "jsd_contribution": 1.5e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 28,
+     "insider_prop": 0.00185,
+     "outsider_prop": 0.0016,
+     "log2_ratio": 0.206,
+     "jsd_contribution": 6e-06,
+     "leans": "insider"
+    },
+    {
+     "topic": 11,
+     "insider_prop": 0.02138,
+     "outsider_prop": 0.0219,
+     "log2_ratio": -0.0345,
+     "jsd_contribution": 2e-06,
+     "leans": "outsider"
+    },
+    {
+     "topic": 9,
+     "insider_prop": 0.08004,
+     "outsider_prop": 0.07909,
+     "log2_ratio": 0.0171,
+     "jsd_contribution": 2e-06,
+     "leans": "insider"
+    },
+    {
+     "topic": 17,
+     "insider_prop": 0.01061,
+     "outsider_prop": 0.01036,
+     "log2_ratio": 0.0352,
+     "jsd_contribution": 1e-06,
+     "leans": "insider"
+    },
+    {
+     "topic": 15,
+     "insider_prop": 0.0046,
+     "outsider_prop": 0.00457,
+     "log2_ratio": 0.0103,
+     "jsd_contribution": 0.0,
+     "leans": "insider"
+    }
+   ]
+  },
+  "Environmental Science": {
+   "summary": {
+    "mentioned_country": "jordan",
+    "field": "Environmental Science",
+    "domain": "Life Sciences & Biomedicine",
+    "system": "periphery",
+    "n_insider": 62,
+    "n_outsider": 73,
+    "jsd": 0.072788,
+    "jsd_null": 0.025746,
+    "jsd_null_sd": 0.00973,
+    "jsd_excess": 0.047041,
+    "p_perm": 0.009901,
+    "tv": 0.221577,
+    "tv_null": 0.13936,
+    "tv_excess": 0.082217
+   },
+   "topics": [
+    {
+     "topic": 10,
+     "insider_prop": 0.00715,
+     "outsider_prop": 0.07265,
+     "log2_ratio": -3.3455,
+     "jsd_contribution": 0.022541,
+     "leans": "outsider"
+    },
+    {
+     "topic": 9,
+     "insider_prop": 0.11399,
+     "outsider_prop": 0.03885,
+     "log2_ratio": 1.5528,
+     "jsd_contribution": 0.013919,
+     "leans": "insider"
+    },
+    {
+     "topic": 28,
+     "insider_prop": 0.0356,
+     "outsider_prop": 0.00936,
+     "log2_ratio": 1.9274,
+     "jsd_contribution": 0.005891,
+     "leans": "insider"
+    },
+    {
+     "topic": 26,
+     "insider_prop": 0.04314,
+     "outsider_prop": 0.08892,
+     "log2_ratio": -1.0435,
+     "jsd_contribution": 0.005845,
+     "leans": "outsider"
+    },
+    {
+     "topic": 11,
+     "insider_prop": 0.06665,
+     "outsider_prop": 0.02819,
+     "log2_ratio": 1.2411,
+     "jsd_contribution": 0.005788,
+     "leans": "insider"
+    },
+    {
+     "topic": 16,
+     "insider_prop": 0.0502,
+     "outsider_prop": 0.02593,
+     "log2_ratio": 0.9533,
+     "jsd_contribution": 0.002841,
+     "leans": "insider"
+    },
+    {
+     "topic": 15,
+     "insider_prop": 0.00293,
+     "outsider_prop": 0.01309,
+     "log2_ratio": -2.1596,
+     "jsd_contribution": 0.002512,
+     "leans": "outsider"
+    },
+    {
+     "topic": 8,
+     "insider_prop": 0.00673,
+     "outsider_prop": 0.01949,
+     "log2_ratio": -1.5341,
+     "jsd_contribution": 0.002338,
+     "leans": "outsider"
+    },
+    {
+     "topic": 17,
+     "insider_prop": 0.0089,
+     "outsider_prop": 0.02171,
+     "log2_ratio": -1.2869,
+     "jsd_contribution": 0.001996,
+     "leans": "outsider"
+    },
+    {
+     "topic": 30,
+     "insider_prop": 0.02449,
+     "outsider_prop": 0.04343,
+     "log2_ratio": -0.8264,
+     "jsd_contribution": 0.00193,
+     "leans": "outsider"
+    },
+    {
+     "topic": 13,
+     "insider_prop": 0.03237,
+     "outsider_prop": 0.01681,
+     "log2_ratio": 0.9455,
+     "jsd_contribution": 0.001807,
+     "leans": "insider"
+    },
+    {
+     "topic": 14,
+     "insider_prop": 0.00881,
+     "outsider_prop": 0.01769,
+     "log2_ratio": -1.0061,
+     "jsd_contribution": 0.001095,
+     "leans": "outsider"
+    },
+    {
+     "topic": 27,
+     "insider_prop": 0.03945,
+     "outsider_prop": 0.05428,
+     "log2_ratio": -0.4603,
+     "jsd_contribution": 0.000849,
+     "leans": "outsider"
+    },
+    {
+     "topic": 7,
+     "insider_prop": 0.09212,
+     "outsider_prop": 0.07472,
+     "log2_ratio": 0.3021,
+     "jsd_contribution": 0.000656,
+     "leans": "insider"
+    },
+    {
+     "topic": 19,
+     "insider_prop": 0.03077,
+     "outsider_prop": 0.04175,
+     "log2_ratio": -0.4405,
+     "jsd_contribution": 0.000603,
+     "leans": "outsider"
+    },
+    {
+     "topic": 3,
+     "insider_prop": 0.00136,
+     "outsider_prop": 0.00434,
+     "log2_ratio": -1.6749,
+     "jsd_contribution": 0.000592,
+     "leans": "outsider"
+    },
+    {
+     "topic": 24,
+     "insider_prop": 0.00641,
+     "outsider_prop": 0.01162,
+     "log2_ratio": -0.8584,
+     "jsd_contribution": 0.000551,
+     "leans": "outsider"
+    },
+    {
+     "topic": 5,
+     "insider_prop": 0.08379,
+     "outsider_prop": 0.0693,
+     "log2_ratio": 0.2739,
+     "jsd_contribution": 0.000495,
+     "leans": "insider"
+    },
+    {
+     "topic": 20,
+     "insider_prop": 0.02597,
+     "outsider_prop": 0.03104,
+     "log2_ratio": -0.2578,
+     "jsd_contribution": 0.000163,
+     "leans": "outsider"
+    },
+    {
+     "topic": 25,
+     "insider_prop": 0.02035,
+     "outsider_prop": 0.01697,
+     "log2_ratio": 0.2618,
+     "jsd_contribution": 0.00011,
+     "leans": "insider"
+    },
+    {
+     "topic": 2,
+     "insider_prop": 0.00678,
+     "outsider_prop": 0.00869,
+     "log2_ratio": -0.3572,
+     "jsd_contribution": 8.5e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 1,
+     "insider_prop": 0.00838,
+     "outsider_prop": 0.01,
+     "log2_ratio": -0.2542,
+     "jsd_contribution": 5.1e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 18,
+     "insider_prop": 0.06563,
+     "outsider_prop": 0.06144,
+     "log2_ratio": 0.0953,
+     "jsd_contribution": 5e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 6,
+     "insider_prop": 0.00409,
+     "outsider_prop": 0.00496,
+     "log2_ratio": -0.2775,
+     "jsd_contribution": 3e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 4,
+     "insider_prop": 0.00503,
+     "outsider_prop": 0.00429,
+     "log2_ratio": 0.2277,
+     "jsd_contribution": 2.1e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 21,
+     "insider_prop": 0.0193,
+     "outsider_prop": 0.01834,
+     "log2_ratio": 0.0741,
+     "jsd_contribution": 9e-06,
+     "leans": "insider"
+    },
+    {
+     "topic": 29,
+     "insider_prop": 0.16725,
+     "outsider_prop": 0.17012,
+     "log2_ratio": -0.0246,
+     "jsd_contribution": 9e-06,
+     "leans": "outsider"
+    },
+    {
+     "topic": 22,
+     "insider_prop": 0.01366,
+     "outsider_prop": 0.01291,
+     "log2_ratio": 0.0814,
+     "jsd_contribution": 8e-06,
+     "leans": "insider"
+    },
+    {
+     "topic": 12,
+     "insider_prop": 0.0048,
+     "outsider_prop": 0.00506,
+     "log2_ratio": -0.0768,
+     "jsd_contribution": 3e-06,
+     "leans": "outsider"
+    },
+    {
+     "topic": 23,
+     "insider_prop": 0.00391,
+     "outsider_prop": 0.00404,
+     "log2_ratio": -0.0477,
+     "jsd_contribution": 1e-06,
+     "leans": "outsider"
+    }
+   ]
+  },
+  "Health Professions": {
+   "summary": {
+    "mentioned_country": "jordan",
+    "field": "Health Professions",
+    "domain": "Life Sciences & Biomedicine",
+    "system": "periphery",
+    "n_insider": 77,
+    "n_outsider": 57,
+    "jsd": 0.051505,
+    "jsd_null": 0.023014,
+    "jsd_null_sd": 0.006892,
+    "jsd_excess": 0.028491,
+    "p_perm": 0.009901,
+    "tv": 0.209367,
+    "tv_null": 0.123241,
+    "tv_excess": 0.086127
+   },
+   "topics": [
+    {
+     "topic": 17,
+     "insider_prop": 0.01175,
+     "outsider_prop": 0.05382,
+     "log2_ratio": -2.1949,
+     "jsd_contribution": 0.010542,
+     "leans": "outsider"
+    },
+    {
+     "topic": 11,
+     "insider_prop": 0.02059,
+     "outsider_prop": 0.06621,
+     "log2_ratio": -1.685,
+     "jsd_contribution": 0.009097,
+     "leans": "outsider"
+    },
+    {
+     "topic": 2,
+     "insider_prop": 0.17434,
+     "outsider_prop": 0.10824,
+     "log2_ratio": 0.6877,
+     "jsd_contribution": 0.005629,
+     "leans": "insider"
+    },
+    {
+     "topic": 20,
+     "insider_prop": 0.00946,
+     "outsider_prop": 0.03261,
+     "log2_ratio": -1.7847,
+     "jsd_contribution": 0.004857,
+     "leans": "outsider"
+    },
+    {
+     "topic": 24,
+     "insider_prop": 0.1008,
+     "outsider_prop": 0.05618,
+     "log2_ratio": 0.8433,
+     "jsd_contribution": 0.004638,
+     "leans": "insider"
+    },
+    {
+     "topic": 10,
+     "insider_prop": 0.01152,
+     "outsider_prop": 0.00189,
+     "log2_ratio": 2.6093,
+     "jsd_contribution": 0.002772,
+     "leans": "insider"
+    },
+    {
+     "topic": 25,
+     "insider_prop": 0.02519,
+     "outsider_prop": 0.01147,
+     "log2_ratio": 1.1349,
+     "jsd_contribution": 0.001898,
+     "leans": "insider"
+    },
+    {
+     "topic": 18,
+     "insider_prop": 0.10754,
+     "outsider_prop": 0.13968,
+     "log2_ratio": -0.3773,
+     "jsd_contribution": 0.001511,
+     "leans": "outsider"
+    },
+    {
+     "topic": 9,
+     "insider_prop": 0.01841,
+     "outsider_prop": 0.00847,
+     "log2_ratio": 1.1195,
+     "jsd_contribution": 0.001357,
+     "leans": "insider"
+    },
+    {
+     "topic": 8,
+     "insider_prop": 0.00289,
+     "outsider_prop": 0.00938,
+     "log2_ratio": -1.698,
+     "jsd_contribution": 0.001303,
+     "leans": "outsider"
+    },
+    {
+     "topic": 30,
+     "insider_prop": 0.03149,
+     "outsider_prop": 0.04796,
+     "log2_ratio": -0.607,
+     "jsd_contribution": 0.001241,
+     "leans": "outsider"
+    },
+    {
+     "topic": 13,
+     "insider_prop": 0.05771,
+     "outsider_prop": 0.03967,
+     "log2_ratio": 0.541,
+     "jsd_contribution": 0.001213,
+     "leans": "insider"
+    },
+    {
+     "topic": 29,
+     "insider_prop": 0.00646,
+     "outsider_prop": 0.00199,
+     "log2_ratio": 1.6982,
+     "jsd_contribution": 0.000898,
+     "leans": "insider"
+    },
+    {
+     "topic": 15,
+     "insider_prop": 0.00874,
+     "outsider_prop": 0.01601,
+     "log2_ratio": -0.8733,
+     "jsd_contribution": 0.000782,
+     "leans": "outsider"
+    },
+    {
+     "topic": 19,
+     "insider_prop": 0.01329,
+     "outsider_prop": 0.02139,
+     "log2_ratio": -0.6868,
+     "jsd_contribution": 0.000689,
+     "leans": "outsider"
+    },
+    {
+     "topic": 21,
+     "insider_prop": 0.16136,
+     "outsider_prop": 0.1386,
+     "log2_ratio": 0.2194,
+     "jsd_contribution": 0.000624,
+     "leans": "insider"
+    },
+    {
+     "topic": 22,
+     "insider_prop": 0.03982,
+     "outsider_prop": 0.05214,
+     "log2_ratio": -0.3888,
+     "jsd_contribution": 0.000597,
+     "leans": "outsider"
+    },
+    {
+     "topic": 5,
+     "insider_prop": 0.00234,
+     "outsider_prop": 0.00539,
+     "log2_ratio": -1.203,
+     "jsd_contribution": 0.000445,
+     "leans": "outsider"
+    },
+    {
+     "topic": 27,
+     "insider_prop": 0.01165,
+     "outsider_prop": 0.01703,
+     "log2_ratio": -0.5484,
+     "jsd_contribution": 0.000367,
+     "leans": "outsider"
+    },
+    {
+     "topic": 7,
+     "insider_prop": 0.02465,
+     "outsider_prop": 0.0314,
+     "log2_ratio": -0.3488,
+     "jsd_contribution": 0.000293,
+     "leans": "outsider"
+    },
+    {
+     "topic": 12,
+     "insider_prop": 0.032,
+     "outsider_prop": 0.02546,
+     "log2_ratio": 0.33,
+     "jsd_contribution": 0.000269,
+     "leans": "insider"
+    },
+    {
+     "topic": 3,
+     "insider_prop": 0.02578,
+     "outsider_prop": 0.02151,
+     "log2_ratio": 0.261,
+     "jsd_contribution": 0.000139,
+     "leans": "insider"
+    },
+    {
+     "topic": 28,
+     "insider_prop": 0.00787,
+     "outsider_prop": 0.00576,
+     "log2_ratio": 0.4507,
+     "jsd_contribution": 0.000119,
+     "leans": "insider"
+    },
+    {
+     "topic": 26,
+     "insider_prop": 0.00265,
+     "outsider_prop": 0.00163,
+     "log2_ratio": 0.7028,
+     "jsd_contribution": 8.9e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 16,
+     "insider_prop": 0.01346,
+     "outsider_prop": 0.01174,
+     "log2_ratio": 0.1966,
+     "jsd_contribution": 4.2e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 6,
+     "insider_prop": 0.00149,
+     "outsider_prop": 0.00099,
+     "log2_ratio": 0.5926,
+     "jsd_contribution": 3.7e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 23,
+     "insider_prop": 0.03206,
+     "outsider_prop": 0.02964,
+     "log2_ratio": 0.1129,
+     "jsd_contribution": 3.4e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 14,
+     "insider_prop": 0.01054,
+     "outsider_prop": 0.00959,
+     "log2_ratio": 0.1353,
+     "jsd_contribution": 1.6e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 1,
+     "insider_prop": 0.01707,
+     "outsider_prop": 0.0165,
+     "log2_ratio": 0.0484,
+     "jsd_contribution": 3e-06,
+     "leans": "insider"
+    },
+    {
+     "topic": 4,
+     "insider_prop": 0.01707,
+     "outsider_prop": 0.01764,
+     "log2_ratio": -0.0475,
+     "jsd_contribution": 3e-06,
+     "leans": "outsider"
+    }
+   ]
+  },
+  "Medicine": {
+   "summary": {
+    "mentioned_country": "jordan",
+    "field": "Medicine",
+    "domain": "Life Sciences & Biomedicine",
+    "system": "periphery",
+    "n_insider": 371,
+    "n_outsider": 123,
+    "jsd": 0.043854,
+    "jsd_null": 0.007942,
+    "jsd_null_sd": 0.003019,
+    "jsd_excess": 0.035912,
+    "p_perm": 0.009901,
+    "tv": 0.200708,
+    "tv_null": 0.077825,
+    "tv_excess": 0.122884
+   },
+   "topics": [
+    {
+     "topic": 13,
+     "insider_prop": 0.13102,
+     "outsider_prop": 0.07188,
+     "log2_ratio": 0.8662,
+     "jsd_contribution": 0.00631,
+     "leans": "insider"
+    },
+    {
+     "topic": 17,
+     "insider_prop": 0.00477,
+     "outsider_prop": 0.02288,
+     "log2_ratio": -2.263,
+     "jsd_contribution": 0.004655,
+     "leans": "outsider"
+    },
+    {
+     "topic": 30,
+     "insider_prop": 0.02684,
+     "outsider_prop": 0.059,
+     "log2_ratio": -1.1362,
+     "jsd_contribution": 0.004453,
+     "leans": "outsider"
+    },
+    {
+     "topic": 21,
+     "insider_prop": 0.09026,
+     "outsider_prop": 0.05103,
+     "log2_ratio": 0.8227,
+     "jsd_contribution": 0.003981,
+     "leans": "insider"
+    },
+    {
+     "topic": 23,
+     "insider_prop": 0.15715,
+     "outsider_prop": 0.1043,
+     "log2_ratio": 0.5914,
+     "jsd_contribution": 0.00388,
+     "leans": "insider"
+    },
+    {
+     "topic": 18,
+     "insider_prop": 0.04411,
+     "outsider_prop": 0.07644,
+     "log2_ratio": -0.7933,
+     "jsd_contribution": 0.003166,
+     "leans": "outsider"
+    },
+    {
+     "topic": 11,
+     "insider_prop": 0.0093,
+     "outsider_prop": 0.02564,
+     "log2_ratio": -1.4624,
+     "jsd_contribution": 0.002864,
+     "leans": "outsider"
+    },
+    {
+     "topic": 14,
+     "insider_prop": 0.00515,
+     "outsider_prop": 0.0178,
+     "log2_ratio": -1.7907,
+     "jsd_contribution": 0.002664,
+     "leans": "outsider"
+    },
+    {
+     "topic": 19,
+     "insider_prop": 0.00633,
+     "outsider_prop": 0.01721,
+     "log2_ratio": -1.4436,
+     "jsd_contribution": 0.001886,
+     "leans": "outsider"
+    },
+    {
+     "topic": 8,
+     "insider_prop": 0.00487,
+     "outsider_prop": 0.01442,
+     "log2_ratio": -1.5674,
+     "jsd_contribution": 0.001785,
+     "leans": "outsider"
+    },
+    {
+     "topic": 20,
+     "insider_prop": 0.00382,
+     "outsider_prop": 0.01137,
+     "log2_ratio": -1.5727,
+     "jsd_contribution": 0.001415,
+     "leans": "outsider"
+    },
+    {
+     "topic": 15,
+     "insider_prop": 0.00278,
+     "outsider_prop": 0.00868,
+     "log2_ratio": -1.6409,
+     "jsd_contribution": 0.001149,
+     "leans": "outsider"
+    },
+    {
+     "topic": 27,
+     "insider_prop": 0.00697,
+     "outsider_prop": 0.01425,
+     "log2_ratio": -1.0313,
+     "jsd_contribution": 0.000919,
+     "leans": "outsider"
+    },
+    {
+     "topic": 5,
+     "insider_prop": 0.00223,
+     "outsider_prop": 0.00623,
+     "log2_ratio": -1.4785,
+     "jsd_contribution": 0.000707,
+     "leans": "outsider"
+    },
+    {
+     "topic": 12,
+     "insider_prop": 0.03294,
+     "outsider_prop": 0.023,
+     "log2_ratio": 0.5182,
+     "jsd_contribution": 0.00064,
+     "leans": "insider"
+    },
+    {
+     "topic": 2,
+     "insider_prop": 0.11627,
+     "outsider_prop": 0.09716,
+     "log2_ratio": 0.259,
+     "jsd_contribution": 0.000618,
+     "leans": "insider"
+    },
+    {
+     "topic": 22,
+     "insider_prop": 0.07868,
+     "outsider_prop": 0.09371,
+     "log2_ratio": -0.2523,
+     "jsd_contribution": 0.000474,
+     "leans": "outsider"
+    },
+    {
+     "topic": 9,
+     "insider_prop": 0.02947,
+     "outsider_prop": 0.03885,
+     "log2_ratio": -0.3984,
+     "jsd_contribution": 0.000465,
+     "leans": "outsider"
+    },
+    {
+     "topic": 24,
+     "insider_prop": 0.03298,
+     "outsider_prop": 0.0251,
+     "log2_ratio": 0.3937,
+     "jsd_contribution": 0.000386,
+     "leans": "insider"
+    },
+    {
+     "topic": 26,
+     "insider_prop": 0.00243,
+     "outsider_prop": 0.0052,
+     "log2_ratio": -1.0972,
+     "jsd_contribution": 0.000371,
+     "leans": "outsider"
+    },
+    {
+     "topic": 28,
+     "insider_prop": 0.04286,
+     "outsider_prop": 0.05208,
+     "log2_ratio": -0.2809,
+     "jsd_contribution": 0.000323,
+     "leans": "outsider"
+    },
+    {
+     "topic": 29,
+     "insider_prop": 0.00297,
+     "outsider_prop": 0.00559,
+     "log2_ratio": -0.9115,
+     "jsd_contribution": 0.000294,
+     "leans": "outsider"
+    },
+    {
+     "topic": 6,
+     "insider_prop": 0.04279,
+     "outsider_prop": 0.03589,
+     "log2_ratio": 0.2536,
+     "jsd_contribution": 0.000218,
+     "leans": "insider"
+    },
+    {
+     "topic": 10,
+     "insider_prop": 0.00497,
+     "outsider_prop": 0.00629,
+     "log2_ratio": -0.3402,
+     "jsd_contribution": 5.6e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 16,
+     "insider_prop": 0.00712,
+     "outsider_prop": 0.00577,
+     "log2_ratio": 0.3039,
+     "jsd_contribution": 5.1e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 3,
+     "insider_prop": 0.02021,
+     "outsider_prop": 0.0224,
+     "log2_ratio": -0.1484,
+     "jsd_contribution": 4.1e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 1,
+     "insider_prop": 0.01052,
+     "outsider_prop": 0.01195,
+     "log2_ratio": -0.1847,
+     "jsd_contribution": 3.3e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 4,
+     "insider_prop": 0.04328,
+     "outsider_prop": 0.04062,
+     "log2_ratio": 0.0914,
+     "jsd_contribution": 3e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 25,
+     "insider_prop": 0.01452,
+     "outsider_prop": 0.01332,
+     "log2_ratio": 0.1245,
+     "jsd_contribution": 1.9e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 7,
+     "insider_prop": 0.02239,
+     "outsider_prop": 0.02193,
+     "log2_ratio": 0.0295,
+     "jsd_contribution": 2e-06,
+     "leans": "insider"
+    }
+   ]
+  },
+  "Psychology": {
+   "summary": {
+    "mentioned_country": "jordan",
+    "field": "Psychology",
+    "domain": "Social Sciences",
+    "system": "periphery",
+    "n_insider": 198,
+    "n_outsider": 102,
+    "jsd": 0.036069,
+    "jsd_null": 0.007094,
+    "jsd_null_sd": 0.00244,
+    "jsd_excess": 0.028975,
+    "p_perm": 0.009901,
+    "tv": 0.18017,
+    "tv_null": 0.073216,
+    "tv_excess": 0.106954
+   },
+   "topics": [
+    {
+     "topic": 17,
+     "insider_prop": 0.03435,
+     "outsider_prop": 0.10191,
+     "log2_ratio": -1.5688,
+     "jsd_contribution": 0.012632,
+     "leans": "outsider"
+    },
+    {
+     "topic": 18,
+     "insider_prop": 0.06891,
+     "outsider_prop": 0.11278,
+     "log2_ratio": -0.7108,
+     "jsd_contribution": 0.003859,
+     "leans": "outsider"
+    },
+    {
+     "topic": 11,
+     "insider_prop": 0.01692,
+     "outsider_prop": 0.03827,
+     "log2_ratio": -1.1772,
+     "jsd_contribution": 0.003057,
+     "leans": "outsider"
+    },
+    {
+     "topic": 2,
+     "insider_prop": 0.05981,
+     "outsider_prop": 0.03337,
+     "log2_ratio": 0.8419,
+     "jsd_contribution": 0.002743,
+     "leans": "insider"
+    },
+    {
+     "topic": 21,
+     "insider_prop": 0.21524,
+     "outsider_prop": 0.16409,
+     "log2_ratio": 0.3915,
+     "jsd_contribution": 0.002496,
+     "leans": "insider"
+    },
+    {
+     "topic": 28,
+     "insider_prop": 0.00798,
+     "outsider_prop": 0.00108,
+     "log2_ratio": 2.8804,
+     "jsd_contribution": 0.002138,
+     "leans": "insider"
+    },
+    {
+     "topic": 24,
+     "insider_prop": 0.1031,
+     "outsider_prop": 0.07296,
+     "log2_ratio": 0.4989,
+     "jsd_contribution": 0.00187,
+     "leans": "insider"
+    },
+    {
+     "topic": 30,
+     "insider_prop": 0.02655,
+     "outsider_prop": 0.04467,
+     "log2_ratio": -0.7503,
+     "jsd_contribution": 0.00168,
+     "leans": "outsider"
+    },
+    {
+     "topic": 4,
+     "insider_prop": 0.017,
+     "outsider_prop": 0.0084,
+     "log2_ratio": 1.0173,
+     "jsd_contribution": 0.001072,
+     "leans": "insider"
+    },
+    {
+     "topic": 13,
+     "insider_prop": 0.06608,
+     "outsider_prop": 0.04826,
+     "log2_ratio": 0.4535,
+     "jsd_contribution": 0.001006,
+     "leans": "insider"
+    },
+    {
+     "topic": 23,
+     "insider_prop": 0.01574,
+     "outsider_prop": 0.00791,
+     "log2_ratio": 0.9919,
+     "jsd_contribution": 0.000952,
+     "leans": "insider"
+    },
+    {
+     "topic": 22,
+     "insider_prop": 0.10044,
+     "outsider_prop": 0.08438,
+     "log2_ratio": 0.2514,
+     "jsd_contribution": 0.000504,
+     "leans": "insider"
+    },
+    {
+     "topic": 5,
+     "insider_prop": 0.002,
+     "outsider_prop": 0.00439,
+     "log2_ratio": -1.132,
+     "jsd_contribution": 0.000329,
+     "leans": "outsider"
+    },
+    {
+     "topic": 8,
+     "insider_prop": 0.00492,
+     "outsider_prop": 0.00828,
+     "log2_ratio": -0.749,
+     "jsd_contribution": 0.00031,
+     "leans": "outsider"
+    },
+    {
+     "topic": 20,
+     "insider_prop": 0.01338,
+     "outsider_prop": 0.01771,
+     "log2_ratio": -0.4045,
+     "jsd_contribution": 0.000218,
+     "leans": "outsider"
+    },
+    {
+     "topic": 7,
+     "insider_prop": 0.02029,
+     "outsider_prop": 0.01583,
+     "log2_ratio": 0.3585,
+     "jsd_contribution": 0.0002,
+     "leans": "insider"
+    },
+    {
+     "topic": 27,
+     "insider_prop": 0.01007,
+     "outsider_prop": 0.01364,
+     "log2_ratio": -0.438,
+     "jsd_contribution": 0.000195,
+     "leans": "outsider"
+    },
+    {
+     "topic": 15,
+     "insider_prop": 0.02987,
+     "outsider_prop": 0.03526,
+     "log2_ratio": -0.2394,
+     "jsd_contribution": 0.000161,
+     "leans": "outsider"
+    },
+    {
+     "topic": 16,
+     "insider_prop": 0.00571,
+     "outsider_prop": 0.00393,
+     "log2_ratio": 0.5376,
+     "jsd_contribution": 0.000119,
+     "leans": "insider"
+    },
+    {
+     "topic": 3,
+     "insider_prop": 0.08296,
+     "outsider_prop": 0.07617,
+     "log2_ratio": 0.1232,
+     "jsd_contribution": 0.000105,
+     "leans": "insider"
+    },
+    {
+     "topic": 10,
+     "insider_prop": 0.00272,
+     "outsider_prop": 0.00409,
+     "log2_ratio": -0.5862,
+     "jsd_contribution": 9.9e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 14,
+     "insider_prop": 0.00628,
+     "outsider_prop": 0.00827,
+     "log2_ratio": -0.3959,
+     "jsd_contribution": 9.8e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 1,
+     "insider_prop": 0.00862,
+     "outsider_prop": 0.01037,
+     "log2_ratio": -0.267,
+     "jsd_contribution": 5.8e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 19,
+     "insider_prop": 0.01587,
+     "outsider_prop": 0.01775,
+     "log2_ratio": -0.1616,
+     "jsd_contribution": 3.8e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 9,
+     "insider_prop": 0.00143,
+     "outsider_prop": 0.00093,
+     "log2_ratio": 0.6105,
+     "jsd_contribution": 3.7e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 12,
+     "insider_prop": 0.04927,
+     "outsider_prop": 0.05248,
+     "log2_ratio": -0.091,
+     "jsd_contribution": 3.7e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 25,
+     "insider_prop": 0.00889,
+     "outsider_prop": 0.00769,
+     "log2_ratio": 0.2089,
+     "jsd_contribution": 3.1e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 26,
+     "insider_prop": 0.00207,
+     "outsider_prop": 0.00159,
+     "log2_ratio": 0.3832,
+     "jsd_contribution": 2.3e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 6,
+     "insider_prop": 0.00213,
+     "outsider_prop": 0.00218,
+     "log2_ratio": -0.0339,
+     "jsd_contribution": 0.0,
+     "leans": "outsider"
+    },
+    {
+     "topic": 29,
+     "insider_prop": 0.00139,
+     "outsider_prop": 0.00137,
+     "log2_ratio": 0.0221,
+     "jsd_contribution": 0.0,
+     "leans": "insider"
+    }
+   ]
+  },
+  "Social Sciences": {
+   "summary": {
+    "mentioned_country": "jordan",
+    "field": "Social Sciences",
+    "domain": "Social Sciences",
+    "system": "periphery",
+    "n_insider": 285,
+    "n_outsider": 543,
+    "jsd": 0.111893,
+    "jsd_null": 0.003704,
+    "jsd_null_sd": 0.001236,
+    "jsd_excess": 0.108189,
+    "p_perm": 0.009901,
+    "tv": 0.329341,
+    "tv_null": 0.051874,
+    "tv_excess": 0.277468
+   },
+   "topics": [
+    {
+     "topic": 17,
+     "insider_prop": 0.06288,
+     "outsider_prop": 0.2337,
+     "log2_ratio": -1.894,
+     "jsd_contribution": 0.037766,
+     "leans": "outsider"
+    },
+    {
+     "topic": 24,
+     "insider_prop": 0.15798,
+     "outsider_prop": 0.04734,
+     "log2_ratio": 1.7384,
+     "jsd_contribution": 0.022684,
+     "leans": "insider"
+    },
+    {
+     "topic": 21,
+     "insider_prop": 0.13702,
+     "outsider_prop": 0.05425,
+     "log2_ratio": 1.3366,
+     "jsd_contribution": 0.013353,
+     "leans": "insider"
+    },
+    {
+     "topic": 14,
+     "insider_prop": 0.00855,
+     "outsider_prop": 0.03968,
+     "log2_ratio": -2.2145,
+     "jsd_contribution": 0.00786,
+     "leans": "outsider"
+    },
+    {
+     "topic": 11,
+     "insider_prop": 0.06645,
+     "outsider_prop": 0.10968,
+     "log2_ratio": -0.7229,
+     "jsd_contribution": 0.003865,
+     "leans": "outsider"
+    },
+    {
+     "topic": 2,
+     "insider_prop": 0.02018,
+     "outsider_prop": 0.00478,
+     "log2_ratio": 2.0775,
+     "jsd_contribution": 0.003686,
+     "leans": "insider"
+    },
+    {
+     "topic": 15,
+     "insider_prop": 0.03196,
+     "outsider_prop": 0.06259,
+     "log2_ratio": -0.9697,
+     "jsd_contribution": 0.003645,
+     "leans": "outsider"
+    },
+    {
+     "topic": 22,
+     "insider_prop": 0.04605,
+     "outsider_prop": 0.02108,
+     "log2_ratio": 1.1274,
+     "jsd_contribution": 0.003432,
+     "leans": "insider"
+    },
+    {
+     "topic": 8,
+     "insider_prop": 0.00482,
+     "outsider_prop": 0.01906,
+     "log2_ratio": -1.984,
+     "jsd_contribution": 0.003277,
+     "leans": "outsider"
+    },
+    {
+     "topic": 13,
+     "insider_prop": 0.03545,
+     "outsider_prop": 0.01465,
+     "log2_ratio": 1.2745,
+     "jsd_contribution": 0.00321,
+     "leans": "insider"
+    },
+    {
+     "topic": 19,
+     "insider_prop": 0.02642,
+     "outsider_prop": 0.04747,
+     "log2_ratio": -0.8453,
+     "jsd_contribution": 0.002193,
+     "leans": "outsider"
+    },
+    {
+     "topic": 3,
+     "insider_prop": 0.04033,
+     "outsider_prop": 0.02224,
+     "log2_ratio": 0.8585,
+     "jsd_contribution": 0.001913,
+     "leans": "insider"
+    },
+    {
+     "topic": 7,
+     "insider_prop": 0.02594,
+     "outsider_prop": 0.01448,
+     "log2_ratio": 0.8411,
+     "jsd_contribution": 0.001188,
+     "leans": "insider"
+    },
+    {
+     "topic": 30,
+     "insider_prop": 0.03592,
+     "outsider_prop": 0.04769,
+     "log2_ratio": -0.409,
+     "jsd_contribution": 0.0006,
+     "leans": "outsider"
+    },
+    {
+     "topic": 12,
+     "insider_prop": 0.02245,
+     "outsider_prop": 0.01485,
+     "log2_ratio": 0.5965,
+     "jsd_contribution": 0.000563,
+     "leans": "insider"
+    },
+    {
+     "topic": 16,
+     "insider_prop": 0.02172,
+     "outsider_prop": 0.01427,
+     "log2_ratio": 0.6067,
+     "jsd_contribution": 0.000562,
+     "leans": "insider"
+    },
+    {
+     "topic": 20,
+     "insider_prop": 0.05608,
+     "outsider_prop": 0.04607,
+     "log2_ratio": 0.2838,
+     "jsd_contribution": 0.000355,
+     "leans": "insider"
+    },
+    {
+     "topic": 28,
+     "insider_prop": 0.00381,
+     "outsider_prop": 0.00155,
+     "log2_ratio": 1.2956,
+     "jsd_contribution": 0.000354,
+     "leans": "insider"
+    },
+    {
+     "topic": 10,
+     "insider_prop": 0.00199,
+     "outsider_prop": 0.0043,
+     "log2_ratio": -1.109,
+     "jsd_contribution": 0.000312,
+     "leans": "outsider"
+    },
+    {
+     "topic": 26,
+     "insider_prop": 0.00247,
+     "outsider_prop": 0.00479,
+     "log2_ratio": -0.9531,
+     "jsd_contribution": 0.000271,
+     "leans": "outsider"
+    },
+    {
+     "topic": 23,
+     "insider_prop": 0.00278,
+     "outsider_prop": 0.00132,
+     "log2_ratio": 1.08,
+     "jsd_contribution": 0.000194,
+     "leans": "insider"
+    },
+    {
+     "topic": 6,
+     "insider_prop": 0.00162,
+     "outsider_prop": 0.00062,
+     "log2_ratio": 1.3897,
+     "jsd_contribution": 0.000168,
+     "leans": "insider"
+    },
+    {
+     "topic": 18,
+     "insider_prop": 0.10397,
+     "outsider_prop": 0.0949,
+     "log2_ratio": 0.1316,
+     "jsd_contribution": 0.000149,
+     "leans": "insider"
+    },
+    {
+     "topic": 4,
+     "insider_prop": 0.0046,
+     "outsider_prop": 0.00289,
+     "log2_ratio": 0.67,
+     "jsd_contribution": 0.000142,
+     "leans": "insider"
+    },
+    {
+     "topic": 29,
+     "insider_prop": 0.00625,
+     "outsider_prop": 0.00764,
+     "log2_ratio": -0.2899,
+     "jsd_contribution": 5e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 5,
+     "insider_prop": 0.01544,
+     "outsider_prop": 0.01362,
+     "log2_ratio": 0.1805,
+     "jsd_contribution": 4.1e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 27,
+     "insider_prop": 0.02821,
+     "outsider_prop": 0.02593,
+     "log2_ratio": 0.1214,
+     "jsd_contribution": 3.5e-05,
+     "leans": "insider"
+    },
+    {
+     "topic": 9,
+     "insider_prop": 0.00133,
+     "outsider_prop": 0.00179,
+     "log2_ratio": -0.4277,
+     "jsd_contribution": 2.4e-05,
+     "leans": "outsider"
+    },
+    {
+     "topic": 1,
+     "insider_prop": 0.01721,
+     "outsider_prop": 0.01679,
+     "log2_ratio": 0.0355,
+     "jsd_contribution": 2e-06,
+     "leans": "insider"
+    },
+    {
+     "topic": 25,
+     "insider_prop": 0.0101,
+     "outsider_prop": 0.00996,
+     "log2_ratio": 0.0206,
+     "jsd_contribution": 0.0,
+     "leans": "insider"
+    }
+   ]
+  }
+ }
+}

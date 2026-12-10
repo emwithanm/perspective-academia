@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- unlisted while the paper is under review: remove this line to let search engines list the page -->
+<meta name="robots" content="noindex, nofollow">
+<title>Insider and Outsider Views</title>
+<meta name="description" content="How 76 countries are written about in academic papers by their own researchers (insiders) and by others (outsiders): divergence scores and the topics and words behind them.">
+<style>
+  :root {
+    --bg: #fdfdfb; --text: #1b1b1a; --text-2: #4d4d48; --text-3: #7c7c75; --rule: #d9d9d3; --rule-2: #ececE6;
+    --insider: #16A34A; --outsider: #A61B1B; --core: #BE185D; --periphery: #0891B2;
+    /* text versions: same hues, deep enough to read as text */
+    --insider-text: #15803D; --outsider-text: #A61B1B; --core-text: #BE185D; --periphery-text: #0E7490;
+    --ci: #b4b4ad; --track: #ededE8; --sel: #f6efdc; --focus: #2563EB;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a19; --text: #e9e9e5; --text-2: #b9b9b2; --text-3: #8b8b84; --rule: #3c3c38; --rule-2: #2d2d2a;
+      --insider: #059669; --outsider: #EF4444; --core: #EC4899; --periphery: #0891B2;
+      --insider-text: #4ADE80; --outsider-text: #F87171; --core-text: #F472B6; --periphery-text: #22D3EE;
+      --ci: #5e5e59; --track: #2d2d2a; --sel: #34301f; --focus: #60A5FA;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 16px/1.5 Palatino, "Palatino Linotype", "Book Antiqua", "URW Palladio L", Georgia, serif;
+         font-variant-numeric: lining-nums tabular-nums; }
+  .wrap { max-width: 1440px; margin: 0 auto; padding: 32px 16px 48px; }
+  .kicker { font-size: 0.95rem; font-style: italic; color: var(--text-3); margin: 0 0 4px; }
+  h1 { font-size: 1.75rem; font-weight: 600; line-height: 1.2; margin: 0 0 10px; }
+  h2 { font-size: 1.5rem; font-weight: 600; margin: 0 0 4px; }
+  h3 { font-size: 1rem; font-weight: 600; margin: 0; }
+  p { margin: 0 0 10px; }
+  .lede { color: var(--text-2); }
+  .ins { color: var(--insider-text); } .out { color: var(--outsider-text); }
+  .sys-word.core { color: var(--core-text); } .sys-word.periphery { color: var(--periphery-text); }
+  .caps { font-size: 0.92rem; font-style: italic; color: var(--text-3); }
+
+  /* controls: plain text */
+  .controls { display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: baseline; margin: 18px 0 0; padding: 10px 0;
+              border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.92rem; color: var(--text-2); }
+  .opts { display: inline-flex; gap: 4px; align-items: baseline; }
+  .opts button { border: 0; background: none; color: var(--text-2); font: inherit; padding: 0 2px; cursor: pointer; }
+  .opts button[aria-pressed=true] { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+  .opts .sep { color: var(--rule); }
+  label.check { display: inline-flex; gap: 6px; align-items: baseline; cursor: pointer; }
+  button:focus-visible, input:focus-visible, .row:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+
+  /* notes on the measures: hover, keyboard focus, or tap */
+  .info { position: relative; }
+  .info-btn { border: 0; background: none; font: inherit; color: var(--text-2); padding: 0; cursor: help;
+              text-decoration: underline dotted; text-underline-offset: 3px; }
+  .pop { display: none; position: absolute; left: 0; top: calc(100% + 8px); z-index: 20; width: min(620px, calc(100vw - 32px));
+         background: var(--bg); border: 1px solid var(--rule); padding: 12px 16px; color: var(--text-2); font-size: 0.88rem;
+         box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+  .info:hover .pop, .info:focus-within .pop, .info.open .pop { display: block; }
+  .pop ol { margin: 0; padding-left: 20px; }
+  .pop li { margin-bottom: 6px; }
+  .pop b { color: var(--text); font-weight: 600; }
+
+  .grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 0 32px; margin-top: 18px; }
+  .grid > section + section { border-left: 1px solid var(--rule); padding-left: 32px; }
+  @media (max-width: 900px) {
+    .grid { grid-template-columns: minmax(0, 1fr); }
+    .grid > section + section { border-left: 0; padding-left: 0; border-top: 1px solid var(--rule); padding-top: 18px; margin-top: 18px; }
+  }
+
+  /* ranking */
+  .sec-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 6px; }
+  #ranking { max-height: 78vh; overflow-y: auto; }
+  @media (max-width: 900px) { #ranking { max-height: 52vh; } }
+  .axis { display: grid; grid-template-columns: 150px 1fr 40px; position: sticky; top: 0; background: var(--bg); z-index: 1;
+          padding: 2px 0 4px; border-bottom: 1px solid var(--rule); }
+  .axis .ticks { position: relative; height: 16px; font-size: 0.74rem; color: var(--text-3); }
+  .axis .ticks span { position: absolute; transform: translateX(-50%); }
+  .axis .r { text-align: right; }
+  .row { display: grid; grid-template-columns: 150px 1fr 40px; align-items: center; height: 22px; cursor: pointer;
+         border-bottom: 1px solid var(--rule-2); }
+  .row:hover { background: var(--rule-2); }
+  .row.selected { background: var(--sel); }
+  .row.selected .cn { font-weight: 600; }
+  .row.dim { opacity: 0.25; }
+  .row .nm { font-size: 0.88rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: flex; align-items: center; gap: 6px; }
+  .row .rk { color: var(--text-3); width: 22px; text-align: right; flex: none; font-size: 0.8rem; }
+  .sys { width: 7px; height: 7px; border-radius: 50%; flex: none; display: inline-block; }
+  .sys.core { background: var(--core); } .sys.periphery { background: var(--periphery); }
+  .row svg { width: 100%; height: 22px; display: block; overflow: visible; }
+  .row .pct { font-size: 0.84rem; color: var(--text-2); text-align: right; }
+  .key { display: flex; flex-wrap: wrap; gap: 2px 16px; font-size: 0.82rem; color: var(--text-2); margin-top: 8px; }
+  .key span { display: inline-flex; align-items: center; gap: 6px; }
+  .key .ci { width: 18px; height: 2px; background: var(--ci); display: inline-block; }
+
+
+  /* country detail */
+  .facts { color: var(--text-2); font-size: 0.95rem; margin: 2px 0 18px; }
+  .facts b { color: var(--text); font-weight: 600; }
+  .facts .bar { color: var(--rule); }
+  .facts .seg { white-space: nowrap; }
+  .facts .alt { color: var(--text-3); }
+  .sides { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0 28px; }
+  .side-head { padding-bottom: 4px; border-bottom: 2px solid; margin-bottom: 2px; }
+  .side-head.insider { border-color: var(--insider); } .side-head.outsider { border-color: var(--outsider); }
+  .topic { padding: 10px 0 11px; border-bottom: 1px solid var(--rule-2); }
+  .topic-head { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+  .topic-head .tn { color: var(--text-3); font-size: 0.78rem; flex: none; }
+  .bars { display: grid; grid-template-columns: 70px 1fr 46px; gap: 1px 8px; align-items: center; margin: 5px 0 6px; font-size: 0.8rem; }
+  .bars .lab, .words .lab { color: var(--text-3); }
+  .bars .track { height: 5px; background: var(--track); }
+  .bars .fill { height: 100%; }
+  .bars .val { text-align: right; color: var(--text-2); }
+  .words { display: grid; grid-template-columns: 70px 1fr; gap: 2px 8px; font-size: 0.85rem; }
+  .words .w { font-style: italic; color: var(--text-2); }
+  .none { color: var(--text-3); font-size: 0.8rem; }
+  footer { margin-top: 28px; padding-top: 10px; border-top: 1px solid var(--rule); color: var(--text-3); font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="kicker">Supplementary Material</p>
+    <h1>Insider and Outsider Views of Countries in Academic Research</h1>
+    <p class="lede">These 76 countries are those written about extensively by both their own researchers and outsiders in every
+      year from 2020 to 2023. For each country, research papers that mention it are split into those written by
+      <span class="ins">insiders</span> (at least one author based in that country) and by
+      <span class="out">outsiders</span> (no author from it). The left panel ranks countries by how different the two
+      topic mixes are; select a country to see which topics, and which words, each side favours.</p>
+  </header>
+
+  <div class="controls">
+    <div class="opts" id="sysfilter" role="group" aria-label="Country group">
+      <span>Show</span>
+      <button type="button" data-v="all" aria-pressed="true">all</button><span class="sep">·</span>
+      <button type="button" data-v="core" aria-pressed="false">core</button><span class="sep">·</span>
+      <button type="button" data-v="periphery" aria-pressed="false">periphery</button>
+    </div>
+    <label class="check"><input type="checkbox" id="artefacts"> Include non-content topics</label>
+    <div class="info" id="howto-wrap">
+      <button type="button" class="info-btn" aria-expanded="false" aria-controls="howto">Notes on the measures</button>
+      <div class="pop" id="howto" role="tooltip">
+        <ol>
+          <li><b>Excess JSD.</b> Jensen–Shannon divergence between the insider and outsider topic mixes, minus the
+            mean divergence under random relabelling of the same papers (a permutation null), so that countries with
+            small corpora are not inflated. Zero means no more different than chance.</li>
+          <li><b>Share of the topic mix that differs.</b> The proportion of the topic mix that would have to move to
+            turn the outsider mix into the insider mix, beyond chance.</li>
+          <li><b>Topics.</b> One structural topic model (k = <span id="k"></span>) fitted on papers about all 76
+            countries, so every country is scored on the same topics. A topic leans <span class="ins">insider</span>
+            if insiders give it a larger share of their papers. Topics are ordered by their contribution to the
+            country's divergence.</li>
+          <li><b>Words.</b> Specific to the country: the words in that topic that insider (or outsider) papers about
+            the country use most, relative to the other side. Country names and demonyms were removed before fitting.
+            Words are not listed when a side places under 2% of its papers in the topic.</li>
+          <li><b>Robustness.</b> The ranks in brackets come from two alternative methods on the same papers:
+            BERTopic (embedding-based topics shared across countries) and a separate STM fitted for each country.
+            Across all 76 countries the three rankings agree closely (Kendall's W = 0.97), so a country's position
+            does not depend on the method; topics and words are shown for the main model only.</li>
+          <li><b>Papers.</b> The total counts every paper (2020–23, with an abstract) that mentions the country. To
+            keep the model fit manageable, at most 2,000 randomly sampled papers per side (insider or outsider) are
+            used for each country, and abstracts with fewer than 5 words left after cleaning are dropped; the insider
+            and outsider counts are the papers actually used. Countries with fewer than 2,000 papers on a side use
+            all of them.</li>
+          <li><b>Non-content topics</b> (data-availability statements, review boilerplate) are excluded from the lists
+            by default; they still count towards the divergence scores.</li>
+          <li><b>Data.</b> OpenAlex research articles, 2020–23, Scopus-indexed, English abstracts; countries with at
+            least <span id="neff"></span> effective insider/outsider papers in every year.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <section aria-labelledby="rank-title">
+      <div class="sec-head">
+        <span class="caps" id="rank-title">Countries Ranked by Excess JSD</span>
+        <span class="caps" id="rank-count"></span>
+      </div>
+      <div id="ranking" role="listbox" aria-label="Countries ranked by insider/outsider divergence"></div>
+      <div class="key">
+        <span><i class="sys core"></i><span class="sys-word core">core</span></span>
+        <span><i class="sys periphery"></i><span class="sys-word periphery">periphery</span></span>
+        <span><i class="ci"></i>95% bootstrap CI</span>
+        <span>% = share of topic mix that differs</span>
+      </div>
+    </section>
+
+    <section id="detail" aria-live="polite"></section>
+  </div>
+
+  <footer>Click a country in the ranking to see its topics. Link to a country directly with its name after
+    <i>#</i>, e.g. <i>#iran</i>.</footer>
+</div>
+
+<script src="data.js"></script>
+<script>
+(() => {
+  const D = window.SITE_DATA;
+  const TOPICS = Object.fromEntries(D.topics.map(t => [t.topic, t]));
+  const N_SHOW = 5;
+  const state = { system: 'all', artefacts: false, selected: null };
+  const $ = s => document.querySelector(s);
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const pct = v => `${Math.round(v * 100)}%`;
+  const pct1 = v => `${(v * 100).toFixed(1)}%`;
+  const f3 = v => v.toFixed(3);
+  const svgNS = 'http://www.w3.org/2000/svg';
+
+  $('#k').textContent = D.meta.k;
+  $('#neff').textContent = D.meta.min_neff;
+
+  // ---- topics leaning each way, for one country ----
+  function leaning(c) {
+    const rows = c.topics
+      .map(([t, ins, out, contrib, iw, ow]) => ({ t, ins, out, contrib, iw, ow, info: TOPICS[t] }))
+      .filter(r => state.artefacts || !r.info.artefact)
+      .sort((a, b) => b.contrib - a.contrib);
+    return { insider: rows.filter(r => r.ins > r.out).slice(0, N_SHOW),
+             outsider: rows.filter(r => r.out >= r.ins).slice(0, N_SHOW) };
+  }
+
+  // ---- ranking ----
+  const xMax = Math.max(...D.countries.map(c => c.excess_hi)) * 1.05;
+  const xPos = v => `${(Math.max(0, v) / xMax) * 100}%`;
+  const ranking = $('#ranking');
+  const axis = el('div', 'axis');
+  axis.append(el('span', 'caps', 'Country'));
+  const ticks = el('div', 'ticks');
+  const step = xMax > 0.2 ? 0.05 : 0.02;
+  for (let v = 0; v <= xMax * 0.9; v += step) {  // stop short of the % column
+    const s = el('span', null, v.toFixed(2)); s.style.left = xPos(v); ticks.append(s);
+  }
+  axis.append(ticks, el('span', 'caps r', '%'));
+  ranking.append(axis);
+
+  const rowEls = new Map();
+  D.countries.forEach(c => {
+    const r = el('div', 'row');
+    r.setAttribute('role', 'option'); r.tabIndex = 0; r.dataset.slug = c.slug;
+    const nm = el('span', 'nm');
+    const sys = el('i', `sys ${c.system}`); sys.setAttribute('aria-hidden', 'true');
+    nm.append(el('span', 'rk', c.rank), sys, el('span', 'cn', c.name));
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('aria-hidden', 'true');
+    const line = document.createElementNS(svgNS, 'line');
+    line.setAttribute('x1', xPos(c.excess_lo)); line.setAttribute('x2', xPos(c.excess_hi));
+    line.setAttribute('y1', '11'); line.setAttribute('y2', '11');
+    line.setAttribute('stroke', 'var(--ci)'); line.setAttribute('stroke-width', '1.5');
+    const dot = document.createElementNS(svgNS, 'circle');
+    dot.setAttribute('cx', xPos(c.jsd_excess)); dot.setAttribute('cy', '11'); dot.setAttribute('r', '3.8');
+    dot.setAttribute('fill', `var(--${c.system})`);
+    svg.append(line, dot);
+    r.append(nm, svg, el('span', 'pct', pct(c.tv_excess)));
+    r.setAttribute('aria-label', `${c.rank}. ${c.name}, ${c.system}, excess JSD ${f3(c.jsd_excess)}, ${pct(c.tv_excess)} of topic mix differs`);
+    r.addEventListener('click', () => select(c.slug));
+    r.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); select(c.slug); }
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+        e.preventDefault();
+        const sib = e.key === 'ArrowDown' ? r.nextElementSibling : r.previousElementSibling;
+        if (sib && sib.classList.contains('row')) sib.focus();
+      }
+    });
+    ranking.append(r);
+    rowEls.set(c.slug, r);
+  });
+
+  function applyFilters() {
+    let shown = 0;
+    D.countries.forEach(c => {
+      const ok = state.system === 'all' || c.system === state.system;
+      rowEls.get(c.slug).classList.toggle('dim', !ok);
+      shown += ok;
+    });
+    $('#rank-count').textContent = shown === D.countries.length ? `n = ${shown}` : `${shown} of ${D.countries.length}`;
+  }
+
+  // ---- detail ----
+  function topicBlock(r) {
+    const box = el('div', 'topic');
+    const head = el('div', 'topic-head');
+    head.append(el('h3', null, r.info.name + (r.info.artefact ? ' (non-content)' : '')), el('span', 'tn', `T${r.t}`));
+    box.append(head);
+    const bars = el('div', 'bars');
+    const scale = Math.max(r.ins, r.out, 0.0001);
+    [['Insiders', r.ins, 'insider'], ['Outsiders', r.out, 'outsider']].forEach(([lab, v, key]) => {
+      const track = el('div', 'track'); const fill = el('div', 'fill');
+      fill.style.width = `${(v / scale) * 100}%`; fill.style.background = `var(--${key})`;
+      track.append(fill);
+      bars.append(el('span', 'lab', lab), track, el('span', 'val', pct1(v)));
+    });
+    bars.setAttribute('aria-label', `Share of papers: insiders ${pct1(r.ins)}, outsiders ${pct1(r.out)}`);
+    box.append(bars);
+    const words = el('div', 'words');
+    [['Insiders', r.iw], ['Outsiders', r.ow]].forEach(([lab, ws]) => {
+      words.append(el('span', 'lab', lab));
+      words.append(ws.length ? el('span', 'w', ws.slice(0, 8).join(', '))
+                             : el('span', 'none', `too few ${lab.toLowerCase().slice(0, -1)} papers in this topic`));
+    });
+    box.append(words);
+    return box;
+  }
+
+  function renderDetail() {
+    const c = D.countries.find(x => x.slug === state.selected);
+    const d = $('#detail');
+    d.replaceChildren();
+    if (!c) return;
+    d.append(el('h2', null, c.name));
+    const facts = el('p', 'facts');
+    const b = t => el('b', null, t);
+    const sysName = c.system[0].toUpperCase() + c.system.slice(1);
+    // each segment stays on one line; lines only break at the separators
+    const segments = [
+      [`Rank ${c.rank} / ${D.countries.length}`,
+       ...(c.rank_bertopic != null ? [el('span', 'alt', ` (BERTopic: ${c.rank_bertopic}, per-country STM: ${c.rank_per_country})`)] : [])],
+      [el('span', `sys-word ${c.system}`, sysName)],
+      ['Excess JSD ', b(f3(c.jsd_excess)), ` [95% CI ${f3(c.excess_lo)}, ${f3(c.excess_hi)}]`],
+      [b(pct(c.tv_excess)), ' of topic mix differs'],
+      [`${c.n_insider.toLocaleString()} `, el('span', 'ins', 'insider'), ` vs ${c.n_outsider.toLocaleString()} `,
+       el('span', 'out', 'outsider'), ' papers'],
+      [`${c.corpus_total.toLocaleString()} total mentioning papers`],
+    ];
+    // each separator belongs to the segment before it, so a wrapped line never starts with one
+    segments.forEach((parts, i) => {
+      const seg = el('span', 'seg'); seg.append(...parts);
+      if (i < segments.length - 1) seg.append(el('span', 'bar', ' |'));
+      facts.append(seg, i < segments.length - 1 ? ' ' : '');
+    });
+    d.append(facts);
+    const { insider, outsider } = leaning(c);
+    const sides = el('div', 'sides');
+    [['insider', 'Topics Leaning Insider', insider], ['outsider', 'Topics Leaning Outsider', outsider]]
+      .forEach(([side, title, rows]) => {
+        const col = el('div', 'side');
+        const h = el('div', `side-head ${side}`);
+        h.append(el('span', 'caps', title));
+        col.append(h);
+        if (!rows.length) col.append(el('p', 'none', 'No topics lean this way.'));
+        rows.forEach(r => col.append(topicBlock(r)));
+        sides.append(col);
+      });
+    d.append(sides);
+  }
+
+  function select(slug, { scroll = false } = {}) {
+    if (state.selected) rowEls.get(state.selected)?.classList.remove('selected');
+    state.selected = slug;
+    const row = rowEls.get(slug);
+    row.classList.add('selected');
+    rowEls.forEach((r, s) => r.setAttribute('aria-selected', s === slug));
+    if (scroll) {  // scroll only the ranking list, not the page, so the title stays in view
+      const list = $('#ranking');
+      list.scrollTop = row.offsetTop - list.offsetTop - 5 * row.offsetHeight;  // a few rows of context above
+    }
+    if (location.hash.slice(1) !== slug) history.replaceState(null, '', `#${slug}`);
+    renderDetail();
+  }
+
+  // ---- controls ----
+  $('#sysfilter').addEventListener('click', e => {
+    const btn = e.target.closest('button'); if (!btn) return;
+    state.system = btn.dataset.v;
+    $('#sysfilter').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === btn));
+    applyFilters();
+  });
+  $('#artefacts').addEventListener('change', e => { state.artefacts = e.target.checked; renderDetail(); });
+  // notes popover: tap toggles it on touch screens; Escape or a tap elsewhere closes it
+  const howto = $('#howto-wrap'), howtoBtn = howto.querySelector('button');
+  const setHowto = open => { howto.classList.toggle('open', open); howtoBtn.setAttribute('aria-expanded', open); };
+  howtoBtn.addEventListener('click', () => setHowto(!howto.classList.contains('open')));
+  document.addEventListener('click', e => { if (!howto.contains(e.target)) setHowto(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { setHowto(false); howtoBtn.blur(); } });
+  window.addEventListener('hashchange', () => { const s = location.hash.slice(1); if (rowEls.has(s)) select(s, { scroll: true }); });
+
+  applyFilters();
+  const start = location.hash.slice(1);
+  select(rowEls.has(start) ? start : D.countries[0].slug, { scroll: rowEls.has(start) });
+})();
+</script>
+</body>
+</html>

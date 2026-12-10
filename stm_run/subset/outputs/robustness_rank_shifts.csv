@@ -1,0 +1,4 @@
+alternative,median_abs_shift,max_abs_shift,share_within_2,share_same_rank
+bertopic,1.0,2,1.0,0.4
+per_country_stm,0.0,1,1.0,0.8
+either,1.0,2,1.0,0.4

@@ -1,0 +1,341 @@
+k = 20: 37447 docs, 10000 terms
+Beginning Spectral Initialization 
+	 Calculating the gram matrix...
+	 Finding anchor words...
+ 	....................
+	 Recovering initialization...
+ 	....................................................................................................
+Initialization complete.
+....................................................................................................
+Completed E-Step (8 seconds). 
+Completed M-Step. 
+Completing Iteration 1 (approx. per word bound = -8.284) 
+....................................................................................................
+Completed E-Step (9 seconds). 
+Completed M-Step. 
+Completing Iteration 2 (approx. per word bound = -7.876, relative change = 4.926e-02) 
+....................................................................................................
+Completed E-Step (8 seconds). 
+Completed M-Step. 
+Completing Iteration 3 (approx. per word bound = -7.770, relative change = 1.342e-02) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 4 (approx. per word bound = -7.734, relative change = 4.628e-03) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 5 (approx. per word bound = -7.717, relative change = 2.211e-03) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 6 (approx. per word bound = -7.707, relative change = 1.276e-03) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 7 (approx. per word bound = -7.701, relative change = 8.610e-04) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 8 (approx. per word bound = -7.696, relative change = 6.581e-04) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 9 (approx. per word bound = -7.692, relative change = 5.217e-04) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 10 (approx. per word bound = -7.688, relative change = 4.132e-04) 
+Topic 1: university, journal, new, science, international 
+ Topic 2: information, scholar, google, access, available 
+ Topic 3: patients, treatment, clinical, disease, cancer 
+ Topic 4: development, approach, management, policy, social 
+ Topic 5: samples, infection, isolates, virus, resistance 
+ Topic 6: students, education, self, support, learning 
+ Topic 7: health, care, covid, pandemic, healthcare 
+ Topic 8: women, mml, aor, factors, associated 
+ Topic 9: patients, surgery, pain, surgical, group 
+ Topic 10: energy, models, time, performance, high 
+ Topic 11: cancer, cell, cells, tumor, associated 
+ Topic 12: case, japanese, history, century, old 
+ Topic 13: china, economic, singapore, global, states 
+ Topic 14: soil, high, yield, content, samples 
+ Topic 15: species, region, kazakhstan, diversity, populations 
+ Topic 16: water, climate, change, food, land 
+ Topic 17: children, risk, age, years, hiv 
+ Topic 18: language, french, english, translation, languages 
+ Topic 19: political, state, social, palestinian, war 
+ Topic 20: amp, species, new, nov, iran 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 11 (approx. per word bound = -7.686, relative change = 3.389e-04) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 12 (approx. per word bound = -7.684, relative change = 2.863e-04) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 13 (approx. per word bound = -7.682, relative change = 2.485e-04) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 14 (approx. per word bound = -7.680, relative change = 2.218e-04) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 15 (approx. per word bound = -7.678, relative change = 2.044e-04) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 16 (approx. per word bound = -7.677, relative change = 1.864e-04) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 17 (approx. per word bound = -7.676, relative change = 1.659e-04) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 18 (approx. per word bound = -7.675, relative change = 1.475e-04) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 19 (approx. per word bound = -7.674, relative change = 1.313e-04) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 20 (approx. per word bound = -7.673, relative change = 1.169e-04) 
+Topic 1: university, journal, new, international, science 
+ Topic 2: information, scholar, https, google, org 
+ Topic 3: patients, treatment, clinical, disease, patient 
+ Topic 4: development, approach, management, policy, social 
+ Topic 5: infection, cases, disease, samples, virus 
+ Topic 6: students, education, self, support, learning 
+ Topic 7: health, care, covid, pandemic, healthcare 
+ Topic 8: women, mml, aor, factors, associated 
+ Topic 9: patients, surgery, group, pain, surgical 
+ Topic 10: energy, models, time, performance, high 
+ Topic 11: cancer, cell, cells, tumor, expression 
+ Topic 12: history, book, century, life, time 
+ Topic 13: economic, china, singapore, market, states 
+ Topic 14: high, samples, yield, content, soil 
+ Topic 15: species, region, diversity, populations, genetic 
+ Topic 16: water, climate, food, change, land 
+ Topic 17: risk, age, children, years, associated 
+ Topic 18: language, french, english, japanese, cultural 
+ Topic 19: political, state, social, palestinian, war 
+ Topic 20: species, iran, new, amp, kazakhstan 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 21 (approx. per word bound = -7.672, relative change = 1.045e-04) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 22 (approx. per word bound = -7.671, relative change = 9.460e-05) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 23 (approx. per word bound = -7.671, relative change = 8.732e-05) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 24 (approx. per word bound = -7.670, relative change = 8.160e-05) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 25 (approx. per word bound = -7.669, relative change = 7.941e-05) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 26 (approx. per word bound = -7.669, relative change = 7.366e-05) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 27 (approx. per word bound = -7.668, relative change = 6.070e-05) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 28 (approx. per word bound = -7.668, relative change = 5.279e-05) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 29 (approx. per word bound = -7.668, relative change = 4.916e-05) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 30 (approx. per word bound = -7.667, relative change = 4.592e-05) 
+Topic 1: university, journal, new, science, international 
+ Topic 2: information, scholar, https, google, org 
+ Topic 3: patients, treatment, clinical, disease, hospital 
+ Topic 4: development, approach, management, policy, social 
+ Topic 5: infection, cases, disease, virus, samples 
+ Topic 6: students, education, self, support, learning 
+ Topic 7: health, care, covid, pandemic, healthcare 
+ Topic 8: women, mml, aor, factors, ethiopia 
+ Topic 9: patients, surgery, group, pain, surgical 
+ Topic 10: models, energy, time, performance, proposed 
+ Topic 11: cancer, cell, cells, tumor, expression 
+ Topic 12: history, century, book, work, new 
+ Topic 13: economic, market, china, financial, singapore 
+ Topic 14: high, samples, content, yield, soil 
+ Topic 15: species, diversity, genetic, populations, sea 
+ Topic 16: water, climate, food, change, land 
+ Topic 17: risk, age, years, children, associated 
+ Topic 18: language, french, english, japanese, cultural 
+ Topic 19: political, state, palestinian, social, war 
+ Topic 20: species, iran, kazakhstan, new, amp 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 31 (approx. per word bound = -7.667, relative change = 3.943e-05) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 32 (approx. per word bound = -7.667, relative change = 3.526e-05) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 33 (approx. per word bound = -7.666, relative change = 3.244e-05) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 34 (approx. per word bound = -7.666, relative change = 3.143e-05) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 35 (approx. per word bound = -7.666, relative change = 2.837e-05) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 36 (approx. per word bound = -7.666, relative change = 2.615e-05) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 37 (approx. per word bound = -7.665, relative change = 2.398e-05) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 38 (approx. per word bound = -7.665, relative change = 2.195e-05) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 39 (approx. per word bound = -7.665, relative change = 2.009e-05) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 40 (approx. per word bound = -7.665, relative change = 1.925e-05) 
+Topic 1: university, journal, science, new, international 
+ Topic 2: information, https, scholar, google, org 
+ Topic 3: patients, treatment, clinical, disease, hospital 
+ Topic 4: development, approach, management, policy, social 
+ Topic 5: infection, cases, disease, vaccine, virus 
+ Topic 6: students, education, self, support, learning 
+ Topic 7: health, care, covid, pandemic, healthcare 
+ Topic 8: women, mml, aor, factors, ethiopia 
+ Topic 9: patients, surgery, group, pain, patient 
+ Topic 10: models, time, energy, performance, proposed 
+ Topic 11: cancer, cell, cells, tumor, expression 
+ Topic 12: history, century, book, work, new 
+ Topic 13: economic, market, financial, china, energy 
+ Topic 14: high, samples, content, yield, plant 
+ Topic 15: species, diversity, genetic, populations, sea 
+ Topic 16: water, climate, food, change, africa 
+ Topic 17: risk, age, years, associated, children 
+ Topic 18: language, french, english, japanese, cultural 
+ Topic 19: political, state, palestinian, social, war 
+ Topic 20: species, iran, kazakhstan, region, new 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 41 (approx. per word bound = -7.665, relative change = 1.842e-05) 
+....................................................................................................
+Completed E-Step (5 seconds). 
+Completed M-Step. 
+Completing Iteration 42 (approx. per word bound = -7.665, relative change = 1.737e-05) 
+....................................................................................................
+Completed E-Step (5 seconds). 
+Completed M-Step. 
+Completing Iteration 43 (approx. per word bound = -7.665, relative change = 1.659e-05) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 44 (approx. per word bound = -7.665, relative change = 1.525e-05) 
+....................................................................................................
+Completed E-Step (5 seconds). 
+Completed M-Step. 
+Completing Iteration 45 (approx. per word bound = -7.664, relative change = 1.502e-05) 
+....................................................................................................
+Completed E-Step (5 seconds). 
+Completed M-Step. 
+Completing Iteration 46 (approx. per word bound = -7.664, relative change = 1.350e-05) 
+....................................................................................................
+Completed E-Step (5 seconds). 
+Completed M-Step. 
+Completing Iteration 47 (approx. per word bound = -7.664, relative change = 1.275e-05) 
+....................................................................................................
+Completed E-Step (5 seconds). 
+Completed M-Step. 
+Completing Iteration 48 (approx. per word bound = -7.664, relative change = 1.155e-05) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 49 (approx. per word bound = -7.664, relative change = 1.146e-05) 
+....................................................................................................
+Completed E-Step (5 seconds). 
+Completed M-Step. 
+Completing Iteration 50 (approx. per word bound = -7.664, relative change = 1.110e-05) 
+Topic 1: university, journal, science, international, new 
+ Topic 2: information, https, scholar, org, google 
+ Topic 3: patients, treatment, clinical, disease, hospital 
+ Topic 4: development, approach, management, social, local 
+ Topic 5: infection, cases, covid, disease, vaccine 
+ Topic 6: students, education, self, support, learning 
+ Topic 7: health, care, covid, pandemic, healthcare 
+ Topic 8: women, mml, aor, factors, ethiopia 
+ Topic 9: patients, surgery, group, pain, patient 
+ Topic 10: models, time, performance, energy, proposed 
+ Topic 11: cancer, cell, cells, tumor, gene 
+ Topic 12: history, century, book, work, new 
+ Topic 13: economic, market, financial, energy, growth 
+ Topic 14: high, samples, content, plant, yield 
+ Topic 15: species, diversity, genetic, populations, sea 
+ Topic 16: water, climate, food, change, africa 
+ Topic 17: risk, age, years, associated, children 
+ Topic 18: language, french, english, cultural, japanese 
+ Topic 19: political, state, palestinian, social, war 
+ Topic 20: species, kazakhstan, region, iran, new 
+....................................................................................................
+Completed E-Step (5 seconds). 
+Completed M-Step. 
+Completing Iteration 51 (approx. per word bound = -7.664, relative change = 1.181e-05) 
+....................................................................................................
+Completed E-Step (5 seconds). 
+Completed M-Step. 
+Completing Iteration 52 (approx. per word bound = -7.664, relative change = 1.093e-05) 
+....................................................................................................
+Completed E-Step (5 seconds). 
+Completed M-Step. 
+Completing Iteration 53 (approx. per word bound = -7.664, relative change = 1.139e-05) 
+....................................................................................................
+Completed E-Step (5 seconds). 
+Completed M-Step. 
+Completing Iteration 54 (approx. per word bound = -7.664, relative change = 1.131e-05) 
+....................................................................................................
+Completed E-Step (5 seconds). 
+Completed M-Step. 
+Completing Iteration 55 (approx. per word bound = -7.663, relative change = 1.181e-05) 
+....................................................................................................
+Completed E-Step (5 seconds). 
+Completed M-Step. 
+Completing Iteration 56 (approx. per word bound = -7.663, relative change = 1.102e-05) 
+....................................................................................................
+Completed E-Step (5 seconds). 
+Completed M-Step. 
+Completing Iteration 57 (approx. per word bound = -7.663, relative change = 1.042e-05) 
+....................................................................................................
+Completed E-Step (5 seconds). 
+Completed M-Step. 
+Model Converged 
+done k = 20 in 7.0 min

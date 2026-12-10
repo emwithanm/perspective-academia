@@ -1,0 +1,31 @@
+topic,name,theme,core_share_of_words,vs_corpus_pp
+9,Plant & Soil Chemistry,"Environment, agriculture & earth",0.507633064133984,-17.558492634022592
+20,"Business, Finance & Firms","Economy, business & cities",0.5243605661287696,-15.885742434544037
+24,Education & Teaching,"Psychology, family & education",0.5873422585870907,-9.587573188711929
+16,"Industry, Tourism & Consumers","Economy, business & cities",0.6040770035138141,-7.914098696039584
+28,Infectious Disease & Microbiology,Biomedical & lab science,0.6126764018763744,-7.054158859783555
+21,Surveys & Psychological Wellbeing,"Psychology, family & education",0.6130814467061468,-7.013654376806311
+25,"Food, Farming & Households","Environment, agriculture & earth",0.6174098972380601,-6.580809323614989
+13,Group Comparisons & Body Measures,Public health,0.6417368735266674,-4.1481116947542525
+19,"Heritage, Architecture & Regional History","Humanities, history & heritage",0.6422960282966651,-4.092196217754484
+27,Urban & Rural Space,"Economy, business & cities",0.6531993008768394,-3.001868959737053
+5,"Energy, Climate Policy & Sustainability","Environment, agriculture & earth",0.6657620244887954,-1.7455965985414545
+26,Ecology & Conservation,"Environment, agriculture & earth",0.6691093574360205,-1.4108633038189433
+7,"Modelling, Algorithms & Prediction",Methods & modelling,0.6762120271702057,-0.700596330400427
+11,"Law, Government & International Policy","Politics, law & identity",0.6907050455484944,0.7487055074284488
+1,Information Access & Data Availability,Non-content,0.6931718105970559,0.9953820122845958
+22,"Public Health: COVID-19, HIV & Maternal Health",Public health,0.6983193701583148,1.5101379684104854
+18,Qualitative Research & Implementation,Methods & modelling,0.7057082018861772,2.2490211411967276
+23,Chronic Disease & Clinical Epidemiology,Clinical medicine,0.7070589610887421,2.3840970614532164
+29,"Climate, Water & Earth Science","Environment, agriculture & earth",0.7105015500877746,2.7283559613564656
+10,Taxonomy & Palaeontology,"Environment, agriculture & earth",0.7166497667444867,3.3431776270276714
+2,Clinical Care & Health Professionals,Clinical medicine,0.7224751419732731,3.925715149906317
+6,Genetics & Molecular Biology,Biomedical & lab science,0.7256022279419827,4.238423746777276
+30,Reviews & Literature Syntheses,Non-content,0.7276678517406908,4.444986126648088
+12,"Youth, Mental Health & Risk Behaviour",Public health,0.7303769088782809,4.715891840407094
+3,"Children, Families & Language","Psychology, family & education",0.7326711531450719,4.945316267086197
+8,World Regions & Race,"Politics, law & identity",0.7498054916239065,6.658750114969658
+17,"Politics, Identity & Migration","Politics, law & identity",0.7794683128608709,9.625032238666098
+14,Academic Institutions & Military History,"Humanities, history & heritage",0.8007383547822515,11.752036430804157
+15,"Literature, Arts & History","Humanities, history & heritage",0.8039948297992305,12.077683932502058
+4,Clinical Trials & Drug Treatment,Clinical medicine,0.804437636941647,12.12196464674371

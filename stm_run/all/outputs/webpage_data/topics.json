@@ -1,0 +1,155 @@
+{
+ "k": 30,
+ "topics": [
+  {
+   "topic": 1,
+   "prob": "information, access, available, technology, provided, content, open, users, sources, supporting, platform, source, internet, web, sharing, free, usage, user, availability, electronic",
+   "frex": "information, access, internet, available, platform, user, open, sharing, web, users, supporting, provided, privacy, technology, platforms, accessible, usage, websites, electronic, libraries"
+  },
+  {
+   "topic": 2,
+   "prob": "care, health, medical, patient, patients, healthcare, hospital, clinical, pain, quality, practice, hospitals, nurses, methods, management, primary, surgery, guidelines, services, medicine",
+   "frex": "nurses, care, physicians, hospitals, pain, medical, healthcare, nursing, doctors, surgeons, rehabilitation, palliative, clinicians, pharmacists, nurse, surgical, emergency, providers, hospital, physician"
+  },
+  {
+   "topic": 3,
+   "prob": "children, language, family, child, english, parents, cognitive, older, families, languages, childhood, dementia, caregivers, linguistic, early, adults, age, mothers, speech, parental",
+   "frex": "parents, children, dementia, childhood, child, language, disabilities, languages, hearing, parental, parenting, caregivers, cognitive, linguistic, family, english, lexical, bilingual, speech, asd"
+  },
+  {
+   "topic": 4,
+   "prob": "treatment, received, patients, therapy, trial, months, intervention, drug, clinical, dose, support, range, treated, trials, efficacy, funding, weeks, safety, response, drugs",
+   "frex": "trial, honoraria, dose, consultancy, trials, therapy, treatment, chemotherapy, randomized, placebo, arm, drug, drugs, received, registration, compensation, serving, advisory, consultant, regimen"
+  },
+  {
+   "topic": 5,
+   "prob": "energy, environmental, climate, change, sustainable, development, power, emissions, green, sustainability, carbon, systems, global, gas, economic, impacts, resources, solar, renewable, potential",
+   "frex": "energy, renewable, emissions, sustainable, electricity, environmental, solar, fuel, green, gas, sustainability, climate, carbon, scenarios, coal, change, emission, scenario, electric, smart"
+  },
+  {
+   "topic": 6,
+   "prob": "cell, cells, genetic, gene, protein, genes, expression, cancer, variants, anti, mutations, associated, molecular, induced, levels, tumor, tissue, markers, immune, inflammatory",
+   "frex": "cells, mice, mutations, mutation, cell, variants, allele, rats, polymorphism, snps, hla, proteins, expression, immune, polymorphisms, metabolism, tumor, inflammation, inflammatory, tissue"
+  },
+  {
+   "topic": 7,
+   "prob": "models, performance, time, proposed, approach, methods, different, network, developed, applied, accuracy, obtained, tool, classification, test, prediction, techniques, set, application, parameters",
+   "frex": "accuracy, algorithm, prediction, machine, error, classification, algorithms, proposed, optimization, simulation, accurate, dataset, models, validation, neural, datasets, predict, sensitivity, artificial, estimation"
+  },
+  {
+   "topic": 8,
+   "prob": "region, south, africa, east, african, north, asia, middle, asian, west, western, black, central, white, regional, europe, ethnic, regions, southern, latin",
+   "frex": "african, los, asian, asia, del, east, black, las, para, africa, que, west, south, race, hispanic, north, southeast, una, pacific, white"
+  },
+  {
+   "topic": 9,
+   "prob": "soil, plant, samples, yield, content, showed, plants, activity, chemical, high, different, total, acid, properties, respectively, compounds, concentration, organic, oil, concentrations",
+   "frex": "chemical, cultivars, antioxidant, extracts, metals, compounds, wheat, phenolic, yield, grain, extract, medicinal, soils, spectroscopy, oils, metal, chromatography, soil, nitrogen, organic"
+  },
+  {
+   "topic": 10,
+   "prob": "species, new, nov, genus, morphological, known, specimens, distribution, type, late, formation, present, group, phylogenetic, previously, collected, morphology, northern, genera, southern",
+   "frex": "nov, genus, rocks, morphological, morphology, specimens, deposits, genera, comb, miocene, taxonomic, specimen, morphologically, cretaceous, coi, tectonic, taxa, sedimentary, phylogenetic, mantle"
+  },
+  {
+   "topic": 11,
+   "prob": "policy, public, government, state, international, national, law, legal, policies, states, security, european, human, case, governance, foreign, protection, institutions, union, control",
+   "frex": "legal, law, legislation, government, governments, laws, states, policy, criminal, cooperation, court, police, constitutional, union, officials, governance, citizens, corruption, reform, crime"
+  },
+  {
+   "topic": 12,
+   "prob": "physical, mental, young, sexual, activity, adolescents, health, people, risk, associated, alcohol, reported, disorders, participants, sleep, men, youth, smoking, female, violence",
+   "frex": "adolescents, mental, tobacco, sexual, sports, alcohol, sport, sleep, suicide, physical, athletes, smoking, psychiatric, adolescent, young, youth, lifestyle, exercise, girls, disorders"
+  },
+  {
+   "topic": 13,
+   "prob": "group, age, higher, significant, years, groups, compared, mean, significantly, lower, levels, total, methods, respectively, differences, control, test, associated, level, index",
+   "frex": "mean, females, bmi, obesity, weight, males, statistically, difference, body, group, age, groups, significantly, lower, subjects, index, compared, ratio, scores, overweight"
+  },
+  {
+   "topic": 14,
+   "prob": "university, new, science, war, department, international, institute, military, national, history, sciences, professor, soviet, society, world, center, work, issue, york, papers",
+   "frex": "professor, london, soviet, york, cambridge, academy, conference, editor, archives, statementno, phd, ottoman, army, institute, award, military, icon, washington, thank, soldiers"
+  },
+  {
+   "topic": 15,
+   "prob": "history, book, century, work, life, world, time, culture, way, art, like, chapter, new, literary, texts, people, early, historical, human, cultural",
+   "frex": "literary, music, texts, chapter, story, essay, poetry, book, tradition, writers, nineteenth, film, readers, god, chapters, twentieth, philosophy, love, genre, stories"
+  },
+  {
+   "topic": 16,
+   "prob": "production, cost, industry, products, costs, tourism, supply, waste, value, product, quality, demand, consumers, milk, chain, market, management, productivity, marketing, consumer",
+   "frex": "tourism, consumers, waste, consumer, marketing, tourists, brand, costs, tourist, industry, milk, cost, customer, products, purchase, product, cows, usd, customers, supply"
+  },
+  {
+   "topic": 17,
+   "prob": "political, social, media, women, identity, cultural, power, gender, religious, politics, war, migration, people, colonial, society, relations, role, examines, conflict, state",
+   "frex": "migrants, refugees, colonial, transnational, political, refugee, muslim, discourses, politics, religious, gendered, argue, democracy, discourse, migrant, identity, feminist, arab, electoral, identities"
+  },
+  {
+   "topic": 18,
+   "prob": "approach, social, community, support, interviews, management, challenges, qualitative, implementation, design, practices, knowledge, development, services, strategies, key, process, focus, framework, context",
+   "frex": "qualitative, interviews, challenges, stakeholders, implementation, barriers, leadership, structured, themes, thematic, community, semi, organizations, initiatives, framework, approach, opportunities, needs, collaboration, participation"
+  },
+  {
+   "topic": 19,
+   "prob": "development, main, period, construction, process, european, material, historical, different, modern, republic, structure, present, new, elements, presents, various, features, europe, materials",
+   "frex": "construction, heritage, republic, elements, modern, mining, territory, material, presents, archaeological, historical, concrete, architecture, basis, architectural, landscape, eastern, comparative, phenomenon, main"
+  },
+  {
+   "topic": 20,
+   "prob": "economic, financial, performance, market, growth, business, impact, effect, companies, relationship, sector, innovation, firms, value, significant, capital, economy, investment, effects, implications",
+   "frex": "firms, business, financial, firm, corporate, entrepreneurial, smes, tax, enterprises, companies, entrepreneurship, banking, innovation, investment, banks, capital, gdp, csr, investors, stock"
+  },
+  {
+   "topic": 21,
+   "prob": "self, questionnaire, survey, factors, social, scale, perceived, life, sample, respondents, positive, participants, work, relationship, depression, quality, related, psychological, anxiety, satisfaction",
+   "frex": "questionnaire, anxiety, depression, psychological, perceived, satisfaction, self, respondents, job, attitude, validity, intention, perception, attitudes, emotional, item, employees, questionnaires, distress, stress"
+  },
+  {
+   "topic": 22,
+   "prob": "health, covid, women, pandemic, hiv, risk, population, vaccine, vaccination, people, public, associated, pregnancy, high, disease, low, birth, factors, rates, measures",
+   "frex": "hiv, covid, pregnancy, pregnant, lockdown, pandemic, vaccination, vaccine, birth, maternal, women, deaths, coronavirus, health, breastfeeding, burden, hpv, vaccines, infants, prep"
+  },
+  {
+   "topic": 23,
+   "prob": "patients, risk, cancer, disease, diagnosis, clinical, mortality, years, cases, associated, diabetes, patient, year, incidence, cohort, hospital, diagnosed, age, severe, methods",
+   "frex": "diabetes, hypertension, cardiovascular, stroke, cardiac, diagnosed, diagnosis, coronary, ckd, pulmonary, cvd, artery, kidney, retrospective, asthma, mellitus, cancer, heart, dialysis, renal"
+  },
+  {
+   "topic": 24,
+   "prob": "students, education, learning, school, teachers, training, educational, teaching, skills, university, knowledge, schools, student, higher, professional, universities, teacher, literacy, digital, level",
+   "frex": "students, teachers, universities, teacher, schools, curriculum, teaching, educational, skills, student, literacy, education, classroom, mathematics, school, educators, learning, competence, competencies, pedagogical"
+  },
+  {
+   "topic": 25,
+   "prob": "food, agricultural, farmers, consumption, household, digital, households, dietary, income, diet, practices, mobile, intake, nutrition, agriculture, farm, link, poverty, farming, nutritional",
+   "frex": "farmers, households, food, dietary, link, nutrition, mobile, farming, foods, intake, diet, household, smallholder, agricultural, diets, farm, poverty, vegetables, livelihood, nutritional"
+  },
+  {
+   "topic": 26,
+   "prob": "species, forest, diversity, conservation, populations, population, tree, sites, fish, ecological, management, trees, areas, genetic, forests, habitat, abundance, plant, area, natural",
+   "frex": "forests, trees, conservation, habitat, forest, abundance, habitats, biodiversity, tree, fishing, richness, breeding, wildlife, ecosystems, insect, ecosystem, aquatic, fish, pine, spruce"
+  },
+  {
+   "topic": 27,
+   "prob": "areas, urban, local, city, risk, land, rural, area, spatial, cities, level, population, planning, regions, factors, road, transport, safety, infrastructure, housing",
+   "frex": "urban, cities, housing, traffic, road, disaster, city, vulnerability, areas, mobility, residential, rural, municipalities, land, planning, spatial, transport, local, residents, infrastructure"
+  },
+  {
+   "topic": 28,
+   "prob": "infection, isolates, samples, resistance, disease, virus, sars, cov, strains, infections, positive, pcr, resistant, detected, cases, infected, identified, collected, transmission, isolated",
+   "frex": "isolates, cov, sars, viruses, pathogens, strains, malaria, antibiotic, dengue, coli, pathogen, resistant, isolate, pneumoniae, bacterial, salmonella, virus, virulence, infected, pcr"
+  },
+  {
+   "topic": 29,
+   "prob": "water, temperature, surface, air, high, river, area, conditions, changes, precipitation, sea, climate, events, period, rainfall, observed, soil, flow, low, groundwater",
+   "frex": "precipitation, rainfall, groundwater, seismic, sediment, satellite, flood, temperature, earthquake, water, atmospheric, air, drought, thermal, river, meteorological, erosion, hydrological, weather, temperatures"
+  },
+  {
+   "topic": 30,
+   "prob": "studies, number, future, authors, recent, evidence, review, literature, current, new, world, global, provide, including, important, related, issue, years, field, relevant",
+   "frex": "authors, recent, systematic, review, researchers, articles, reports, studies, topic, publications, literature, relevant, reviews, database, evidence, trends, issue, topics, future, number"
+  }
+ ]
+}

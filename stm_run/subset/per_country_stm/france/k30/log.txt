@@ -1,0 +1,679 @@
+k = 30: 3922 docs, 9775 terms
+Beginning Spectral Initialization 
+	 Calculating the gram matrix...
+	 Finding anchor words...
+ 	..............................
+	 Recovering initialization...
+ 	.................................................................................................
+Initialization complete.
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 1 (approx. per word bound = -8.226) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 2 (approx. per word bound = -7.640, relative change = 7.117e-02) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 3 (approx. per word bound = -7.554, relative change = 1.131e-02) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 4 (approx. per word bound = -7.525, relative change = 3.744e-03) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 5 (approx. per word bound = -7.511, relative change = 1.982e-03) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 6 (approx. per word bound = -7.501, relative change = 1.319e-03) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 7 (approx. per word bound = -7.493, relative change = 9.809e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 8 (approx. per word bound = -7.488, relative change = 7.426e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 9 (approx. per word bound = -7.483, relative change = 6.059e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 10 (approx. per word bound = -7.479, relative change = 5.476e-04) 
+Topic 1: species, diversity, new, populations, population 
+ Topic 2: infection, cases, virus, covid, sars 
+ Topic 3: language, english, students, languages, learning 
+ Topic 4: vaccine, vaccination, services, social, public 
+ Topic 5: food, information, access, content, oil 
+ Topic 6: children, age, risk, covid, associated 
+ Topic 7: high, information, university, supporting, sciences 
+ Topic 8: university, hardcover, new, medieval, early 
+ Topic 9: market, economic, financial, value, risk 
+ Topic 10: patients, treatment, years, months, median 
+ Topic 11: european, policy, public, states, economic 
+ Topic 12: women, pregnancy, cancer, weeks, risk 
+ Topic 13: europe, political, european, government, policy 
+ Topic 14: war, military, forces, jewish, anaphylaxis 
+ Topic 15: increase, image, size, effect, decrease 
+ Topic 16: cells, cell, patients, cancer, clinical 
+ Topic 17: water, soil, concentrations, production, parameters 
+ Topic 18: early, fossil, middle, upper, age 
+ Topic 19: world, new, social, change, local 
+ Topic 20: van, right, der, kidney, die 
+ Topic 21: law, legal, art, human, international 
+ Topic 22: health, care, medical, covid, training 
+ Topic 23: cultural, social, disgust, history, culture 
+ Topic 24: university, received, paris, personal, department 
+ Topic 25: century, book, work, history, new 
+ Topic 26: des, les, que, une, los 
+ Topic 27: wave, time, high, sea, surface 
+ Topic 28: funding, consultancy, honoraria, roche, bureau 
+ Topic 29: networks, design, information, algorithm, systems 
+ Topic 30: gold, cluster, clusters, clustering, sources 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 11 (approx. per word bound = -7.476, relative change = 4.814e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 12 (approx. per word bound = -7.472, relative change = 4.178e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 13 (approx. per word bound = -7.470, relative change = 3.547e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 14 (approx. per word bound = -7.467, relative change = 3.031e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 15 (approx. per word bound = -7.465, relative change = 2.669e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 16 (approx. per word bound = -7.464, relative change = 2.410e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 17 (approx. per word bound = -7.462, relative change = 2.147e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 18 (approx. per word bound = -7.461, relative change = 2.097e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 19 (approx. per word bound = -7.459, relative change = 2.014e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 20 (approx. per word bound = -7.458, relative change = 1.883e-04) 
+Topic 1: species, diversity, new, populations, plant 
+ Topic 2: covid, infection, cases, virus, sars 
+ Topic 3: language, english, students, languages, learning 
+ Topic 4: social, services, interviews, vaccine, vaccination 
+ Topic 5: food, access, oil, information, content 
+ Topic 6: risk, age, children, associated, years 
+ Topic 7: materials, high, information, supporting, phase 
+ Topic 8: university, hardcover, new, medieval, early 
+ Topic 9: market, economic, financial, risk, value 
+ Topic 10: patients, treatment, years, months, median 
+ Topic 11: european, policy, public, states, economic 
+ Topic 12: women, pregnancy, cancer, weeks, birth 
+ Topic 13: political, europe, european, government, policy 
+ Topic 14: war, military, forces, conflict, jewish 
+ Topic 15: effect, size, image, increase, significantly 
+ Topic 16: cell, cells, cancer, patients, clinical 
+ Topic 17: water, soil, production, concentrations, energy 
+ Topic 18: early, fossil, upper, known, type 
+ Topic 19: world, environmental, new, change, colonial 
+ Topic 20: van, right, kidney, der, nephritis 
+ Topic 21: law, legal, human, art, international 
+ Topic 22: health, care, medical, covid, pandemic 
+ Topic 23: cultural, social, culture, disgust, history 
+ Topic 24: university, received, paris, articles, department 
+ Topic 25: century, book, work, history, chapter 
+ Topic 26: des, les, que, une, los 
+ Topic 27: wave, high, time, sea, observations 
+ Topic 28: funding, consultancy, honoraria, roche, bureau 
+ Topic 29: power, design, networks, information, development 
+ Topic 30: cluster, subjects, identification, clusters, gold 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 21 (approx. per word bound = -7.456, relative change = 1.798e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 22 (approx. per word bound = -7.455, relative change = 1.722e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 23 (approx. per word bound = -7.454, relative change = 1.582e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 24 (approx. per word bound = -7.453, relative change = 1.534e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 25 (approx. per word bound = -7.452, relative change = 1.475e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 26 (approx. per word bound = -7.451, relative change = 1.394e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 27 (approx. per word bound = -7.450, relative change = 1.344e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 28 (approx. per word bound = -7.449, relative change = 1.303e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 29 (approx. per word bound = -7.448, relative change = 1.246e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 30 (approx. per word bound = -7.447, relative change = 1.240e-04) 
+Topic 1: species, diversity, new, plant, populations 
+ Topic 2: covid, infection, cases, virus, sars 
+ Topic 3: language, english, students, languages, learning 
+ Topic 4: social, services, interviews, participants, parents 
+ Topic 5: food, access, oil, procedure, left 
+ Topic 6: risk, age, associated, children, years 
+ Topic 7: materials, high, information, phase, supporting 
+ Topic 8: university, hardcover, new, early, medieval 
+ Topic 9: market, economic, financial, risk, factor 
+ Topic 10: patients, treatment, years, months, median 
+ Topic 11: policy, public, european, states, economic 
+ Topic 12: women, pregnancy, cancer, weeks, birth 
+ Topic 13: political, europe, european, policy, government 
+ Topic 14: war, military, revolution, world, empire 
+ Topic 15: effect, values, significant, significantly, test 
+ Topic 16: cell, cells, cancer, patients, clinical 
+ Topic 17: water, soil, production, concentrations, organic 
+ Topic 18: fossil, early, upper, known, age 
+ Topic 19: environmental, new, change, world, local 
+ Topic 20: van, kidney, der, right, nephritis 
+ Topic 21: law, legal, human, art, international 
+ Topic 22: health, care, medical, covid, pandemic 
+ Topic 23: cultural, social, identity, women, gender 
+ Topic 24: university, received, articles, paris, department 
+ Topic 25: century, book, work, chapter, history 
+ Topic 26: des, les, que, une, los 
+ Topic 27: wave, high, time, sea, observations 
+ Topic 28: funding, consultancy, honoraria, roche, bureau 
+ Topic 29: power, design, energy, information, networks 
+ Topic 30: identification, cluster, subjects, clusters, gold 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 31 (approx. per word bound = -7.446, relative change = 1.204e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 32 (approx. per word bound = -7.445, relative change = 1.174e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 33 (approx. per word bound = -7.444, relative change = 1.145e-04) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 34 (approx. per word bound = -7.443, relative change = 1.042e-04) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 35 (approx. per word bound = -7.443, relative change = 8.977e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 36 (approx. per word bound = -7.442, relative change = 8.953e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 37 (approx. per word bound = -7.441, relative change = 9.393e-05) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 38 (approx. per word bound = -7.441, relative change = 8.897e-05) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 39 (approx. per word bound = -7.440, relative change = 8.477e-05) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 40 (approx. per word bound = -7.439, relative change = 7.481e-05) 
+Topic 1: species, diversity, new, plant, populations 
+ Topic 2: covid, infection, cases, virus, sars 
+ Topic 3: language, students, english, languages, learning 
+ Topic 4: social, participants, interviews, services, perceived 
+ Topic 5: surgery, food, procedure, oil, access 
+ Topic 6: risk, age, associated, children, years 
+ Topic 7: materials, high, information, phase, supporting 
+ Topic 8: university, new, hardcover, early, medieval 
+ Topic 9: market, economic, financial, risk, value 
+ Topic 10: patients, treatment, years, months, median 
+ Topic 11: public, policy, european, states, economic 
+ Topic 12: women, pregnancy, cancer, weeks, breast 
+ Topic 13: political, europe, european, policy, state 
+ Topic 14: war, military, revolution, world, empire 
+ Topic 15: test, effect, significant, values, significantly 
+ Topic 16: cell, cells, cancer, blood, tumor 
+ Topic 17: water, soil, production, concentrations, organic 
+ Topic 18: fossil, early, upper, known, age 
+ Topic 19: environmental, change, new, local, colonial 
+ Topic 20: van, kidney, der, right, nephritis 
+ Topic 21: law, legal, human, art, international 
+ Topic 22: health, care, medical, covid, pandemic 
+ Topic 23: cultural, social, identity, women, culture 
+ Topic 24: university, articles, paris, department, professor 
+ Topic 25: century, book, work, chapter, history 
+ Topic 26: des, les, que, une, los 
+ Topic 27: high, wave, time, spatial, sea 
+ Topic 28: funding, consultancy, honoraria, received, bureau 
+ Topic 29: power, energy, design, networks, information 
+ Topic 30: identification, cluster, sources, subjects, identify 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 41 (approx. per word bound = -7.439, relative change = 7.309e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 42 (approx. per word bound = -7.438, relative change = 7.159e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 43 (approx. per word bound = -7.438, relative change = 6.897e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 44 (approx. per word bound = -7.437, relative change = 6.675e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 45 (approx. per word bound = -7.437, relative change = 6.848e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 46 (approx. per word bound = -7.436, relative change = 6.388e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 47 (approx. per word bound = -7.436, relative change = 6.463e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 48 (approx. per word bound = -7.435, relative change = 5.920e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 49 (approx. per word bound = -7.435, relative change = 5.607e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 50 (approx. per word bound = -7.435, relative change = 5.055e-05) 
+Topic 1: species, diversity, new, plant, populations 
+ Topic 2: covid, infection, cases, virus, sars 
+ Topic 3: language, students, english, languages, learning 
+ Topic 4: participants, social, perceived, interviews, parents 
+ Topic 5: surgery, procedure, surgical, left, performed 
+ Topic 6: risk, age, associated, children, years 
+ Topic 7: materials, high, phase, information, supporting 
+ Topic 8: university, new, hardcover, early, medieval 
+ Topic 9: market, economic, financial, risk, value 
+ Topic 10: patients, treatment, years, months, median 
+ Topic 11: public, policy, european, states, economic 
+ Topic 12: women, pregnancy, cancer, breast, age 
+ Topic 13: political, europe, european, policy, state 
+ Topic 14: war, military, revolution, world, empire 
+ Topic 15: test, significant, significantly, effect, performance 
+ Topic 16: cell, cells, cancer, dna, blood 
+ Topic 17: water, soil, production, concentrations, organic 
+ Topic 18: fossil, early, upper, known, age 
+ Topic 19: environmental, food, change, new, local 
+ Topic 20: van, kidney, der, right, nephritis 
+ Topic 21: law, legal, human, art, international 
+ Topic 22: health, care, medical, covid, pandemic 
+ Topic 23: social, cultural, identity, women, culture 
+ Topic 24: university, articles, scientific, paris, department 
+ Topic 25: century, book, work, chapter, history 
+ Topic 26: des, les, que, une, los 
+ Topic 27: high, wave, time, spatial, observations 
+ Topic 28: funding, consultancy, honoraria, received, bureau 
+ Topic 29: power, energy, design, models, systems 
+ Topic 30: identification, cluster, indicators, sources, main 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 51 (approx. per word bound = -7.434, relative change = 5.094e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 52 (approx. per word bound = -7.434, relative change = 5.291e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 53 (approx. per word bound = -7.433, relative change = 5.330e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 54 (approx. per word bound = -7.433, relative change = 5.012e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 55 (approx. per word bound = -7.433, relative change = 4.257e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 56 (approx. per word bound = -7.432, relative change = 5.128e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 57 (approx. per word bound = -7.432, relative change = 4.685e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 58 (approx. per word bound = -7.432, relative change = 4.562e-05) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 59 (approx. per word bound = -7.431, relative change = 4.280e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 60 (approx. per word bound = -7.431, relative change = 3.875e-05) 
+Topic 1: species, diversity, new, plant, populations 
+ Topic 2: covid, infection, cases, virus, sars 
+ Topic 3: language, students, english, languages, learning 
+ Topic 4: participants, social, perceived, parents, interviews 
+ Topic 5: surgery, surgical, procedure, patient, performed 
+ Topic 6: age, risk, associated, children, years 
+ Topic 7: materials, high, phase, information, supporting 
+ Topic 8: university, new, hardcover, early, medieval 
+ Topic 9: market, economic, financial, risk, impact 
+ Topic 10: patients, treatment, years, months, median 
+ Topic 11: public, policy, european, economic, states 
+ Topic 12: women, pregnancy, cancer, age, risk 
+ Topic 13: political, europe, european, policy, africa 
+ Topic 14: war, military, century, revolution, world 
+ Topic 15: test, significant, significantly, performance, effect 
+ Topic 16: cell, cells, cancer, dna, blood 
+ Topic 17: water, soil, production, concentrations, organic 
+ Topic 18: fossil, early, known, upper, age 
+ Topic 19: environmental, food, change, new, local 
+ Topic 20: van, kidney, der, right, nephritis 
+ Topic 21: law, legal, human, art, international 
+ Topic 22: health, care, medical, covid, pandemic 
+ Topic 23: social, cultural, identity, women, culture 
+ Topic 24: university, articles, scientific, international, professor 
+ Topic 25: book, century, work, chapter, literary 
+ Topic 26: des, les, que, une, dans 
+ Topic 27: high, wave, time, spatial, observations 
+ Topic 28: funding, consultancy, honoraria, received, bureau 
+ Topic 29: power, energy, models, design, systems 
+ Topic 30: identification, cluster, indicators, sources, main 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 61 (approx. per word bound = -7.431, relative change = 3.948e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 62 (approx. per word bound = -7.431, relative change = 4.150e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 63 (approx. per word bound = -7.430, relative change = 4.174e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 64 (approx. per word bound = -7.430, relative change = 3.952e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 65 (approx. per word bound = -7.430, relative change = 3.769e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 66 (approx. per word bound = -7.429, relative change = 3.925e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 67 (approx. per word bound = -7.429, relative change = 4.414e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 68 (approx. per word bound = -7.429, relative change = 4.088e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 69 (approx. per word bound = -7.428, relative change = 3.999e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 70 (approx. per word bound = -7.428, relative change = 3.814e-05) 
+Topic 1: species, diversity, plant, new, populations 
+ Topic 2: covid, infection, cases, virus, sars 
+ Topic 3: language, students, english, languages, learning 
+ Topic 4: participants, social, perceived, parents, interviews 
+ Topic 5: surgery, surgical, procedure, patient, patients 
+ Topic 6: age, associated, risk, children, years 
+ Topic 7: materials, high, phase, information, supporting 
+ Topic 8: university, hardcover, new, early, medieval 
+ Topic 9: market, economic, financial, impact, risk 
+ Topic 10: patients, treatment, years, months, median 
+ Topic 11: public, policy, european, economic, states 
+ Topic 12: women, pregnancy, cancer, risk, age 
+ Topic 13: political, europe, european, policy, africa 
+ Topic 14: war, military, century, world, revolution 
+ Topic 15: test, significant, significantly, performance, effect 
+ Topic 16: cell, cells, cancer, dna, blood 
+ Topic 17: water, soil, production, concentrations, organic 
+ Topic 18: fossil, early, known, upper, new 
+ Topic 19: environmental, food, change, new, local 
+ Topic 20: van, kidney, der, right, nephritis 
+ Topic 21: law, legal, human, art, note 
+ Topic 22: health, care, medical, covid, pandemic 
+ Topic 23: social, cultural, identity, women, culture 
+ Topic 24: university, articles, scientific, international, professor 
+ Topic 25: book, century, work, chapter, literary 
+ Topic 26: des, les, que, une, dans 
+ Topic 27: high, time, spatial, wave, observations 
+ Topic 28: funding, consultancy, honoraria, received, bureau 
+ Topic 29: power, energy, models, design, systems 
+ Topic 30: identification, indicators, methods, main, studies 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 71 (approx. per word bound = -7.428, relative change = 3.594e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 72 (approx. per word bound = -7.428, relative change = 3.390e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 73 (approx. per word bound = -7.427, relative change = 3.059e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 74 (approx. per word bound = -7.427, relative change = 3.007e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 75 (approx. per word bound = -7.427, relative change = 2.944e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 76 (approx. per word bound = -7.427, relative change = 2.937e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 77 (approx. per word bound = -7.426, relative change = 3.061e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 78 (approx. per word bound = -7.426, relative change = 3.046e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 79 (approx. per word bound = -7.426, relative change = 3.026e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 80 (approx. per word bound = -7.426, relative change = 2.620e-05) 
+Topic 1: species, diversity, plant, new, populations 
+ Topic 2: covid, infection, cases, virus, sars 
+ Topic 3: language, students, english, languages, learning 
+ Topic 4: participants, social, perceived, parents, interviews 
+ Topic 5: surgery, surgical, patients, patient, procedure 
+ Topic 6: age, associated, risk, children, years 
+ Topic 7: materials, high, phase, information, supporting 
+ Topic 8: university, hardcover, new, early, medieval 
+ Topic 9: market, economic, financial, impact, risk 
+ Topic 10: patients, treatment, years, months, median 
+ Topic 11: public, policy, european, economic, states 
+ Topic 12: women, pregnancy, cancer, risk, age 
+ Topic 13: political, europe, european, policy, africa 
+ Topic 14: war, military, century, world, revolution 
+ Topic 15: test, significant, significantly, performance, effect 
+ Topic 16: cell, cells, cancer, dna, tumor 
+ Topic 17: water, soil, production, oil, concentrations 
+ Topic 18: fossil, early, known, upper, new 
+ Topic 19: environmental, change, food, local, new 
+ Topic 20: van, kidney, der, right, nephritis 
+ Topic 21: law, legal, human, art, international 
+ Topic 22: health, care, medical, covid, patient 
+ Topic 23: social, cultural, identity, women, political 
+ Topic 24: university, scientific, articles, international, science 
+ Topic 25: book, century, work, chapter, literary 
+ Topic 26: des, les, que, une, los 
+ Topic 27: high, spatial, time, water, wave 
+ Topic 28: funding, consultancy, honoraria, received, bureau 
+ Topic 29: power, energy, models, systems, design 
+ Topic 30: identification, studies, methods, main, indicators 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 81 (approx. per word bound = -7.426, relative change = 2.546e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 82 (approx. per word bound = -7.425, relative change = 2.659e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 83 (approx. per word bound = -7.425, relative change = 2.616e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 84 (approx. per word bound = -7.425, relative change = 2.509e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 85 (approx. per word bound = -7.425, relative change = 2.509e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 86 (approx. per word bound = -7.425, relative change = 2.672e-05) 
+....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 87 (approx. per word bound = -7.424, relative change = 2.787e-05) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 88 (approx. per word bound = -7.424, relative change = 2.909e-05) 
+....................................................................................................
+Completed E-Step (4 seconds). 
+Completed M-Step. 
+Completing Iteration 89 (approx. per word bound = -7.424, relative change = 3.420e-05) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 90 (approx. per word bound = -7.424, relative change = 5.438e-05) 
+Topic 1: species, diversity, plant, new, populations 
+ Topic 2: covid, infection, cases, virus, sars 
+ Topic 3: language, students, english, languages, learning 
+ Topic 4: participants, social, perceived, parents, interviews 
+ Topic 5: surgery, patients, surgical, patient, procedure 
+ Topic 6: age, associated, risk, children, years 
+ Topic 7: materials, high, phase, information, supporting 
+ Topic 8: university, hardcover, new, early, medieval 
+ Topic 9: market, economic, financial, impact, value 
+ Topic 10: patients, treatment, years, months, median 
+ Topic 11: public, policy, european, economic, states 
+ Topic 12: women, pregnancy, cancer, age, risk 
+ Topic 13: political, europe, european, policy, africa 
+ Topic 14: war, military, century, world, history 
+ Topic 15: test, significant, significantly, performance, values 
+ Topic 16: cell, cells, cancer, dna, tumor 
+ Topic 17: water, soil, oil, production, concentrations 
+ Topic 18: fossil, early, known, upper, new 
+ Topic 19: environmental, change, food, local, new 
+ Topic 20: van, kidney, der, right, nephritis 
+ Topic 21: law, legal, human, art, international 
+ Topic 22: health, care, medical, covid, patient 
+ Topic 23: social, cultural, identity, women, political 
+ Topic 24: university, articles, scientific, international, science 
+ Topic 25: book, century, work, chapter, literary 
+ Topic 26: des, les, que, une, los 
+ Topic 27: high, water, spatial, time, wave 
+ Topic 28: funding, consultancy, honoraria, received, bureau 
+ Topic 29: power, energy, models, systems, time 
+ Topic 30: identification, studies, methods, main, identified 
+....................................................................................................
+Completed E-Step (2 seconds). 
+Completed M-Step. 
+Completing Iteration 91 (approx. per word bound = -7.423, relative change = 6.198e-05) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 92 (approx. per word bound = -7.423, relative change = 3.574e-05) 
+....................................................................................................
+Completed E-Step (14 seconds). 
+Completed M-Step. 
+Completing Iteration 93 (approx. per word bound = -7.423, relative change = 2.323e-05) 
+....................................................................................................
+Completed E-Step (6 seconds). 
+Completed M-Step. 
+Completing Iteration 94 (approx. per word bound = -7.422, relative change = 3.120e-05) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 95 (approx. per word bound = -7.422, relative change = 2.695e-05) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 96 (approx. per word bound = -7.422, relative change = 2.696e-05) 
+....................................................................................................
+Completed E-Step (2 seconds). 
+Completed M-Step. 
+Completing Iteration 97 (approx. per word bound = -7.422, relative change = 2.380e-05) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 98 (approx. per word bound = -7.422, relative change = 2.370e-05) 
+....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 99 (approx. per word bound = -7.422, relative change = 2.496e-05) 
+....................................................................................................
+Completed E-Step (2 seconds). 
+Completed M-Step. 
+Model Terminated Before Convergence Reached 
+done k = 30 in 4.3 min

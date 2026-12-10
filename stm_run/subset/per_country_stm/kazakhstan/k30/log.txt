@@ -1,0 +1,679 @@
+k = 30: 3780 docs, 9238 terms
+Beginning Spectral Initialization 
+	 Calculating the gram matrix...
+	 Finding anchor words...
+ 	..............................
+	 Recovering initialization...
+ 	............................................................................................
+Initialization complete.
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 1 (approx. per word bound = -7.935) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 2 (approx. per word bound = -7.359, relative change = 7.263e-02) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 3 (approx. per word bound = -7.272, relative change = 1.177e-02) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 4 (approx. per word bound = -7.241, relative change = 4.346e-03) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 5 (approx. per word bound = -7.222, relative change = 2.531e-03) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 6 (approx. per word bound = -7.210, relative change = 1.713e-03) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 7 (approx. per word bound = -7.202, relative change = 1.185e-03) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 8 (approx. per word bound = -7.195, relative change = 8.961e-04) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 9 (approx. per word bound = -7.190, relative change = 7.059e-04) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 10 (approx. per word bound = -7.186, relative change = 5.674e-04) 
+Topic 1: soil, content, yield, food, grain 
+ Topic 2: oil, composition, activity, materials, chemical 
+ Topic 3: stress, physical, buildings, los, vertical 
+ Topic 4: cases, disease, high, infection, regions 
+ Topic 5: species, new, nov, genus, distribution 
+ Topic 6: international, central, economic, trade, asia 
+ Topic 7: early, middle, late, lower, upper 
+ Topic 8: coal, air, waste, temperature, power 
+ Topic 9: population, populations, genetic, migration, regions 
+ Topic 10: language, languages, media, social, cultural 
+ Topic 11: wheat, resistance, cultivars, varieties, yield 
+ Topic 12: access, rate, articles, variables, oil 
+ Topic 13: development, economic, energy, tourism, growth 
+ Topic 14: development, management, education, business, higher 
+ Topic 15: patients, treatment, mortality, years, age 
+ Topic 16: health, covid, care, pandemic, social 
+ Topic 17: frequency, hla, anti, han, xinjiang 
+ Topic 18: republic, federation, region, oblast, krai 
+ Topic 19: soviet, state, political, history, post 
+ Topic 20: strains, strain, genome, isolates, isolated 
+ Topic 21: nuclear, events, power, music, pharmaceutical 
+ Topic 22: genes, cattle, samples, gene, sheep 
+ Topic 23: risk, children, years, health, risks 
+ Topic 24: ore, deposits, gold, deposit, ores 
+ Topic 25: water, land, climate, area, areas 
+ Topic 26: students, education, teachers, learning, educational 
+ Topic 27: zone, rocks, central, belt, tectonic 
+ Topic 28: region, culture, century, early, materials 
+ Topic 29: group, genetic, groups, populations, diversity 
+ Topic 30: city, cities, urban, areas, large 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 11 (approx. per word bound = -7.182, relative change = 4.810e-04) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 12 (approx. per word bound = -7.179, relative change = 4.185e-04) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 13 (approx. per word bound = -7.177, relative change = 3.820e-04) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 14 (approx. per word bound = -7.174, relative change = 3.442e-04) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 15 (approx. per word bound = -7.172, relative change = 2.958e-04) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 16 (approx. per word bound = -7.170, relative change = 2.573e-04) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 17 (approx. per word bound = -7.169, relative change = 2.354e-04) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 18 (approx. per word bound = -7.167, relative change = 2.071e-04) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 19 (approx. per word bound = -7.166, relative change = 1.956e-04) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 20 (approx. per word bound = -7.164, relative change = 1.816e-04) 
+Topic 1: soil, content, food, yield, soils 
+ Topic 2: oil, composition, materials, activity, chemical 
+ Topic 3: stress, physical, vertical, los, sports 
+ Topic 4: cases, disease, infection, high, regions 
+ Topic 5: species, new, nov, genus, distribution 
+ Topic 6: international, central, policy, trade, economic 
+ Topic 7: early, middle, late, upper, lower 
+ Topic 8: coal, air, waste, temperature, developed 
+ Topic 9: population, populations, genetic, regions, migration 
+ Topic 10: language, languages, media, social, cultural 
+ Topic 11: wheat, resistance, varieties, cultivars, yield 
+ Topic 12: variables, rate, access, articles, oil 
+ Topic 13: economic, development, energy, tourism, growth 
+ Topic 14: development, management, education, republic, business 
+ Topic 15: patients, treatment, mortality, years, group 
+ Topic 16: health, covid, pandemic, care, social 
+ Topic 17: frequency, anti, hla, ethnic, xinjiang 
+ Topic 18: republic, federation, region, oblast, moscow 
+ Topic 19: soviet, state, history, political, post 
+ Topic 20: strains, isolates, strain, genome, isolated 
+ Topic 21: nuclear, events, power, pharmaceutical, global 
+ Topic 22: genes, gene, samples, cattle, sheep 
+ Topic 23: risk, children, years, health, age 
+ Topic 24: ore, deposits, gold, deposit, copper 
+ Topic 25: water, land, climate, area, areas 
+ Topic 26: students, education, teachers, learning, educational 
+ Topic 27: rocks, zone, belt, central, tectonic 
+ Topic 28: region, century, culture, early, materials 
+ Topic 29: group, genetic, breeding, groups, animals 
+ Topic 30: city, development, cities, urban, areas 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 21 (approx. per word bound = -7.163, relative change = 1.727e-04) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 22 (approx. per word bound = -7.162, relative change = 1.583e-04) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 23 (approx. per word bound = -7.161, relative change = 1.476e-04) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 24 (approx. per word bound = -7.160, relative change = 1.310e-04) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 25 (approx. per word bound = -7.159, relative change = 1.202e-04) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 26 (approx. per word bound = -7.158, relative change = 1.163e-04) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 27 (approx. per word bound = -7.158, relative change = 1.029e-04) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 28 (approx. per word bound = -7.157, relative change = 1.065e-04) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 29 (approx. per word bound = -7.156, relative change = 1.000e-04) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 30 (approx. per word bound = -7.155, relative change = 8.975e-05) 
+Topic 1: soil, food, content, yield, soils 
+ Topic 2: oil, composition, materials, chemical, activity 
+ Topic 3: stress, physical, vertical, los, sports 
+ Topic 4: cases, disease, infection, high, regions 
+ Topic 5: species, new, nov, genus, distribution 
+ Topic 6: international, central, policy, economic, legal 
+ Topic 7: early, middle, late, upper, lower 
+ Topic 8: coal, waste, air, temperature, developed 
+ Topic 9: population, populations, genetic, regions, migration 
+ Topic 10: language, languages, media, cultural, social 
+ Topic 11: wheat, resistance, varieties, cultivars, yield 
+ Topic 12: variables, rate, oil, price, articles 
+ Topic 13: economic, energy, development, tourism, growth 
+ Topic 14: development, management, republic, education, scientific 
+ Topic 15: patients, treatment, mortality, years, group 
+ Topic 16: health, covid, pandemic, care, social 
+ Topic 17: frequency, ethnic, anti, hla, xinjiang 
+ Topic 18: republic, federation, region, oblast, moscow 
+ Topic 19: soviet, state, history, political, post 
+ Topic 20: strains, isolates, strain, genome, isolated 
+ Topic 21: nuclear, global, power, central, events 
+ Topic 22: genes, gene, samples, sheep, pcr 
+ Topic 23: risk, children, years, health, age 
+ Topic 24: ore, deposits, gold, deposit, copper 
+ Topic 25: water, land, climate, area, river 
+ Topic 26: students, education, teachers, learning, educational 
+ Topic 27: rocks, zone, central, belt, tectonic 
+ Topic 28: region, century, culture, early, materials 
+ Topic 29: group, breeding, genetic, animals, meat 
+ Topic 30: development, areas, city, cities, urban 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 31 (approx. per word bound = -7.155, relative change = 8.106e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 32 (approx. per word bound = -7.154, relative change = 8.071e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 33 (approx. per word bound = -7.154, relative change = 7.538e-05) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 34 (approx. per word bound = -7.153, relative change = 8.156e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 35 (approx. per word bound = -7.153, relative change = 7.060e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 36 (approx. per word bound = -7.152, relative change = 6.687e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 37 (approx. per word bound = -7.152, relative change = 6.407e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 38 (approx. per word bound = -7.151, relative change = 6.770e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 39 (approx. per word bound = -7.151, relative change = 7.645e-05) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 40 (approx. per word bound = -7.150, relative change = 7.112e-05) 
+Topic 1: soil, food, content, yield, soils 
+ Topic 2: oil, composition, materials, content, chemical 
+ Topic 3: stress, physical, vertical, los, sports 
+ Topic 4: cases, disease, infection, regions, spread 
+ Topic 5: species, new, nov, genus, distribution 
+ Topic 6: international, central, policy, legal, economic 
+ Topic 7: early, middle, late, upper, lower 
+ Topic 8: coal, waste, air, temperature, developed 
+ Topic 9: population, populations, genetic, diversity, migration 
+ Topic 10: language, languages, media, cultural, social 
+ Topic 11: wheat, resistance, varieties, cultivars, yield 
+ Topic 12: variables, rate, relationship, oil, price 
+ Topic 13: economic, energy, tourism, development, growth 
+ Topic 14: development, management, implementation, education, republic 
+ Topic 15: patients, treatment, mortality, years, group 
+ Topic 16: health, covid, pandemic, care, social 
+ Topic 17: frequency, ethnic, anti, hla, different 
+ Topic 18: republic, federation, region, oblast, moscow 
+ Topic 19: soviet, history, state, political, national 
+ Topic 20: strains, isolates, strain, isolated, genome 
+ Topic 21: nuclear, political, global, central, local 
+ Topic 22: genes, gene, samples, pcr, identified 
+ Topic 23: risk, children, years, health, population 
+ Topic 24: ore, deposits, deposit, gold, copper 
+ Topic 25: water, land, climate, area, river 
+ Topic 26: students, education, teachers, learning, educational 
+ Topic 27: rocks, zone, central, belt, tectonic 
+ Topic 28: century, region, culture, early, materials 
+ Topic 29: group, breeding, animals, meat, weight 
+ Topic 30: development, areas, region, city, cities 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 41 (approx. per word bound = -7.150, relative change = 5.905e-05) 
+......................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 42 (approx. per word bound = -7.149, relative change = 6.648e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 43 (approx. per word bound = -7.149, relative change = 6.027e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 44 (approx. per word bound = -7.148, relative change = 6.028e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 45 (approx. per word bound = -7.148, relative change = 6.384e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 46 (approx. per word bound = -7.148, relative change = 6.040e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 47 (approx. per word bound = -7.147, relative change = 5.445e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 48 (approx. per word bound = -7.147, relative change = 5.256e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 49 (approx. per word bound = -7.147, relative change = 4.261e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 50 (approx. per word bound = -7.146, relative change = 4.239e-05) 
+Topic 1: soil, food, content, yield, agricultural 
+ Topic 2: oil, composition, content, materials, chemical 
+ Topic 3: stress, physical, vertical, los, sports 
+ Topic 4: cases, disease, infection, regions, spread 
+ Topic 5: species, new, nov, genus, distribution 
+ Topic 6: international, policy, central, legal, economic 
+ Topic 7: early, middle, late, upper, lower 
+ Topic 8: coal, waste, air, temperature, power 
+ Topic 9: population, populations, genetic, diversity, migration 
+ Topic 10: language, languages, media, cultural, english 
+ Topic 11: wheat, resistance, varieties, cultivars, yield 
+ Topic 12: variables, rate, relationship, oil, impact 
+ Topic 13: energy, economic, tourism, development, growth 
+ Topic 14: development, management, implementation, education, business 
+ Topic 15: patients, treatment, mortality, group, years 
+ Topic 16: health, covid, pandemic, care, social 
+ Topic 17: frequency, ethnic, anti, hla, different 
+ Topic 18: republic, federation, region, oblast, moscow 
+ Topic 19: soviet, history, state, national, post 
+ Topic 20: strains, isolates, strain, isolated, genome 
+ Topic 21: political, nuclear, global, central, local 
+ Topic 22: genes, gene, samples, pcr, identified 
+ Topic 23: risk, children, years, health, population 
+ Topic 24: ore, deposits, deposit, gold, copper 
+ Topic 25: water, land, climate, area, areas 
+ Topic 26: students, education, teachers, learning, educational 
+ Topic 27: rocks, zone, central, belt, age 
+ Topic 28: century, region, culture, early, materials 
+ Topic 29: group, breeding, animals, meat, cattle 
+ Topic 30: development, areas, region, main, methods 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 51 (approx. per word bound = -7.146, relative change = 4.517e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 52 (approx. per word bound = -7.146, relative change = 4.176e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 53 (approx. per word bound = -7.145, relative change = 3.989e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 54 (approx. per word bound = -7.145, relative change = 4.092e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 55 (approx. per word bound = -7.145, relative change = 4.058e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 56 (approx. per word bound = -7.144, relative change = 4.155e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 57 (approx. per word bound = -7.144, relative change = 3.828e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 58 (approx. per word bound = -7.144, relative change = 3.534e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 59 (approx. per word bound = -7.144, relative change = 3.262e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 60 (approx. per word bound = -7.143, relative change = 3.198e-05) 
+Topic 1: soil, food, yield, content, agricultural 
+ Topic 2: oil, composition, content, materials, chemical 
+ Topic 3: stress, physical, vertical, los, sports 
+ Topic 4: cases, disease, infection, regions, spread 
+ Topic 5: species, new, nov, genus, distribution 
+ Topic 6: international, policy, central, legal, economic 
+ Topic 7: early, middle, upper, late, lower 
+ Topic 8: coal, waste, air, temperature, power 
+ Topic 9: population, populations, genetic, diversity, migration 
+ Topic 10: language, languages, media, cultural, english 
+ Topic 11: wheat, resistance, varieties, cultivars, yield 
+ Topic 12: variables, rate, relationship, impact, oil 
+ Topic 13: energy, economic, tourism, development, growth 
+ Topic 14: development, management, education, implementation, business 
+ Topic 15: patients, treatment, mortality, group, years 
+ Topic 16: health, covid, pandemic, care, social 
+ Topic 17: frequency, ethnic, anti, hla, different 
+ Topic 18: republic, federation, region, oblast, moscow 
+ Topic 19: soviet, history, state, national, post 
+ Topic 20: strains, isolates, strain, isolated, genome 
+ Topic 21: political, local, central, nuclear, global 
+ Topic 22: gene, genes, samples, pcr, identified 
+ Topic 23: risk, children, years, health, population 
+ Topic 24: ore, deposits, deposit, gold, copper 
+ Topic 25: water, climate, area, land, areas 
+ Topic 26: students, education, teachers, learning, educational 
+ Topic 27: rocks, zone, central, belt, age 
+ Topic 28: century, region, culture, early, materials 
+ Topic 29: group, breeding, milk, animals, meat 
+ Topic 30: development, main, methods, republic, areas 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 61 (approx. per word bound = -7.143, relative change = 3.026e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 62 (approx. per word bound = -7.143, relative change = 3.085e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 63 (approx. per word bound = -7.143, relative change = 2.630e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 64 (approx. per word bound = -7.143, relative change = 3.838e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 65 (approx. per word bound = -7.142, relative change = 3.487e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 66 (approx. per word bound = -7.142, relative change = 3.407e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 67 (approx. per word bound = -7.142, relative change = 3.791e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 68 (approx. per word bound = -7.142, relative change = 3.888e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 69 (approx. per word bound = -7.141, relative change = 3.914e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 70 (approx. per word bound = -7.141, relative change = 3.815e-05) 
+Topic 1: soil, food, yield, agricultural, content 
+ Topic 2: oil, composition, content, chemical, materials 
+ Topic 3: stress, physical, vertical, los, sports 
+ Topic 4: cases, disease, infection, regions, spread 
+ Topic 5: species, new, nov, genus, distribution 
+ Topic 6: international, policy, central, economic, legal 
+ Topic 7: middle, early, upper, late, lower 
+ Topic 8: coal, waste, air, temperature, power 
+ Topic 9: population, populations, genetic, diversity, migration 
+ Topic 10: language, languages, media, cultural, english 
+ Topic 11: wheat, resistance, varieties, cultivars, yield 
+ Topic 12: variables, relationship, rate, impact, oil 
+ Topic 13: energy, economic, tourism, development, growth 
+ Topic 14: management, development, education, implementation, business 
+ Topic 15: patients, treatment, mortality, group, years 
+ Topic 16: health, covid, pandemic, care, social 
+ Topic 17: frequency, ethnic, hla, anti, different 
+ Topic 18: republic, federation, region, oblast, moscow 
+ Topic 19: soviet, history, state, national, post 
+ Topic 20: strains, isolates, strain, isolated, genome 
+ Topic 21: political, local, central, global, nuclear 
+ Topic 22: genes, gene, samples, pcr, identified 
+ Topic 23: risk, children, years, population, health 
+ Topic 24: ore, deposits, deposit, gold, copper 
+ Topic 25: water, area, climate, land, areas 
+ Topic 26: students, education, teachers, learning, educational 
+ Topic 27: rocks, zone, central, belt, age 
+ Topic 28: century, region, culture, early, materials 
+ Topic 29: group, milk, breeding, animals, dairy 
+ Topic 30: development, republic, main, methods, regions 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 71 (approx. per word bound = -7.141, relative change = 3.542e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 72 (approx. per word bound = -7.140, relative change = 3.379e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 73 (approx. per word bound = -7.140, relative change = 3.327e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 74 (approx. per word bound = -7.140, relative change = 3.046e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 75 (approx. per word bound = -7.140, relative change = 3.176e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 76 (approx. per word bound = -7.140, relative change = 2.930e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 77 (approx. per word bound = -7.139, relative change = 3.207e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 78 (approx. per word bound = -7.139, relative change = 3.470e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 79 (approx. per word bound = -7.139, relative change = 2.981e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 80 (approx. per word bound = -7.139, relative change = 2.119e-05) 
+Topic 1: soil, food, agricultural, yield, content 
+ Topic 2: oil, composition, content, chemical, materials 
+ Topic 3: stress, physical, vertical, los, sports 
+ Topic 4: cases, disease, infection, regions, spread 
+ Topic 5: species, new, nov, genus, distribution 
+ Topic 6: international, policy, central, economic, legal 
+ Topic 7: early, middle, upper, late, lower 
+ Topic 8: coal, waste, air, power, temperature 
+ Topic 9: population, populations, genetic, diversity, migration 
+ Topic 10: language, languages, media, english, cultural 
+ Topic 11: wheat, resistance, varieties, cultivars, yield 
+ Topic 12: variables, impact, relationship, rate, oil 
+ Topic 13: energy, economic, tourism, development, growth 
+ Topic 14: management, development, education, business, implementation 
+ Topic 15: patients, treatment, mortality, group, years 
+ Topic 16: health, covid, pandemic, care, social 
+ Topic 17: frequency, ethnic, hla, different, anti 
+ Topic 18: republic, federation, region, oblast, moscow 
+ Topic 19: soviet, history, state, national, post 
+ Topic 20: strains, isolates, strain, isolated, genome 
+ Topic 21: political, central, local, global, soviet 
+ Topic 22: genes, gene, samples, pcr, identified 
+ Topic 23: risk, children, years, population, health 
+ Topic 24: ore, deposits, deposit, gold, copper 
+ Topic 25: water, area, climate, land, areas 
+ Topic 26: students, education, teachers, learning, educational 
+ Topic 27: rocks, zone, central, belt, age 
+ Topic 28: century, region, culture, early, materials 
+ Topic 29: group, milk, breeding, animals, dairy 
+ Topic 30: development, republic, main, methods, state 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 81 (approx. per word bound = -7.138, relative change = 3.542e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 82 (approx. per word bound = -7.138, relative change = 2.791e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 83 (approx. per word bound = -7.138, relative change = 3.012e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 84 (approx. per word bound = -7.138, relative change = 2.712e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 85 (approx. per word bound = -7.138, relative change = 2.996e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 86 (approx. per word bound = -7.137, relative change = 3.047e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 87 (approx. per word bound = -7.137, relative change = 2.977e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 88 (approx. per word bound = -7.137, relative change = 2.658e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 89 (approx. per word bound = -7.137, relative change = 2.490e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 90 (approx. per word bound = -7.137, relative change = 2.354e-05) 
+Topic 1: soil, food, agricultural, yield, production 
+ Topic 2: oil, composition, content, chemical, materials 
+ Topic 3: stress, physical, vertical, los, sports 
+ Topic 4: cases, disease, infection, regions, spread 
+ Topic 5: species, new, nov, genus, distribution 
+ Topic 6: policy, international, economic, central, legal 
+ Topic 7: early, middle, upper, late, lower 
+ Topic 8: coal, waste, power, air, temperature 
+ Topic 9: population, populations, genetic, diversity, migration 
+ Topic 10: language, languages, media, english, cultural 
+ Topic 11: wheat, resistance, varieties, cultivars, yield 
+ Topic 12: variables, impact, relationship, rate, oil 
+ Topic 13: energy, economic, development, production, tourism 
+ Topic 14: management, development, education, business, digital 
+ Topic 15: patients, treatment, mortality, group, years 
+ Topic 16: health, covid, pandemic, care, social 
+ Topic 17: frequency, ethnic, hla, different, xinjiang 
+ Topic 18: republic, federation, region, oblast, moscow 
+ Topic 19: soviet, history, state, national, identity 
+ Topic 20: strains, isolates, strain, isolated, genome 
+ Topic 21: political, central, soviet, local, global 
+ Topic 22: genes, gene, samples, pcr, identified 
+ Topic 23: risk, children, years, population, health 
+ Topic 24: ore, deposits, deposit, gold, copper 
+ Topic 25: water, area, climate, areas, land 
+ Topic 26: students, education, teachers, learning, educational 
+ Topic 27: rocks, zone, belt, central, early 
+ Topic 28: century, region, culture, early, materials 
+ Topic 29: milk, group, breeding, animals, dairy 
+ Topic 30: development, republic, main, methods, state 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 91 (approx. per word bound = -7.137, relative change = 2.434e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 92 (approx. per word bound = -7.136, relative change = 2.600e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 93 (approx. per word bound = -7.136, relative change = 2.994e-05) 
+......................................................................................................
+Completed E-Step (16 seconds). 
+Completed M-Step. 
+Completing Iteration 94 (approx. per word bound = -7.136, relative change = 2.548e-05) 
+......................................................................................................
+Completed E-Step (4 seconds). 
+Completed M-Step. 
+Completing Iteration 95 (approx. per word bound = -7.136, relative change = 2.302e-05) 
+......................................................................................................
+Completed E-Step (4 seconds). 
+Completed M-Step. 
+Completing Iteration 96 (approx. per word bound = -7.136, relative change = 2.234e-05) 
+......................................................................................................
+Completed E-Step (2 seconds). 
+Completed M-Step. 
+Completing Iteration 97 (approx. per word bound = -7.135, relative change = 2.272e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 98 (approx. per word bound = -7.135, relative change = 1.971e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 99 (approx. per word bound = -7.135, relative change = 2.074e-05) 
+......................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Model Terminated Before Convergence Reached 
+done k = 30 in 3.7 min

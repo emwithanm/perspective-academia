@@ -1,0 +1,679 @@
+k = 30: 3248 docs, 9186 terms
+Beginning Spectral Initialization 
+	 Calculating the gram matrix...
+	 Finding anchor words...
+ 	..............................
+	 Recovering initialization...
+ 	...........................................................................................
+Initialization complete.
+.....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 1 (approx. per word bound = -8.027) 
+.....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 2 (approx. per word bound = -7.501, relative change = 6.550e-02) 
+.....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 3 (approx. per word bound = -7.421, relative change = 1.077e-02) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 4 (approx. per word bound = -7.389, relative change = 4.272e-03) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 5 (approx. per word bound = -7.368, relative change = 2.756e-03) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 6 (approx. per word bound = -7.356, relative change = 1.639e-03) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 7 (approx. per word bound = -7.348, relative change = 1.140e-03) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 8 (approx. per word bound = -7.342, relative change = 8.819e-04) 
+.....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 9 (approx. per word bound = -7.336, relative change = 7.434e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 10 (approx. per word bound = -7.331, relative change = 6.545e-04) 
+Topic 1: health, information, covid, pandemic, access 
+ Topic 2: violence, women, health, social, mental 
+ Topic 3: book, text, hebrew, literary, translation 
+ Topic 4: media, political, social, history, colonial 
+ Topic 5: colonial, settler, urban, gaza, space 
+ Topic 6: jewish, jews, zionist, political, land 
+ Topic 7: patients, care, knowledge, covid, nurses 
+ Topic 8: state, international, law, political, legal 
+ Topic 9: energy, wind, ken, george, hebron 
+ Topic 10: case, treatment, disease, diagnosis, cases 
+ Topic 11: southern, levant, archaeological, region, period 
+ Topic 12: activity, samples, extract, respectively, extracts 
+ Topic 13: children, health, mental, associated, stress 
+ Topic 14: region, middle, east, mena, eastern 
+ Topic 15: conflict, attitudes, group, studies, negative 
+ Topic 16: west, bank, species, isolates, samples 
+ Topic 17: arab, war, east, middle, june 
+ Topic 18: process, project, energy, development, education 
+ Topic 19: students, water, education, learning, university 
+ Topic 20: peace, conflict, political, state, international 
+ Topic 21: life, story, time, saga, world 
+ Topic 22: arabic, language, self, children, english 
+ Topic 23: class, magazine, parish, church, rural 
+ Topic 24: risk, factors, symptoms, prevalence, age 
+ Topic 25: social, arab, policy, cultural, community 
+ Topic 26: performance, management, financial, impact, approach 
+ Topic 27: university, new, history, studies, london 
+ Topic 28: economic, market, sector, labor, cost 
+ Topic 29: energy, nbsp, knowledge, generated, day 
+ Topic 30: health, covid, gaza, medical, public 
+.....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 11 (approx. per word bound = -7.327, relative change = 6.189e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 12 (approx. per word bound = -7.323, relative change = 5.474e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 13 (approx. per word bound = -7.319, relative change = 4.722e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 14 (approx. per word bound = -7.316, relative change = 4.305e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 15 (approx. per word bound = -7.313, relative change = 4.048e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 16 (approx. per word bound = -7.310, relative change = 3.637e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 17 (approx. per word bound = -7.308, relative change = 3.052e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 18 (approx. per word bound = -7.306, relative change = 2.911e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 19 (approx. per word bound = -7.304, relative change = 2.712e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 20 (approx. per word bound = -7.302, relative change = 2.430e-04) 
+Topic 1: covid, health, pandemic, information, services 
+ Topic 2: women, violence, social, trauma, political 
+ Topic 3: book, text, hebrew, literary, christian 
+ Topic 4: media, political, social, discourse, news 
+ Topic 5: colonial, settler, colonialism, space, political 
+ Topic 6: jewish, jews, zionist, political, history 
+ Topic 7: patients, care, knowledge, nurses, healthcare 
+ Topic 8: state, international, law, legal, political 
+ Topic 9: energy, wind, ken, george, hebron 
+ Topic 10: patients, cancer, disease, diagnosis, clinical 
+ Topic 11: southern, archaeological, levant, century, period 
+ Topic 12: activity, samples, respectively, extract, extracts 
+ Topic 13: health, children, stress, mental, associated 
+ Topic 14: region, middle, east, mena, eastern 
+ Topic 15: conflict, attitudes, group, perceived, studies 
+ Topic 16: west, bank, samples, species, isolates 
+ Topic 17: arab, war, east, middle, june 
+ Topic 18: development, process, agricultural, project, production 
+ Topic 19: students, water, education, learning, university 
+ Topic 20: peace, conflict, political, state, international 
+ Topic 21: life, story, time, world, saga 
+ Topic 22: arabic, language, self, children, child 
+ Topic 23: class, magazine, parish, church, university 
+ Topic 24: risk, women, factors, prevalence, age 
+ Topic 25: social, arab, community, interviews, cultural 
+ Topic 26: performance, management, impact, financial, value 
+ Topic 27: university, new, history, studies, london 
+ Topic 28: economic, market, sector, bank, labor 
+ Topic 29: energy, waste, environmental, electricity, emissions 
+ Topic 30: health, medical, covid, gaza, public 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 21 (approx. per word bound = -7.301, relative change = 2.264e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 22 (approx. per word bound = -7.299, relative change = 2.016e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 23 (approx. per word bound = -7.298, relative change = 1.843e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 24 (approx. per word bound = -7.297, relative change = 1.649e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 25 (approx. per word bound = -7.296, relative change = 1.599e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 26 (approx. per word bound = -7.294, relative change = 1.558e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 27 (approx. per word bound = -7.293, relative change = 1.409e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 28 (approx. per word bound = -7.292, relative change = 1.329e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 29 (approx. per word bound = -7.291, relative change = 1.270e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 30 (approx. per word bound = -7.291, relative change = 1.151e-04) 
+Topic 1: covid, health, pandemic, information, services 
+ Topic 2: women, violence, social, trauma, children 
+ Topic 3: book, text, hebrew, literary, christian 
+ Topic 4: media, political, social, discourse, news 
+ Topic 5: colonial, settler, refugee, colonialism, political 
+ Topic 6: jewish, jews, zionist, history, political 
+ Topic 7: patients, care, knowledge, nurses, healthcare 
+ Topic 8: state, international, law, legal, political 
+ Topic 9: energy, wind, ken, george, hebron 
+ Topic 10: patients, cancer, disease, breast, diagnosis 
+ Topic 11: southern, archaeological, levant, century, city 
+ Topic 12: activity, samples, respectively, extract, extracts 
+ Topic 13: health, stress, mental, children, anxiety 
+ Topic 14: region, middle, east, mena, global 
+ Topic 15: conflict, group, attitudes, studies, perceived 
+ Topic 16: west, samples, bank, species, isolates 
+ Topic 17: arab, war, middle, east, foreign 
+ Topic 18: development, process, agricultural, sustainable, digital 
+ Topic 19: students, education, water, learning, university 
+ Topic 20: peace, conflict, political, state, policy 
+ Topic 21: life, story, time, world, war 
+ Topic 22: arabic, language, children, self, parents 
+ Topic 23: class, magazine, parish, church, january 
+ Topic 24: women, risk, factors, age, prevalence 
+ Topic 25: social, arab, community, interviews, cultural 
+ Topic 26: performance, management, impact, financial, value 
+ Topic 27: university, new, history, studies, london 
+ Topic 28: economic, market, sector, bank, labor 
+ Topic 29: energy, waste, environmental, electricity, renewable 
+ Topic 30: health, gaza, medical, covid, public 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 31 (approx. per word bound = -7.290, relative change = 1.066e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 32 (approx. per word bound = -7.289, relative change = 1.093e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 33 (approx. per word bound = -7.288, relative change = 1.118e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 34 (approx. per word bound = -7.287, relative change = 1.203e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 35 (approx. per word bound = -7.287, relative change = 1.162e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 36 (approx. per word bound = -7.286, relative change = 1.037e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 37 (approx. per word bound = -7.285, relative change = 9.761e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 38 (approx. per word bound = -7.284, relative change = 1.035e-04) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 39 (approx. per word bound = -7.284, relative change = 9.298e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 40 (approx. per word bound = -7.283, relative change = 8.582e-05) 
+Topic 1: covid, health, pandemic, information, services 
+ Topic 2: women, violence, trauma, social, political 
+ Topic 3: book, text, hebrew, literary, christian 
+ Topic 4: media, political, social, discourse, translation 
+ Topic 5: colonial, settler, refugee, refugees, political 
+ Topic 6: jewish, jews, zionist, history, political 
+ Topic 7: patients, care, knowledge, nurses, healthcare 
+ Topic 8: state, international, law, legal, political 
+ Topic 9: wind, ken, george, energy, hebron 
+ Topic 10: patients, cancer, disease, breast, diagnosis 
+ Topic 11: southern, archaeological, levant, city, century 
+ Topic 12: activity, samples, respectively, extract, extracts 
+ Topic 13: health, stress, mental, anxiety, children 
+ Topic 14: region, middle, east, mena, global 
+ Topic 15: conflict, group, attitudes, studies, perceived 
+ Topic 16: west, samples, bank, species, isolates 
+ Topic 17: arab, war, middle, east, foreign 
+ Topic 18: development, process, agricultural, sustainable, digital 
+ Topic 19: students, education, water, learning, university 
+ Topic 20: peace, conflict, political, state, policy 
+ Topic 21: life, story, time, war, world 
+ Topic 22: arabic, children, language, self, parents 
+ Topic 23: magazine, class, church, parish, january 
+ Topic 24: women, risk, factors, age, associated 
+ Topic 25: social, arab, community, interviews, cultural 
+ Topic 26: performance, management, impact, financial, value 
+ Topic 27: university, new, history, studies, london 
+ Topic 28: economic, market, sector, bank, impact 
+ Topic 29: energy, waste, environmental, electricity, renewable 
+ Topic 30: health, gaza, medical, covid, public 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 41 (approx. per word bound = -7.282, relative change = 7.764e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 42 (approx. per word bound = -7.282, relative change = 8.476e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 43 (approx. per word bound = -7.281, relative change = 7.455e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 44 (approx. per word bound = -7.281, relative change = 6.862e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 45 (approx. per word bound = -7.280, relative change = 8.083e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 46 (approx. per word bound = -7.280, relative change = 7.914e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 47 (approx. per word bound = -7.279, relative change = 6.619e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 48 (approx. per word bound = -7.279, relative change = 6.299e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 49 (approx. per word bound = -7.278, relative change = 8.411e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 50 (approx. per word bound = -7.277, relative change = 7.473e-05) 
+Topic 1: covid, health, pandemic, information, services 
+ Topic 2: women, violence, trauma, social, political 
+ Topic 3: book, text, hebrew, literary, christian 
+ Topic 4: media, political, social, discourse, historical 
+ Topic 5: colonial, settler, refugee, refugees, political 
+ Topic 6: jewish, jews, zionist, history, political 
+ Topic 7: patients, care, knowledge, nurses, healthcare 
+ Topic 8: state, international, law, legal, political 
+ Topic 9: wind, ken, george, time, department 
+ Topic 10: patients, cancer, disease, breast, diagnosis 
+ Topic 11: southern, city, archaeological, levant, century 
+ Topic 12: activity, samples, respectively, extract, extracts 
+ Topic 13: health, mental, stress, anxiety, symptoms 
+ Topic 14: region, middle, east, mena, global 
+ Topic 15: conflict, group, attitudes, studies, perceived 
+ Topic 16: samples, west, species, bank, isolates 
+ Topic 17: arab, war, middle, east, foreign 
+ Topic 18: development, water, process, agricultural, sustainable 
+ Topic 19: students, education, learning, water, university 
+ Topic 20: peace, conflict, political, policy, state 
+ Topic 21: life, story, time, war, world 
+ Topic 22: children, arabic, language, child, parents 
+ Topic 23: magazine, class, church, parish, january 
+ Topic 24: women, risk, factors, age, associated 
+ Topic 25: social, arab, community, interviews, cultural 
+ Topic 26: performance, management, impact, financial, value 
+ Topic 27: university, new, history, studies, london 
+ Topic 28: economic, market, bank, sector, impact 
+ Topic 29: energy, waste, environmental, electricity, renewable 
+ Topic 30: health, gaza, medical, covid, public 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 51 (approx. per word bound = -7.277, relative change = 5.982e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 52 (approx. per word bound = -7.277, relative change = 5.423e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 53 (approx. per word bound = -7.276, relative change = 4.765e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 54 (approx. per word bound = -7.276, relative change = 4.135e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 55 (approx. per word bound = -7.276, relative change = 5.208e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 56 (approx. per word bound = -7.275, relative change = 5.002e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 57 (approx. per word bound = -7.275, relative change = 4.917e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 58 (approx. per word bound = -7.275, relative change = 4.630e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 59 (approx. per word bound = -7.274, relative change = 4.430e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 60 (approx. per word bound = -7.274, relative change = 4.512e-05) 
+Topic 1: covid, health, pandemic, information, services 
+ Topic 2: women, violence, trauma, social, children 
+ Topic 3: book, text, hebrew, christian, literary 
+ Topic 4: media, political, social, discourse, historical 
+ Topic 5: colonial, settler, refugee, refugees, political 
+ Topic 6: jewish, jews, zionist, history, political 
+ Topic 7: patients, care, knowledge, nurses, healthcare 
+ Topic 8: state, international, law, legal, political 
+ Topic 9: wind, ken, george, time, department 
+ Topic 10: patients, cancer, disease, diagnosis, breast 
+ Topic 11: southern, city, archaeological, levant, century 
+ Topic 12: activity, samples, respectively, extract, extracts 
+ Topic 13: health, mental, stress, anxiety, symptoms 
+ Topic 14: region, middle, east, mena, global 
+ Topic 15: conflict, group, attitudes, studies, religious 
+ Topic 16: samples, west, species, bank, isolates 
+ Topic 17: arab, war, middle, east, foreign 
+ Topic 18: water, development, agricultural, sustainable, process 
+ Topic 19: students, education, learning, university, school 
+ Topic 20: peace, conflict, political, policy, state 
+ Topic 21: life, story, time, war, world 
+ Topic 22: children, arabic, language, child, parents 
+ Topic 23: magazine, class, church, parish, january 
+ Topic 24: women, risk, factors, age, associated 
+ Topic 25: social, arab, community, interviews, cultural 
+ Topic 26: performance, management, impact, financial, value 
+ Topic 27: university, new, history, studies, london 
+ Topic 28: economic, market, bank, impact, labor 
+ Topic 29: energy, waste, environmental, electricity, renewable 
+ Topic 30: health, gaza, medical, covid, public 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 61 (approx. per word bound = -7.274, relative change = 4.539e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 62 (approx. per word bound = -7.273, relative change = 4.574e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 63 (approx. per word bound = -7.273, relative change = 4.315e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 64 (approx. per word bound = -7.273, relative change = 4.576e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 65 (approx. per word bound = -7.272, relative change = 4.195e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 66 (approx. per word bound = -7.272, relative change = 4.236e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 67 (approx. per word bound = -7.272, relative change = 4.499e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 68 (approx. per word bound = -7.271, relative change = 3.866e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 69 (approx. per word bound = -7.271, relative change = 3.649e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 70 (approx. per word bound = -7.271, relative change = 3.595e-05) 
+Topic 1: covid, health, pandemic, information, services 
+ Topic 2: women, violence, trauma, children, social 
+ Topic 3: book, text, hebrew, christian, literary 
+ Topic 4: media, political, social, discourse, historical 
+ Topic 5: colonial, settler, refugee, refugees, political 
+ Topic 6: jewish, jews, zionist, history, political 
+ Topic 7: patients, care, knowledge, nurses, healthcare 
+ Topic 8: state, international, law, legal, political 
+ Topic 9: wind, ken, george, time, department 
+ Topic 10: patients, cancer, disease, diagnosis, breast 
+ Topic 11: southern, city, archaeological, levant, century 
+ Topic 12: activity, samples, respectively, extract, extracts 
+ Topic 13: health, mental, stress, anxiety, symptoms 
+ Topic 14: region, middle, east, mena, global 
+ Topic 15: conflict, group, attitudes, studies, religious 
+ Topic 16: samples, species, west, bank, isolates 
+ Topic 17: arab, war, middle, east, foreign 
+ Topic 18: water, development, agricultural, sustainable, areas 
+ Topic 19: students, education, learning, university, school 
+ Topic 20: peace, conflict, political, policy, state 
+ Topic 21: life, story, time, war, world 
+ Topic 22: children, arabic, language, child, parents 
+ Topic 23: magazine, class, church, parish, jewish 
+ Topic 24: women, risk, factors, age, associated 
+ Topic 25: social, arab, community, interviews, cultural 
+ Topic 26: performance, management, impact, value, financial 
+ Topic 27: university, new, history, studies, london 
+ Topic 28: economic, market, bank, financial, impact 
+ Topic 29: energy, waste, environmental, electricity, renewable 
+ Topic 30: health, gaza, medical, covid, public 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 71 (approx. per word bound = -7.271, relative change = 3.062e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 72 (approx. per word bound = -7.270, relative change = 4.181e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 73 (approx. per word bound = -7.270, relative change = 2.576e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 74 (approx. per word bound = -7.270, relative change = 3.880e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 75 (approx. per word bound = -7.270, relative change = 3.210e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 76 (approx. per word bound = -7.269, relative change = 3.477e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 77 (approx. per word bound = -7.269, relative change = 3.768e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 78 (approx. per word bound = -7.269, relative change = 3.673e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 79 (approx. per word bound = -7.269, relative change = 3.367e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 80 (approx. per word bound = -7.268, relative change = 3.082e-05) 
+Topic 1: covid, health, pandemic, information, access 
+ Topic 2: women, violence, trauma, children, social 
+ Topic 3: book, text, hebrew, chapter, christian 
+ Topic 4: media, political, social, discourse, historical 
+ Topic 5: colonial, settler, refugee, refugees, political 
+ Topic 6: jewish, jews, zionist, political, history 
+ Topic 7: patients, care, knowledge, nurses, healthcare 
+ Topic 8: state, international, law, legal, political 
+ Topic 9: wind, ken, george, time, department 
+ Topic 10: patients, cancer, disease, diagnosis, breast 
+ Topic 11: southern, city, archaeological, levant, century 
+ Topic 12: activity, samples, respectively, extract, extracts 
+ Topic 13: health, mental, stress, symptoms, anxiety 
+ Topic 14: region, middle, east, mena, global 
+ Topic 15: conflict, group, attitudes, religious, studies 
+ Topic 16: samples, species, west, bank, isolates 
+ Topic 17: arab, war, middle, foreign, east 
+ Topic 18: water, development, agricultural, quality, areas 
+ Topic 19: students, education, learning, university, school 
+ Topic 20: peace, conflict, political, policy, state 
+ Topic 21: life, story, time, war, world 
+ Topic 22: children, arabic, language, child, parents 
+ Topic 23: magazine, class, church, parish, jewish 
+ Topic 24: women, risk, factors, age, associated 
+ Topic 25: social, arab, community, interviews, cultural 
+ Topic 26: performance, management, impact, value, financial 
+ Topic 27: university, new, history, studies, london 
+ Topic 28: economic, market, bank, financial, impact 
+ Topic 29: energy, waste, environmental, electricity, renewable 
+ Topic 30: health, gaza, medical, covid, public 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 81 (approx. per word bound = -7.268, relative change = 2.970e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 82 (approx. per word bound = -7.268, relative change = 2.140e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 83 (approx. per word bound = -7.268, relative change = 3.396e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 84 (approx. per word bound = -7.268, relative change = 2.910e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 85 (approx. per word bound = -7.267, relative change = 2.073e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 86 (approx. per word bound = -7.267, relative change = 3.271e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 87 (approx. per word bound = -7.267, relative change = 2.989e-05) 
+.....................................................................................................
+Completed E-Step (1 seconds). 
+Completed M-Step. 
+Completing Iteration 88 (approx. per word bound = -7.267, relative change = 2.471e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 89 (approx. per word bound = -7.266, relative change = 6.641e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 90 (approx. per word bound = -7.266, relative change = 2.963e-05) 
+Topic 1: covid, health, pandemic, information, access 
+ Topic 2: women, violence, trauma, children, social 
+ Topic 3: book, text, hebrew, chapter, christian 
+ Topic 4: media, political, social, discourse, translation 
+ Topic 5: colonial, settler, refugee, refugees, resistance 
+ Topic 6: jewish, jews, zionist, political, arab 
+ Topic 7: patients, care, knowledge, nurses, healthcare 
+ Topic 8: state, international, law, legal, political 
+ Topic 9: wind, ken, george, time, department 
+ Topic 10: patients, cancer, disease, diagnosis, breast 
+ Topic 11: southern, city, archaeological, levant, century 
+ Topic 12: activity, samples, respectively, extract, extracts 
+ Topic 13: health, mental, stress, symptoms, anxiety 
+ Topic 14: region, middle, east, mena, global 
+ Topic 15: conflict, group, attitudes, studies, religious 
+ Topic 16: samples, species, west, bank, isolates 
+ Topic 17: arab, war, middle, foreign, june 
+ Topic 18: water, development, agricultural, quality, areas 
+ Topic 19: students, education, learning, university, school 
+ Topic 20: peace, conflict, political, policy, state 
+ Topic 21: life, story, time, war, world 
+ Topic 22: children, arabic, language, child, parents 
+ Topic 23: magazine, class, parish, church, jewish 
+ Topic 24: women, risk, factors, age, associated 
+ Topic 25: social, arab, community, interviews, cultural 
+ Topic 26: performance, management, impact, value, financial 
+ Topic 27: university, new, history, studies, london 
+ Topic 28: economic, market, bank, financial, impact 
+ Topic 29: energy, waste, environmental, electricity, renewable 
+ Topic 30: health, gaza, medical, covid, public 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 91 (approx. per word bound = -7.266, relative change = 2.230e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 92 (approx. per word bound = -7.266, relative change = 2.140e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 93 (approx. per word bound = -7.266, relative change = 2.159e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 94 (approx. per word bound = -7.265, relative change = 2.100e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 95 (approx. per word bound = -7.265, relative change = 2.117e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 96 (approx. per word bound = -7.265, relative change = 1.959e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 97 (approx. per word bound = -7.265, relative change = 1.912e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 98 (approx. per word bound = -7.265, relative change = 2.196e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Completing Iteration 99 (approx. per word bound = -7.265, relative change = 2.285e-05) 
+.....................................................................................................
+Completed E-Step (0 seconds). 
+Completed M-Step. 
+Model Terminated Before Convergence Reached 
+done k = 30 in 2.5 min

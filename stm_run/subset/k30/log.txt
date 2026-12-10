@@ -1,0 +1,679 @@
+k = 30: 37371 docs, 10000 terms
+Beginning Spectral Initialization 
+	 Calculating the gram matrix...
+	 Finding anchor words...
+ 	..............................
+	 Recovering initialization...
+ 	....................................................................................................
+Initialization complete.
+....................................................................................................
+Completed E-Step (12 seconds). 
+Completed M-Step. 
+Completing Iteration 1 (approx. per word bound = -8.221) 
+....................................................................................................
+Completed E-Step (13 seconds). 
+Completed M-Step. 
+Completing Iteration 2 (approx. per word bound = -7.807, relative change = 5.039e-02) 
+....................................................................................................
+Completed E-Step (12 seconds). 
+Completed M-Step. 
+Completing Iteration 3 (approx. per word bound = -7.713, relative change = 1.195e-02) 
+....................................................................................................
+Completed E-Step (11 seconds). 
+Completed M-Step. 
+Completing Iteration 4 (approx. per word bound = -7.678, relative change = 4.581e-03) 
+....................................................................................................
+Completed E-Step (11 seconds). 
+Completed M-Step. 
+Completing Iteration 5 (approx. per word bound = -7.660, relative change = 2.361e-03) 
+....................................................................................................
+Completed E-Step (10 seconds). 
+Completed M-Step. 
+Completing Iteration 6 (approx. per word bound = -7.649, relative change = 1.473e-03) 
+....................................................................................................
+Completed E-Step (10 seconds). 
+Completed M-Step. 
+Completing Iteration 7 (approx. per word bound = -7.641, relative change = 1.038e-03) 
+....................................................................................................
+Completed E-Step (10 seconds). 
+Completed M-Step. 
+Completing Iteration 8 (approx. per word bound = -7.635, relative change = 7.839e-04) 
+....................................................................................................
+Completed E-Step (10 seconds). 
+Completed M-Step. 
+Completing Iteration 9 (approx. per word bound = -7.630, relative change = 6.133e-04) 
+....................................................................................................
+Completed E-Step (10 seconds). 
+Completed M-Step. 
+Completing Iteration 10 (approx. per word bound = -7.626, relative change = 5.054e-04) 
+Topic 1: information, university, access, content, available 
+ Topic 2: development, policy, climate, water, systems 
+ Topic 3: support, social, self, individual, perceived 
+ Topic 4: cells, samples, cell, isolates, resistance 
+ Topic 5: models, methods, performance, test, time 
+ Topic 6: energy, high, power, air, temperature 
+ Topic 7: surgery, surgical, pain, patient, patients 
+ Topic 8: region, regions, sea, high, climate 
+ Topic 9: genetic, gene, genes, associated, variants 
+ Topic 10: language, english, text, translation, languages 
+ Topic 11: species, new, region, nov, genus 
+ Topic 12: women, urban, gender, social, rural 
+ Topic 13: food, water, soil, production, yield 
+ Topic 14: covid, care, health, pandemic, patients 
+ Topic 15: health, children, hiv, women, care 
+ Topic 16: des, les, paris, wall, base 
+ Topic 17: species, land, forest, diversity, area 
+ Topic 18: economic, growth, energy, impact, trade 
+ Topic 19: health, associated, factors, participants, age 
+ Topic 20: services, service, public, cost, quality 
+ Topic 21: treatment, patients, therapy, dose, funding 
+ Topic 22: political, state, history, war, new 
+ Topic 23: university, science, scientific, international, technology 
+ Topic 24: international, road, nations, human, report 
+ Topic 25: received, range, eye, bone, visual 
+ Topic 26: risk, market, stock, markets, uncertainty 
+ Topic 27: students, education, learning, school, teachers 
+ Topic 28: work, workers, life, people, working 
+ Topic 29: patients, cancer, years, group, risk 
+ Topic 30: time, hong, years, new, kong 
+....................................................................................................
+Completed E-Step (10 seconds). 
+Completed M-Step. 
+Completing Iteration 11 (approx. per word bound = -7.623, relative change = 4.350e-04) 
+....................................................................................................
+Completed E-Step (10 seconds). 
+Completed M-Step. 
+Completing Iteration 12 (approx. per word bound = -7.620, relative change = 3.795e-04) 
+....................................................................................................
+Completed E-Step (10 seconds). 
+Completed M-Step. 
+Completing Iteration 13 (approx. per word bound = -7.617, relative change = 3.350e-04) 
+....................................................................................................
+Completed E-Step (10 seconds). 
+Completed M-Step. 
+Completing Iteration 14 (approx. per word bound = -7.615, relative change = 2.999e-04) 
+....................................................................................................
+Completed E-Step (10 seconds). 
+Completed M-Step. 
+Completing Iteration 15 (approx. per word bound = -7.613, relative change = 2.694e-04) 
+....................................................................................................
+Completed E-Step (10 seconds). 
+Completed M-Step. 
+Completing Iteration 16 (approx. per word bound = -7.611, relative change = 2.441e-04) 
+....................................................................................................
+Completed E-Step (10 seconds). 
+Completed M-Step. 
+Completing Iteration 17 (approx. per word bound = -7.609, relative change = 2.229e-04) 
+....................................................................................................
+Completed E-Step (10 seconds). 
+Completed M-Step. 
+Completing Iteration 18 (approx. per word bound = -7.608, relative change = 2.108e-04) 
+....................................................................................................
+Completed E-Step (10 seconds). 
+Completed M-Step. 
+Completing Iteration 19 (approx. per word bound = -7.606, relative change = 2.029e-04) 
+....................................................................................................
+Completed E-Step (16 seconds). 
+Completed M-Step. 
+Completing Iteration 20 (approx. per word bound = -7.605, relative change = 1.982e-04) 
+Topic 1: information, university, review, available, access 
+ Topic 2: development, policy, systems, environmental, framework 
+ Topic 3: support, social, self, individual, perceived 
+ Topic 4: samples, isolates, resistance, infection, cells 
+ Topic 5: models, methods, test, performance, time 
+ Topic 6: energy, high, air, power, temperature 
+ Topic 7: patients, surgery, patient, pain, surgical 
+ Topic 8: water, climate, sea, temperature, high 
+ Topic 9: cancer, genetic, cell, gene, genes 
+ Topic 10: language, english, translation, languages, text 
+ Topic 11: species, new, region, nov, asia 
+ Topic 12: women, urban, gender, rural, social 
+ Topic 13: food, production, water, yield, content 
+ Topic 14: covid, health, care, pandemic, medical 
+ Topic 15: children, health, hiv, women, care 
+ Topic 16: art, animal, house, paris, des 
+ Topic 17: species, land, soil, forest, diversity 
+ Topic 18: economic, energy, growth, trade, impact 
+ Topic 19: associated, factors, health, age, participants 
+ Topic 20: services, quality, cost, management, service 
+ Topic 21: treatment, patients, clinical, therapy, dose 
+ Topic 22: political, state, history, war, historical 
+ Topic 23: university, science, articles, scientific, international 
+ Topic 24: international, law, africa, security, nations 
+ Topic 25: received, range, oral, imaging, eye 
+ Topic 26: market, risk, financial, effect, value 
+ Topic 27: students, education, learning, school, knowledge 
+ Topic 28: work, people, life, workers, working 
+ Topic 29: patients, risk, years, disease, mortality 
+ Topic 30: time, world, new, years, life 
+....................................................................................................
+Completed E-Step (21 seconds). 
+Completed M-Step. 
+Completing Iteration 21 (approx. per word bound = -7.603, relative change = 1.884e-04) 
+....................................................................................................
+Completed E-Step (20 seconds). 
+Completed M-Step. 
+Completing Iteration 22 (approx. per word bound = -7.602, relative change = 1.786e-04) 
+....................................................................................................
+Completed E-Step (20 seconds). 
+Completed M-Step. 
+Completing Iteration 23 (approx. per word bound = -7.601, relative change = 1.683e-04) 
+....................................................................................................
+Completed E-Step (21 seconds). 
+Completed M-Step. 
+Completing Iteration 24 (approx. per word bound = -7.600, relative change = 1.544e-04) 
+....................................................................................................
+Completed E-Step (20 seconds). 
+Completed M-Step. 
+Completing Iteration 25 (approx. per word bound = -7.598, relative change = 1.369e-04) 
+....................................................................................................
+Completed E-Step (19 seconds). 
+Completed M-Step. 
+Completing Iteration 26 (approx. per word bound = -7.598, relative change = 1.166e-04) 
+....................................................................................................
+Completed E-Step (20 seconds). 
+Completed M-Step. 
+Completing Iteration 27 (approx. per word bound = -7.597, relative change = 1.022e-04) 
+....................................................................................................
+Completed E-Step (19 seconds). 
+Completed M-Step. 
+Completing Iteration 28 (approx. per word bound = -7.596, relative change = 9.158e-05) 
+....................................................................................................
+Completed E-Step (19 seconds). 
+Completed M-Step. 
+Completing Iteration 29 (approx. per word bound = -7.595, relative change = 8.453e-05) 
+....................................................................................................
+Completed E-Step (19 seconds). 
+Completed M-Step. 
+Completing Iteration 30 (approx. per word bound = -7.595, relative change = 7.924e-05) 
+Topic 1: information, university, new, studies, review 
+ Topic 2: development, policy, approach, local, systems 
+ Topic 3: support, self, social, individual, perceived 
+ Topic 4: samples, infection, isolates, resistance, virus 
+ Topic 5: models, methods, test, performance, time 
+ Topic 6: energy, high, air, materials, power 
+ Topic 7: patients, surgery, patient, pain, surgical 
+ Topic 8: water, climate, sea, high, temperature 
+ Topic 9: cancer, cell, cells, genetic, tumor 
+ Topic 10: language, english, cultural, literature, translation 
+ Topic 11: species, region, new, asia, nov 
+ Topic 12: women, urban, gender, rural, city 
+ Topic 13: food, production, yield, plant, content 
+ Topic 14: covid, health, care, pandemic, medical 
+ Topic 15: children, women, hiv, health, care 
+ Topic 16: black, white, art, house, animal 
+ Topic 17: land, species, soil, forest, environmental 
+ Topic 18: economic, energy, growth, trade, economy 
+ Topic 19: associated, factors, health, age, participants 
+ Topic 20: quality, services, management, cost, service 
+ Topic 21: treatment, patients, clinical, therapy, dose 
+ Topic 22: political, state, history, war, historical 
+ Topic 23: university, science, scientific, articles, international 
+ Topic 24: international, law, africa, legal, security 
+ Topic 25: received, skin, imaging, range, oral 
+ Topic 26: market, financial, effect, risk, value 
+ Topic 27: students, education, learning, knowledge, school 
+ Topic 28: work, people, life, workers, working 
+ Topic 29: patients, risk, years, disease, mortality 
+ Topic 30: time, world, new, like, life 
+....................................................................................................
+Completed E-Step (19 seconds). 
+Completed M-Step. 
+Completing Iteration 31 (approx. per word bound = -7.594, relative change = 7.656e-05) 
+....................................................................................................
+Completed E-Step (20 seconds). 
+Completed M-Step. 
+Completing Iteration 32 (approx. per word bound = -7.594, relative change = 7.238e-05) 
+....................................................................................................
+Completed E-Step (19 seconds). 
+Completed M-Step. 
+Completing Iteration 33 (approx. per word bound = -7.593, relative change = 7.115e-05) 
+....................................................................................................
+Completed E-Step (18 seconds). 
+Completed M-Step. 
+Completing Iteration 34 (approx. per word bound = -7.593, relative change = 6.686e-05) 
+....................................................................................................
+Completed E-Step (18 seconds). 
+Completed M-Step. 
+Completing Iteration 35 (approx. per word bound = -7.592, relative change = 6.595e-05) 
+....................................................................................................
+Completed E-Step (18 seconds). 
+Completed M-Step. 
+Completing Iteration 36 (approx. per word bound = -7.592, relative change = 6.319e-05) 
+....................................................................................................
+Completed E-Step (18 seconds). 
+Completed M-Step. 
+Completing Iteration 37 (approx. per word bound = -7.591, relative change = 6.374e-05) 
+....................................................................................................
+Completed E-Step (17 seconds). 
+Completed M-Step. 
+Completing Iteration 38 (approx. per word bound = -7.591, relative change = 6.026e-05) 
+....................................................................................................
+Completed E-Step (19 seconds). 
+Completed M-Step. 
+Completing Iteration 39 (approx. per word bound = -7.590, relative change = 5.848e-05) 
+....................................................................................................
+Completed E-Step (19 seconds). 
+Completed M-Step. 
+Completing Iteration 40 (approx. per word bound = -7.590, relative change = 5.766e-05) 
+Topic 1: information, university, new, studies, review 
+ Topic 2: development, policy, approach, local, framework 
+ Topic 3: support, self, social, individual, perceived 
+ Topic 4: infection, samples, isolates, resistance, virus 
+ Topic 5: models, methods, performance, test, time 
+ Topic 6: energy, high, materials, temperature, information 
+ Topic 7: patients, surgery, patient, pain, surgical 
+ Topic 8: water, climate, temperature, sea, high 
+ Topic 9: cancer, cell, cells, tumor, genetic 
+ Topic 10: language, english, cultural, literature, translation 
+ Topic 11: species, region, new, genetic, populations 
+ Topic 12: women, urban, gender, rural, household 
+ Topic 13: food, production, yield, plant, content 
+ Topic 14: covid, health, care, pandemic, medical 
+ Topic 15: children, women, hiv, health, care 
+ Topic 16: black, white, art, architecture, house 
+ Topic 17: land, species, soil, forest, environmental 
+ Topic 18: economic, energy, growth, trade, development 
+ Topic 19: associated, health, factors, age, participants 
+ Topic 20: health, quality, management, services, cost 
+ Topic 21: treatment, patients, clinical, therapy, dose 
+ Topic 22: political, state, history, war, historical 
+ Topic 23: university, science, scientific, international, articles 
+ Topic 24: international, law, africa, legal, security 
+ Topic 25: skin, received, imaging, range, normal 
+ Topic 26: financial, market, effect, value, relationship 
+ Topic 27: students, education, learning, knowledge, school 
+ Topic 28: work, people, life, workers, working 
+ Topic 29: patients, risk, years, disease, mortality 
+ Topic 30: time, world, new, like, life 
+....................................................................................................
+Completed E-Step (22 seconds). 
+Completed M-Step. 
+Completing Iteration 41 (approx. per word bound = -7.589, relative change = 5.448e-05) 
+....................................................................................................
+Completed E-Step (20 seconds). 
+Completed M-Step. 
+Completing Iteration 42 (approx. per word bound = -7.589, relative change = 5.608e-05) 
+....................................................................................................
+Completed E-Step (18 seconds). 
+Completed M-Step. 
+Completing Iteration 43 (approx. per word bound = -7.589, relative change = 5.255e-05) 
+....................................................................................................
+Completed E-Step (19 seconds). 
+Completed M-Step. 
+Completing Iteration 44 (approx. per word bound = -7.588, relative change = 5.167e-05) 
+....................................................................................................
+Completed E-Step (18 seconds). 
+Completed M-Step. 
+Completing Iteration 45 (approx. per word bound = -7.588, relative change = 5.251e-05) 
+....................................................................................................
+Completed E-Step (17 seconds). 
+Completed M-Step. 
+Completing Iteration 46 (approx. per word bound = -7.587, relative change = 5.146e-05) 
+....................................................................................................
+Completed E-Step (17 seconds). 
+Completed M-Step. 
+Completing Iteration 47 (approx. per word bound = -7.587, relative change = 4.753e-05) 
+....................................................................................................
+Completed E-Step (17 seconds). 
+Completed M-Step. 
+Completing Iteration 48 (approx. per word bound = -7.587, relative change = 4.256e-05) 
+....................................................................................................
+Completed E-Step (10 seconds). 
+Completed M-Step. 
+Completing Iteration 49 (approx. per word bound = -7.586, relative change = 3.699e-05) 
+....................................................................................................
+Completed E-Step (8 seconds). 
+Completed M-Step. 
+Completing Iteration 50 (approx. per word bound = -7.586, relative change = 3.540e-05) 
+Topic 1: university, new, information, studies, history 
+ Topic 2: development, policy, approach, local, framework 
+ Topic 3: self, support, social, individual, perceived 
+ Topic 4: samples, infection, isolates, resistance, virus 
+ Topic 5: models, methods, performance, test, time 
+ Topic 6: high, materials, energy, temperature, information 
+ Topic 7: patients, surgery, pain, patient, surgical 
+ Topic 8: water, climate, temperature, sea, high 
+ Topic 9: cancer, cell, cells, tumor, expression 
+ Topic 10: language, english, cultural, literature, translation 
+ Topic 11: species, region, new, genetic, populations 
+ Topic 12: women, urban, gender, rural, household 
+ Topic 13: food, yield, production, plant, farmers 
+ Topic 14: covid, care, health, pandemic, medical 
+ Topic 15: children, women, hiv, care, child 
+ Topic 16: black, white, art, city, heritage 
+ Topic 17: land, species, soil, forest, environmental 
+ Topic 18: economic, energy, growth, trade, development 
+ Topic 19: associated, health, factors, participants, age 
+ Topic 20: health, quality, services, management, information 
+ Topic 21: treatment, patients, clinical, therapy, months 
+ Topic 22: political, state, war, history, power 
+ Topic 23: university, science, international, scientific, articles 
+ Topic 24: international, law, africa, legal, security 
+ Topic 25: skin, diagnosis, received, clinical, imaging 
+ Topic 26: financial, market, effect, value, impact 
+ Topic 27: students, education, learning, school, knowledge 
+ Topic 28: work, people, life, workers, working 
+ Topic 29: patients, risk, years, disease, mortality 
+ Topic 30: time, world, new, like, life 
+....................................................................................................
+Completed E-Step (10 seconds). 
+Completed M-Step. 
+Completing Iteration 51 (approx. per word bound = -7.586, relative change = 3.578e-05) 
+....................................................................................................
+Completed E-Step (9 seconds). 
+Completed M-Step. 
+Completing Iteration 52 (approx. per word bound = -7.586, relative change = 3.267e-05) 
+....................................................................................................
+Completed E-Step (9 seconds). 
+Completed M-Step. 
+Completing Iteration 53 (approx. per word bound = -7.585, relative change = 3.104e-05) 
+....................................................................................................
+Completed E-Step (9 seconds). 
+Completed M-Step. 
+Completing Iteration 54 (approx. per word bound = -7.585, relative change = 3.199e-05) 
+....................................................................................................
+Completed E-Step (8 seconds). 
+Completed M-Step. 
+Completing Iteration 55 (approx. per word bound = -7.585, relative change = 3.135e-05) 
+....................................................................................................
+Completed E-Step (8 seconds). 
+Completed M-Step. 
+Completing Iteration 56 (approx. per word bound = -7.585, relative change = 3.121e-05) 
+....................................................................................................
+Completed E-Step (8 seconds). 
+Completed M-Step. 
+Completing Iteration 57 (approx. per word bound = -7.585, relative change = 3.281e-05) 
+....................................................................................................
+Completed E-Step (8 seconds). 
+Completed M-Step. 
+Completing Iteration 58 (approx. per word bound = -7.584, relative change = 3.313e-05) 
+....................................................................................................
+Completed E-Step (8 seconds). 
+Completed M-Step. 
+Completing Iteration 59 (approx. per word bound = -7.584, relative change = 3.367e-05) 
+....................................................................................................
+Completed E-Step (8 seconds). 
+Completed M-Step. 
+Completing Iteration 60 (approx. per word bound = -7.584, relative change = 3.355e-05) 
+Topic 1: university, new, studies, history, review 
+ Topic 2: development, policy, approach, local, framework 
+ Topic 3: self, support, social, individual, perceived 
+ Topic 4: samples, infection, isolates, resistance, virus 
+ Topic 5: models, methods, performance, time, test 
+ Topic 6: high, materials, energy, temperature, information 
+ Topic 7: patients, surgery, pain, surgical, patient 
+ Topic 8: water, climate, temperature, sea, high 
+ Topic 9: cancer, cell, cells, tumor, expression 
+ Topic 10: language, english, cultural, literature, translation 
+ Topic 11: species, region, new, genetic, populations 
+ Topic 12: women, urban, gender, rural, household 
+ Topic 13: food, yield, production, plant, farmers 
+ Topic 14: covid, pandemic, care, health, medical 
+ Topic 15: children, women, hiv, child, care 
+ Topic 16: black, white, city, art, heritage 
+ Topic 17: land, species, soil, forest, environmental 
+ Topic 18: economic, energy, growth, trade, development 
+ Topic 19: associated, factors, health, participants, age 
+ Topic 20: health, services, information, quality, care 
+ Topic 21: patients, treatment, clinical, therapy, group 
+ Topic 22: political, state, war, history, politics 
+ Topic 23: university, science, scientific, international, articles 
+ Topic 24: international, law, africa, legal, policy 
+ Topic 25: diagnosis, clinical, case, skin, disease 
+ Topic 26: financial, market, effect, impact, value 
+ Topic 27: students, education, learning, school, knowledge 
+ Topic 28: work, people, life, workers, home 
+ Topic 29: patients, risk, years, mortality, disease 
+ Topic 30: time, world, new, like, life 
+....................................................................................................
+Completed E-Step (9 seconds). 
+Completed M-Step. 
+Completing Iteration 61 (approx. per word bound = -7.583, relative change = 3.331e-05) 
+....................................................................................................
+Completed E-Step (8 seconds). 
+Completed M-Step. 
+Completing Iteration 62 (approx. per word bound = -7.583, relative change = 3.317e-05) 
+....................................................................................................
+Completed E-Step (8 seconds). 
+Completed M-Step. 
+Completing Iteration 63 (approx. per word bound = -7.583, relative change = 3.357e-05) 
+....................................................................................................
+Completed E-Step (8 seconds). 
+Completed M-Step. 
+Completing Iteration 64 (approx. per word bound = -7.583, relative change = 3.172e-05) 
+....................................................................................................
+Completed E-Step (8 seconds). 
+Completed M-Step. 
+Completing Iteration 65 (approx. per word bound = -7.583, relative change = 2.928e-05) 
+....................................................................................................
+Completed E-Step (8 seconds). 
+Completed M-Step. 
+Completing Iteration 66 (approx. per word bound = -7.582, relative change = 2.632e-05) 
+....................................................................................................
+Completed E-Step (8 seconds). 
+Completed M-Step. 
+Completing Iteration 67 (approx. per word bound = -7.582, relative change = 2.237e-05) 
+....................................................................................................
+Completed E-Step (17 seconds). 
+Completed M-Step. 
+Completing Iteration 68 (approx. per word bound = -7.582, relative change = 2.410e-05) 
+....................................................................................................
+Completed E-Step (12 seconds). 
+Completed M-Step. 
+Completing Iteration 69 (approx. per word bound = -7.582, relative change = 2.253e-05) 
+....................................................................................................
+Completed E-Step (8 seconds). 
+Completed M-Step. 
+Completing Iteration 70 (approx. per word bound = -7.582, relative change = 2.170e-05) 
+Topic 1: university, new, history, studies, review 
+ Topic 2: development, policy, approach, local, framework 
+ Topic 3: self, support, social, individual, perceived 
+ Topic 4: samples, isolates, infection, resistance, strains 
+ Topic 5: models, methods, performance, time, different 
+ Topic 6: materials, high, temperature, chemical, information 
+ Topic 7: patients, surgery, pain, surgical, patient 
+ Topic 8: water, climate, temperature, sea, high 
+ Topic 9: cancer, cell, cells, tumor, expression 
+ Topic 10: language, english, cultural, literature, translation 
+ Topic 11: species, region, new, genetic, populations 
+ Topic 12: women, urban, gender, rural, household 
+ Topic 13: food, yield, production, plant, farmers 
+ Topic 14: covid, pandemic, health, cases, medical 
+ Topic 15: children, women, hiv, child, pregnancy 
+ Topic 16: black, city, white, art, space 
+ Topic 17: land, soil, species, forest, environmental 
+ Topic 18: economic, energy, growth, trade, development 
+ Topic 19: associated, factors, participants, health, age 
+ Topic 20: health, care, services, information, quality 
+ Topic 21: patients, treatment, clinical, therapy, group 
+ Topic 22: political, state, war, history, politics 
+ Topic 23: university, science, scientific, international, articles 
+ Topic 24: international, law, africa, legal, policy 
+ Topic 25: diagnosis, clinical, case, cases, disease 
+ Topic 26: financial, market, effect, impact, relationship 
+ Topic 27: students, education, learning, school, knowledge 
+ Topic 28: work, people, life, workers, home 
+ Topic 29: patients, risk, years, mortality, disease 
+ Topic 30: time, world, new, like, life 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 71 (approx. per word bound = -7.581, relative change = 2.159e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 72 (approx. per word bound = -7.581, relative change = 2.235e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 73 (approx. per word bound = -7.581, relative change = 1.980e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 74 (approx. per word bound = -7.581, relative change = 2.333e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 75 (approx. per word bound = -7.581, relative change = 1.683e-05) 
+....................................................................................................
+Completed E-Step (8 seconds). 
+Completed M-Step. 
+Completing Iteration 76 (approx. per word bound = -7.581, relative change = 1.675e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 77 (approx. per word bound = -7.581, relative change = 1.586e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 78 (approx. per word bound = -7.580, relative change = 1.705e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 79 (approx. per word bound = -7.580, relative change = 1.429e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 80 (approx. per word bound = -7.580, relative change = 1.280e-05) 
+Topic 1: university, new, history, studies, york 
+ Topic 2: development, policy, approach, local, framework 
+ Topic 3: self, support, social, individual, perceived 
+ Topic 4: samples, isolates, infection, resistance, strains 
+ Topic 5: models, methods, performance, time, different 
+ Topic 6: materials, high, chemical, temperature, properties 
+ Topic 7: patients, surgery, pain, surgical, patient 
+ Topic 8: water, climate, temperature, sea, high 
+ Topic 9: cancer, cell, cells, tumor, expression 
+ Topic 10: language, english, literature, translation, cultural 
+ Topic 11: species, region, new, genetic, populations 
+ Topic 12: women, urban, gender, rural, household 
+ Topic 13: food, yield, production, plant, farmers 
+ Topic 14: covid, pandemic, cases, health, vaccine 
+ Topic 15: children, women, hiv, child, pregnancy 
+ Topic 16: city, black, white, art, space 
+ Topic 17: land, soil, species, forest, environmental 
+ Topic 18: economic, energy, growth, trade, development 
+ Topic 19: associated, factors, participants, health, age 
+ Topic 20: health, care, services, information, quality 
+ Topic 21: patients, treatment, clinical, therapy, patient 
+ Topic 22: political, state, war, politics, history 
+ Topic 23: university, science, scientific, international, articles 
+ Topic 24: international, law, policy, africa, legal 
+ Topic 25: diagnosis, clinical, case, cases, disease 
+ Topic 26: market, financial, effect, impact, performance 
+ Topic 27: students, education, learning, school, knowledge 
+ Topic 28: work, people, life, workers, home 
+ Topic 29: patients, risk, years, mortality, disease 
+ Topic 30: time, world, new, like, life 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 81 (approx. per word bound = -7.580, relative change = 1.433e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 82 (approx. per word bound = -7.580, relative change = 1.437e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 83 (approx. per word bound = -7.580, relative change = 1.398e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 84 (approx. per word bound = -7.580, relative change = 1.517e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 85 (approx. per word bound = -7.580, relative change = 1.462e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 86 (approx. per word bound = -7.580, relative change = 1.388e-05) 
+....................................................................................................
+Completed E-Step (8 seconds). 
+Completed M-Step. 
+Completing Iteration 87 (approx. per word bound = -7.579, relative change = 1.516e-05) 
+....................................................................................................
+Completed E-Step (8 seconds). 
+Completed M-Step. 
+Completing Iteration 88 (approx. per word bound = -7.579, relative change = 1.676e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 89 (approx. per word bound = -7.579, relative change = 1.664e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 90 (approx. per word bound = -7.579, relative change = 1.795e-05) 
+Topic 1: university, new, history, studies, york 
+ Topic 2: development, approach, policy, local, framework 
+ Topic 3: self, support, social, individual, perceived 
+ Topic 4: samples, isolates, infection, resistance, strains 
+ Topic 5: models, methods, performance, time, different 
+ Topic 6: materials, high, chemical, temperature, properties 
+ Topic 7: patients, surgery, pain, surgical, patient 
+ Topic 8: water, climate, temperature, sea, high 
+ Topic 9: cancer, cell, cells, tumor, expression 
+ Topic 10: language, english, translation, literature, languages 
+ Topic 11: species, region, new, genetic, populations 
+ Topic 12: women, urban, gender, rural, household 
+ Topic 13: food, yield, production, plant, farmers 
+ Topic 14: covid, pandemic, cases, health, vaccine 
+ Topic 15: children, women, hiv, child, pregnancy 
+ Topic 16: city, black, white, art, space 
+ Topic 17: land, soil, species, forest, environmental 
+ Topic 18: economic, energy, growth, development, trade 
+ Topic 19: associated, factors, participants, age, health 
+ Topic 20: health, care, services, information, healthcare 
+ Topic 21: patients, treatment, clinical, therapy, patient 
+ Topic 22: political, state, war, politics, power 
+ Topic 23: science, university, scientific, international, articles 
+ Topic 24: international, policy, law, legal, africa 
+ Topic 25: diagnosis, cases, clinical, case, disease 
+ Topic 26: market, financial, effect, impact, performance 
+ Topic 27: students, education, learning, school, knowledge 
+ Topic 28: work, people, life, workers, home 
+ Topic 29: patients, risk, years, mortality, disease 
+ Topic 30: time, world, new, like, life 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 91 (approx. per word bound = -7.579, relative change = 2.123e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 92 (approx. per word bound = -7.579, relative change = 1.978e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 93 (approx. per word bound = -7.579, relative change = 1.611e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 94 (approx. per word bound = -7.579, relative change = 1.466e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 95 (approx. per word bound = -7.578, relative change = 1.688e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 96 (approx. per word bound = -7.578, relative change = 1.681e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 97 (approx. per word bound = -7.578, relative change = 1.244e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 98 (approx. per word bound = -7.578, relative change = 1.169e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Completing Iteration 99 (approx. per word bound = -7.578, relative change = 1.165e-05) 
+....................................................................................................
+Completed E-Step (7 seconds). 
+Completed M-Step. 
+Model Terminated Before Convergence Reached 
+done k = 30 in 20.7 min
